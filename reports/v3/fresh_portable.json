@@ -1,0 +1,774 @@
+{
+  "config": {
+    "dataset": "fresh_portable",
+    "dataset_sha256": "bac5e659e0d9687ed71dea6406220bcb55d1b1bf3da7733e1c85a6e0e64f6cae",
+    "search": "v3",
+    "schedule_sha256": "afa38755385dc80d83a57c1ff0cef1913a29372ae3a2fe205c68a30d5a6c84e5",
+    "lean": "leanprover/lean4:v4.36.0",
+    "model": "policy.json",
+    "model_sha256": "45c0fdb82edfbe583ac752b618864cb6d8ce84d668c728c835d8ae31034ebe58",
+    "order": "learned",
+    "timeout_s": 2.0,
+    "max_attempts": 18,
+    "startup_ms": 3571.655,
+    "restart_ms": 0.147,
+    "wall_s": 5.195
+  },
+  "summary": {
+    "total": 16,
+    "solved": 16,
+    "accuracy": 1.0,
+    "first_try": 16,
+    "statuses": {
+      "proved": 16
+    },
+    "median_ms": 84.945,
+    "p95_ms": 204.544,
+    "mean_ms": 95.445,
+    "mean_attempts": 1
+  },
+  "records": [
+    {
+      "id": "fresh_portable_01",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_01 : Nat.gcd 1764 1386 = 126 ∧ Nat.lcm 1764 1386 = 19404 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "simp",
+        "grind",
+        "rfl",
+        "rewrite",
+        "assumption",
+        "apply",
+        "norm_num",
+        "ac_rfl",
+        "field_simp",
+        "linarith",
+        "witness",
+        "split",
+        "nlinarith",
+        "positivity",
+        "ring",
+        "induction",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 12.863
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 16.606
+    },
+    {
+      "id": "fresh_portable_02",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_02 : ((37 : Nat) ^ 81 + 13 ^ 37) % 41 = 8 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "rfl",
+        "norm_num",
+        "simp",
+        "witness",
+        "apply",
+        "assumption",
+        "ring",
+        "nlinarith",
+        "rewrite",
+        "ac_rfl",
+        "linarith",
+        "field_simp",
+        "positivity",
+        "omega",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 23.414
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 23.925
+    },
+    {
+      "id": "fresh_portable_03",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_03 (n : Nat) (hq : n / 17 = 23) (hr : n % 17 = 8) : n = 399 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "linarith",
+        "field_simp",
+        "rewrite",
+        "grind",
+        "decide",
+        "witness",
+        "ac_rfl",
+        "split",
+        "norm_num",
+        "apply",
+        "nlinarith",
+        "rfl",
+        "positivity",
+        "induction",
+        "simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 46.726
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 48.207
+    },
+    {
+      "id": "fresh_portable_04",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_04 (a b : Nat) (ha : a < 10) (hb : b < 10) (hs : a + b = 13) (hd : 10 * a + b = 10 * b + a + 27) : 10 * a + b = 85 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "linarith",
+        "nlinarith",
+        "decide",
+        "assumption",
+        "witness",
+        "ac_rfl",
+        "norm_num",
+        "rewrite",
+        "field_simp",
+        "positivity",
+        "split",
+        "apply",
+        "ring",
+        "rfl",
+        "induction",
+        "simp"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 64.522
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 65.955
+    },
+    {
+      "id": "fresh_portable_05",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_05 (x : Int) (h₁ : x % 12 = 7) (h₂ : x % 18 = 13) : x % 36 = 31 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "linarith",
+        "decide",
+        "field_simp",
+        "ac_rfl",
+        "split",
+        "norm_num",
+        "grind",
+        "witness",
+        "simp",
+        "nlinarith",
+        "apply",
+        "positivity",
+        "rfl",
+        "induction",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 96.611
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 102.218
+    },
+    {
+      "id": "fresh_portable_06",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_06 (n : Nat) (h₁ : n - 19 = 0) (h₂ : n % 6 = 2) (h₃ : 10 < n) : n = 14 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "decide",
+        "split",
+        "field_simp",
+        "witness",
+        "linarith",
+        "apply",
+        "ac_rfl",
+        "simp",
+        "grind",
+        "norm_num",
+        "induction",
+        "nlinarith",
+        "positivity",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 63.967
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 64.616
+    },
+    {
+      "id": "fresh_portable_07",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_07 : ∀ n : Int, (n + 3) / 7 + (n + 10) / 7 = 2 * ((n + 3) / 7) + 1 := by\n  intros\n  omega\n",
+      "error": "",
+      "tactic": "intros\nomega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "ac_rfl",
+        "norm_num",
+        "grind",
+        "ring",
+        "rewrite",
+        "witness",
+        "rfl",
+        "decide",
+        "apply",
+        "simp",
+        "linarith",
+        "positivity",
+        "assumption",
+        "split",
+        "nlinarith",
+        "induction",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "intros\nomega",
+          "ok": true,
+          "ms": 77.673
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 78.494
+    },
+    {
+      "id": "fresh_portable_08",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_08 (a b : Nat) (ha : 9 ∣ 2 * a + b) (hb : 9 ∣ a + 2 * b) : 3 ∣ a ∧ 3 ∣ b := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "witness",
+        "apply",
+        "split",
+        "decide",
+        "nlinarith",
+        "induction",
+        "norm_num",
+        "linarith",
+        "rewrite",
+        "positivity",
+        "simp",
+        "field_simp",
+        "grind",
+        "ac_rfl",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 111.635
+        }
+      ],
+      "label": "omega",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 112.385
+    },
+    {
+      "id": "fresh_portable_09",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_09 (n : Nat) : 8 ∣ (2 * n + 1) ^ 2 - 1 := by\n  have htab : ∀ j0 : Nat, j0 < 8 → ((((((((2 : Nat) % 8) * j0) % 8) + ((1 : Nat) % 8)) % 8) ^ 2) % 8) = ((1 : Nat) % 8) := by decide\n  have hrow := htab (n % 8) (by omega)\n  have hres : ((((2 * n) + 1) ^ 2) : Nat) % 8 = (1 : Nat) % 8 := by\n    rw [Nat.pow_mod ((2 * n) + 1) 2 8, Nat.add_mod (2 * n) 1 8, Nat.mul_mod 2 n 8]\n    exact hrow\n  omega\n",
+      "error": "",
+      "tactic": "have htab : ∀ j0 : Nat, j0 < 8 → ((((((((2 : Nat) % 8) * j0) % 8) + ((1 : Nat) % 8)) % 8) ^ 2) % 8) = ((1 : Nat) % 8) := by decide\nhave hrow := htab (n % 8) (by omega)\nhave hres : ((((2 * n) + 1) ^ 2) : Nat) % 8 = (1 : Nat) % 8 := by\n  rw [Nat.pow_mod ((2 * n) + 1) 2 8, Nat.add_mod (2 * n) 1 8, Nat.mul_mod 2 n 8]\n  exact hrow\nomega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "apply",
+        "ring",
+        "rewrite",
+        "omega",
+        "norm_num",
+        "witness",
+        "simp",
+        "grind",
+        "induction",
+        "split",
+        "decide",
+        "positivity",
+        "linarith",
+        "rfl",
+        "nlinarith",
+        "assumption",
+        "field_simp",
+        "ac_rfl"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "have htab : ∀ j0 : Nat, j0 < 8 → ((((((((2 : Nat) % 8) * j0) % 8) + ((1 : Nat) % 8)) % 8) ^ 2) % 8) = ((1 : Nat) % 8) := by decide\nhave hrow := htab (n % 8) (by omega)\nhave hres : ((((2 * n) + 1) ^ 2) : Nat) % 8 = (1 : Nat) % 8 := by\n  rw [Nat.pow_mod ((2 * n) + 1) 2 8, Nat.add_mod (2 * n) 1 8, Nat.mul_mod 2 n 8]\n  exact hrow\nomega",
+          "ok": true,
+          "ms": 164.616
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 166.487
+    },
+    {
+      "id": "fresh_portable_10",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_10 (n : Nat) : Nat.gcd (7 * n + 3) (5 * n + 2) = 1 := by\n  have hdelta := Nat.dvd_sub (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_left (7 * n + 3) (5 * n + 2)) 5) (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_right (7 * n + 3) (5 * n + 2)) 7)\n  rw [show 5 * (7 * n + 3) - 7 * (5 * n + 2) = 1 by omega] at hdelta\n  exact Nat.eq_one_of_dvd_one hdelta\n",
+      "error": "",
+      "tactic": "have hdelta := Nat.dvd_sub (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_left (7 * n + 3) (5 * n + 2)) 5) (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_right (7 * n + 3) (5 * n + 2)) 7)\nrw [show 5 * (7 * n + 3) - 7 * (5 * n + 2) = 1 by omega] at hdelta\nexact Nat.eq_one_of_dvd_one hdelta",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "simp",
+        "grind",
+        "rewrite",
+        "ac_rfl",
+        "decide",
+        "omega",
+        "apply",
+        "witness",
+        "norm_num",
+        "ring",
+        "induction",
+        "split",
+        "assumption",
+        "rfl",
+        "positivity",
+        "nlinarith",
+        "field_simp",
+        "linarith"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "have hdelta := Nat.dvd_sub (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_left (7 * n + 3) (5 * n + 2)) 5) (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_right (7 * n + 3) (5 * n + 2)) 7)\nrw [show 5 * (7 * n + 3) - 7 * (5 * n + 2) = 1 by omega] at hdelta\nexact Nat.eq_one_of_dvd_one hdelta",
+          "ok": true,
+          "ms": 105.268
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 107.765
+    },
+    {
+      "id": "fresh_portable_11",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_11 (n : Int) : n ^ 4 % 5 = 0 ∨ n ^ 4 % 5 = 1 := by\n  have hpow (x : Int) (k : Nat) : x ^ k % 5 = (x % 5) ^ k % 5 := by\n    induction k with\n    | zero => simp only [Int.pow_zero]\n    | succ k ih =>\n      rw [Int.pow_succ, Int.mul_emod, ih, Int.pow_succ,\n          Int.mul_emod ((x % 5) ^ k) (x % 5), Int.emod_emod]\n  have htab : ∀ j0 : Nat, j0 < 5 → (((j0 : Int) ^ 4) % 5) = 0 ∨ (((j0 : Int) ^ 4) % 5) = 1 := by decide\n  have hrow := htab (n % 5).toNat (by omega)\n  rw [Int.toNat_of_nonneg (show 0 ≤ n % 5 by omega)] at hrow\n  have hres : ((n ^ 4) : Int) % 5 = 0 ∨ ((n ^ 4) : Int) % 5 = 1 := by\n    rw [hpow n 4]\n    exact hrow\n  exact hres\n",
+      "error": "",
+      "tactic": "have hpow (x : Int) (k : Nat) : x ^ k % 5 = (x % 5) ^ k % 5 := by\n  induction k with\n  | zero => simp only [Int.pow_zero]\n  | succ k ih =>\n    rw [Int.pow_succ, Int.mul_emod, ih, Int.pow_succ,\n        Int.mul_emod ((x % 5) ^ k) (x % 5), Int.emod_emod]\nhave htab : ∀ j0 : Nat, j0 < 5 → (((j0 : Int) ^ 4) % 5) = 0 ∨ (((j0 : Int) ^ 4) % 5) = 1 := by decide\nhave hrow := htab (n % 5).toNat (by omega)\nrw [Int.toNat_of_nonneg (show 0 ≤ n % 5 by omega)] at hrow\nhave hres : ((n ^ 4) : Int) % 5 = 0 ∨ ((n ^ 4) : Int) % 5 = 1 := by\n  rw [hpow n 4]\n  exact hrow\nexact hres",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "simp",
+        "rfl",
+        "split",
+        "norm_num",
+        "assumption",
+        "omega",
+        "grind",
+        "witness",
+        "apply",
+        "induction",
+        "ac_rfl",
+        "linarith",
+        "ring",
+        "decide",
+        "positivity",
+        "nlinarith",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "have hpow (x : Int) (k : Nat) : x ^ k % 5 = (x % 5) ^ k % 5 := by\n  induction k with\n  | zero => simp only [Int.pow_zero]\n  | succ k ih =>\n    rw [Int.pow_succ, Int.mul_emod, ih, Int.pow_succ,\n        Int.mul_emod ((x % 5) ^ k) (x % 5), Int.emod_emod]\nhave htab : ∀ j0 : Nat, j0 < 5 → (((j0 : Int) ^ 4) % 5) = 0 ∨ (((j0 : Int) ^ 4) % 5) = 1 := by decide\nhave hrow := htab (n % 5).toNat (by omega)\nrw [Int.toNat_of_nonneg (show 0 ≤ n % 5 by omega)] at hrow\nhave hres : ((n ^ 4) : Int) % 5 = 0 ∨ ((n ^ 4) : Int) % 5 = 1 := by\n  rw [hpow n 4]\n  exact hrow\nexact hres",
+          "ok": true,
+          "ms": 190.571
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 192.399
+    },
+    {
+      "id": "fresh_portable_12",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_12 (a b c : Nat) (h₁ : a ∣ b) (h₂ : b ∣ c) : a ∣ b ^ 2 + c ^ 3 := by\n  exact Nat.dvd_add (show a ∣ (b ^ 2) by rw [Nat.pow_succ]; exact Nat.dvd_mul_left_of_dvd (h₁) _) (show a ∣ (c ^ 3) by rw [Nat.pow_succ]; exact Nat.dvd_mul_left_of_dvd (Nat.dvd_trans (h₁) h₂) _)\n",
+      "error": "",
+      "tactic": "exact Nat.dvd_add (show a ∣ (b ^ 2) by rw [Nat.pow_succ]; exact Nat.dvd_mul_left_of_dvd (h₁) _) (show a ∣ (c ^ 3) by rw [Nat.pow_succ]; exact Nat.dvd_mul_left_of_dvd (Nat.dvd_trans (h₁) h₂) _)",
+      "axioms": [
+        "propext"
+      ],
+      "ranking": [
+        "apply",
+        "rewrite",
+        "split",
+        "simp",
+        "witness",
+        "assumption",
+        "ac_rfl",
+        "induction",
+        "decide",
+        "ring",
+        "positivity",
+        "norm_num",
+        "rfl",
+        "nlinarith",
+        "linarith",
+        "field_simp",
+        "grind",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "exact Nat.dvd_add (show a ∣ (b ^ 2) by rw [Nat.pow_succ]; exact Nat.dvd_mul_left_of_dvd (h₁) _) (show a ∣ (c ^ 3) by rw [Nat.pow_succ]; exact Nat.dvd_mul_left_of_dvd (Nat.dvd_trans (h₁) h₂) _)",
+          "ok": true,
+          "ms": 32.63
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 33.741
+    },
+    {
+      "id": "fresh_portable_13",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_13 (x y : Int) (hp : x * y = -36) (hs : x + y = 5) : (x - y) ^ 2 = 169 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "linarith",
+        "rewrite",
+        "nlinarith",
+        "omega",
+        "split",
+        "apply",
+        "decide",
+        "witness",
+        "simp",
+        "ring",
+        "field_simp",
+        "norm_num",
+        "assumption",
+        "ac_rfl",
+        "positivity",
+        "rfl",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 90.171
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 91.396
+    },
+    {
+      "id": "fresh_portable_14",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_14 : ∃ a b : Nat, 13 * a + 17 * b = 171 ∧ a < b := by\n  exact ⟨4, 7, by decide⟩\n",
+      "error": "",
+      "tactic": "exact ⟨4, 7, by decide⟩",
+      "axioms": [],
+      "ranking": [
+        "witness",
+        "grind",
+        "ac_rfl",
+        "split",
+        "decide",
+        "simp",
+        "apply",
+        "ring",
+        "rfl",
+        "omega",
+        "rewrite",
+        "induction",
+        "assumption",
+        "positivity",
+        "norm_num",
+        "nlinarith",
+        "field_simp",
+        "linarith"
+      ],
+      "trace": [
+        {
+          "label": "synthesis",
+          "tactic": "exact ⟨4, 7, by decide⟩",
+          "ok": true,
+          "ms": 16.084
+        }
+      ],
+      "label": "synthesis",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 19.517
+    },
+    {
+      "id": "fresh_portable_15",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_15 (n : Nat) (h : (n + 3) * (n + 8) = 150) : n = 7 := by\n  by_cases hlo : n < 7\n  · have := Nat.mul_le_mul (show n+3 ≤ 10-1 by omega) (show n+8 ≤ 15-1 by omega)\n    omega\n  by_cases hhi : 7 < n\n  · have := Nat.mul_le_mul (show 11 ≤ n+3 by omega) (show 16 ≤ n+8 by omega)\n    omega\n  omega\n",
+      "error": "",
+      "tactic": "by_cases hlo : n < 7\n· have := Nat.mul_le_mul (show n+3 ≤ 10-1 by omega) (show n+8 ≤ 15-1 by omega)\n  omega\nby_cases hhi : 7 < n\n· have := Nat.mul_le_mul (show 11 ≤ n+3 by omega) (show 16 ≤ n+8 by omega)\n  omega\nomega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "linarith",
+        "assumption",
+        "rewrite",
+        "split",
+        "field_simp",
+        "nlinarith",
+        "ac_rfl",
+        "grind",
+        "decide",
+        "witness",
+        "apply",
+        "norm_num",
+        "rfl",
+        "induction",
+        "simp",
+        "positivity",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "by_cases hlo : n < 7\n· have := Nat.mul_le_mul (show n+3 ≤ 10-1 by omega) (show n+8 ≤ 15-1 by omega)\n  omega\nby_cases hhi : 7 < n\n· have := Nat.mul_le_mul (show 11 ≤ n+3 by omega) (show 16 ≤ n+8 by omega)\n  omega\nomega",
+          "ok": true,
+          "ms": 203.934
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 204.544
+    },
+    {
+      "id": "fresh_portable_16",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem fresh_portable_16 (a b : Nat) (h₁ : a + b = 39) (h₂ : Nat.gcd a b = 13) (h₃ : a < b) : a = 13 ∧ b = 26 := by\n  have hdiv := Nat.gcd_dvd a b\n  rw [h₂] at hdiv\n  have hpos_left : a ≠ 0 := by\n    intro hz\n    rw [hz, Nat.gcd_zero_left] at h₂\n    omega\n  omega\n",
+      "error": "",
+      "tactic": "have hdiv := Nat.gcd_dvd a b\nrw [h₂] at hdiv\nhave hpos_left : a ≠ 0 := by\n  intro hz\n  rw [hz, Nat.gcd_zero_left] at h₂\n  omega\nomega",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "split",
+        "assumption",
+        "rewrite",
+        "ac_rfl",
+        "linarith",
+        "decide",
+        "witness",
+        "field_simp",
+        "apply",
+        "induction",
+        "rfl",
+        "norm_num",
+        "nlinarith",
+        "simp",
+        "grind",
+        "positivity",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "have hdiv := Nat.gcd_dvd a b\nrw [h₂] at hdiv\nhave hpos_left : a ≠ 0 := by\n  intro hz\n  rw [hz, Nat.gcd_zero_left] at h₂\n  omega\nomega",
+          "ok": true,
+          "ms": 196.74
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 198.86
+    }
+  ]
+}

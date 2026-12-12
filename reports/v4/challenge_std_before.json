@@ -1,0 +1,2173 @@
+{
+  "config": {
+    "dataset": "challenge_std",
+    "dataset_sha256": "91f3236eb3ba42601c1e5aebec4aa69ad58b03f50c30c74e1184f830c1e53431",
+    "search": "v2",
+    "schedule_sha256": "afa38755385dc80d83a57c1ff0cef1913a29372ae3a2fe205c68a30d5a6c84e5",
+    "lean": "leanprover/lean4:v4.36.0",
+    "model": "policy.json",
+    "model_sha256": "45c0fdb82edfbe583ac752b618864cb6d8ce84d668c728c835d8ae31034ebe58",
+    "order": "learned",
+    "timeout_s": 2,
+    "max_attempts": 18,
+    "startup_ms": 3673.382,
+    "restart_ms": 0.258,
+    "wall_s": 7.93
+  },
+  "summary": {
+    "total": 24,
+    "solved": 14,
+    "accuracy": 0.5833,
+    "first_try": 13,
+    "statuses": {
+      "proved": 14,
+      "failed": 10
+    },
+    "median_ms": 149.527,
+    "p95_ms": 396.343,
+    "mean_ms": 173.962,
+    "mean_attempts": 8.29
+  },
+  "records": [
+    {
+      "id": "challenge_std_01",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_01 : Nat.lcm 84 126 = Nat.gcd 756 1008 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "rfl",
+        "simp",
+        "rewrite",
+        "assumption",
+        "norm_num",
+        "apply",
+        "ac_rfl",
+        "witness",
+        "linarith",
+        "field_simp",
+        "nlinarith",
+        "positivity",
+        "ring",
+        "split",
+        "omega",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 23.745
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 27.987
+    },
+    {
+      "id": "challenge_std_02",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_02 : ((-407 : Int) % 23) * 23 + ((-407 : Int) / 23) = 143 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "rfl",
+        "omega",
+        "norm_num",
+        "simp",
+        "ring",
+        "rewrite",
+        "linarith",
+        "witness",
+        "apply",
+        "ac_rfl",
+        "field_simp",
+        "positivity",
+        "nlinarith",
+        "assumption",
+        "split",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 27.937
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 28.733
+    },
+    {
+      "id": "challenge_std_03",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_03 (a b : Nat) (h : b ≤ a) : (a - b) + (2 * b + 1) = a + b + 1 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "omega",
+        "apply",
+        "simp",
+        "split",
+        "ring",
+        "induction",
+        "witness",
+        "rfl",
+        "grind",
+        "ac_rfl",
+        "positivity",
+        "norm_num",
+        "assumption",
+        "decide",
+        "linarith",
+        "field_simp",
+        "nlinarith"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 58.16
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 61.385
+    },
+    {
+      "id": "challenge_std_04",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_04 (u v w : Int) (h : 5 * u + 3 ≤ v) (k : v < 2 * w) : 5 * u + 4 ≤ 2 * w := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "nlinarith",
+        "decide",
+        "assumption",
+        "witness",
+        "linarith",
+        "ac_rfl",
+        "norm_num",
+        "rewrite",
+        "apply",
+        "split",
+        "ring",
+        "positivity",
+        "field_simp",
+        "induction",
+        "simp",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 63.831
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 64.452
+    },
+    {
+      "id": "challenge_std_05",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_05 (m : Nat) : (m + 6) / 7 = m / 7 ∨ (m + 6) / 7 = m / 7 + 1 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rfl",
+        "norm_num",
+        "rewrite",
+        "simp",
+        "split",
+        "ac_rfl",
+        "induction",
+        "witness",
+        "assumption",
+        "grind",
+        "apply",
+        "positivity",
+        "ring",
+        "linarith",
+        "decide",
+        "field_simp",
+        "nlinarith"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 72.895
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 73.294
+    },
+    {
+      "id": "challenge_std_06",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_06 (p q : Nat) : (p + q) ^ 3 = p ^ 3 + 3 * p ^ 2 * q + 3 * p * q ^ 2 + q ^ 3 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "ac_rfl",
+        "rewrite",
+        "ring",
+        "simp",
+        "rfl",
+        "witness",
+        "split",
+        "induction",
+        "decide",
+        "apply",
+        "norm_num",
+        "positivity",
+        "linarith",
+        "nlinarith",
+        "field_simp",
+        "omega",
+        "assumption"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 217.359
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 217.741
+    },
+    {
+      "id": "challenge_std_07",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_07 (x y : Int) : (2 * x + y) ^ 2 - (2 * x - y) ^ 2 = 8 * x * y := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "rewrite",
+        "simp",
+        "ring",
+        "split",
+        "witness",
+        "ac_rfl",
+        "apply",
+        "linarith",
+        "rfl",
+        "induction",
+        "decide",
+        "positivity",
+        "nlinarith",
+        "norm_num",
+        "omega",
+        "field_simp",
+        "assumption"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 55.466
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 56.016
+    },
+    {
+      "id": "challenge_std_08",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_08 (t : Nat) (h : t % 9 = 4) (k : t < 40) (j : 19 < t) : t = 22 ∨ t = 31 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "split",
+        "ac_rfl",
+        "rewrite",
+        "decide",
+        "linarith",
+        "field_simp",
+        "witness",
+        "norm_num",
+        "rfl",
+        "apply",
+        "simp",
+        "positivity",
+        "nlinarith",
+        "induction",
+        "grind",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 78.742
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 79.385
+    },
+    {
+      "id": "challenge_std_09",
+      "status": "proved",
+      "passed": true,
+      "attempts": 6,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_09 (n : Nat) (h : n * n < 121) : n ≤ 10 := by\n  induction n <;> simp_all <;> grind\n",
+      "error": "",
+      "tactic": "induction n <;> simp_all <;> grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "apply",
+        "split",
+        "rewrite",
+        "assumption",
+        "decide",
+        "nlinarith",
+        "induction",
+        "ac_rfl",
+        "norm_num",
+        "grind",
+        "simp",
+        "witness",
+        "positivity",
+        "linarith",
+        "field_simp",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 36.546
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 4.229
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_eq",
+          "ok": false,
+          "ms": 4.603
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 5.192
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 4.864
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": true,
+          "ms": 91.969
+        }
+      ],
+      "label": "induction",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 365.112
+    },
+    {
+      "id": "challenge_std_10",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_10 (r s : Int) (h : r + s = 1) : r ^ 3 + s ^ 3 + 3 * r * s = 1 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "ac_rfl",
+        "rewrite",
+        "simp",
+        "witness",
+        "ring",
+        "split",
+        "apply",
+        "induction",
+        "assumption",
+        "norm_num",
+        "rfl",
+        "nlinarith",
+        "linarith",
+        "positivity",
+        "omega",
+        "field_simp",
+        "decide"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 82.336
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 82.899
+    },
+    {
+      "id": "challenge_std_11",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_11 (a b : Nat) (h : 5 ∣ a + 2 * b) (k : 5 ∣ b + 4 * a) : 5 ∣ a := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "witness",
+        "apply",
+        "nlinarith",
+        "decide",
+        "linarith",
+        "norm_num",
+        "rewrite",
+        "split",
+        "induction",
+        "field_simp",
+        "positivity",
+        "grind",
+        "simp",
+        "rfl",
+        "ring",
+        "ac_rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 120.555
+        }
+      ],
+      "label": "omega",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 121.2
+    },
+    {
+      "id": "challenge_std_12",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_12 : (7 ^ 1001 + 3 ^ 1001 : Nat) % 100 = 10 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "decide",
+        "grind",
+        "rfl",
+        "norm_num",
+        "simp",
+        "witness",
+        "apply",
+        "assumption",
+        "ring",
+        "nlinarith",
+        "linarith",
+        "rewrite",
+        "ac_rfl",
+        "field_simp",
+        "positivity",
+        "omega",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 41.525
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind",
+        "omega"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 42.195
+    },
+    {
+      "id": "challenge_std_13",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nm : Int\nh : ¬-1 * m + 2 = 0\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] ¬-1 * m + 2 = 0\n  [eqc] False propositions\n    [prop] -1 * m + 2 = 0\n  [cutsat] Assignment satisfying linear constraints\n    [assign] m := 0\n  [ring] Ring `Int`\n    [diseqs] Disequalities\n      [_] ¬-1 * m + 2 = 0",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "witness",
+        "ac_rfl",
+        "omega",
+        "grind",
+        "rfl",
+        "simp",
+        "rewrite",
+        "decide",
+        "split",
+        "apply",
+        "ring",
+        "norm_num",
+        "assumption",
+        "positivity",
+        "induction",
+        "linarith",
+        "nlinarith",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "witness",
+          "tactic": "refine ⟨7, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 34.472
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 18.789
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 5.528
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 26.111
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 4.109
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 8.496
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 5.234
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 3.708
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 2.981
+        },
+        {
+          "label": "witness",
+          "tactic": "refine ⟨4, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 16.683
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 22.937
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 11.131
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Rat.ofScientific_def]",
+          "ok": false,
+          "ms": 5.396
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_def",
+          "ok": false,
+          "ms": 5.397
+        },
+        {
+          "label": "witness",
+          "tactic": "refine ⟨14, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 15.77
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 13.333
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Rat.ofScientific_true_def]",
+          "ok": false,
+          "ms": 5.379
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_true_def",
+          "ok": false,
+          "ms": 5.235
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": true,
+      "elapsed_ms": 217.842
+    },
+    {
+      "id": "challenge_std_14",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_14 (n : Nat) : 3 ∣ n ∨ 3 ∣ (n + 1) ∨ 3 ∣ (n + 2) := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "apply",
+        "split",
+        "witness",
+        "norm_num",
+        "induction",
+        "simp",
+        "rewrite",
+        "decide",
+        "assumption",
+        "ring",
+        "rfl",
+        "positivity",
+        "ac_rfl",
+        "nlinarith",
+        "linarith",
+        "field_simp",
+        "grind"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 82.988
+        }
+      ],
+      "label": "omega",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 83.38
+    },
+    {
+      "id": "challenge_std_15",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "`grind` failed\ncase grind\na b : Nat\nh : 5 * a + 8 * b = 80\nha : 0 < a\nhb : 0 < b\nh_1 : ¬a * b = 40\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] 5 * a + 8 * b = 80\n    [prop] 1 ≤ a\n    [prop] 1 ≤ b\n    [prop] ¬a * b = 40\n  [eqc] True propositions\n    [prop] 1 ≤ a\n    [prop] 1 ≤ b\n  [eqc] False propositions\n    [prop] a * b = 40\n  [eqc] Equivalence classes\n    [eqc] {80, 5 * a + 8 * b}\n    [eqc] others\n      [eqc] {↑80, ↑(5 * a + 8 * b)}\n  [cutsat] Assignment satisfying linear constraints\n    [assign] a := 8\n    [assign] b := 5\n  [ring] Ring `Lean.Grind.Ring.OfSemiring.Q Nat`\n    [basis] Basis\n      [_] 5 * ↑a + 8 * ↑b + -80 = 0\n    [diseqs] Disequalities\n      [_] ¬-8 * ↑b ^ 2 + 80 * ↑b + -200 = 0",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "grind",
+        "linarith",
+        "split",
+        "witness",
+        "decide",
+        "simp",
+        "apply",
+        "induction",
+        "nlinarith",
+        "field_simp",
+        "ac_rfl",
+        "assumption",
+        "norm_num",
+        "positivity",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 57.611
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 6.96
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 4.9
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 8.981
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 4.22
+        },
+        {
+          "label": "induction",
+          "tactic": "induction a <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 88.513
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 16.428
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 6.58
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 5.567
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 40.159
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [ha]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 6.243
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 14.448
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.mul_comm",
+          "ok": false,
+          "ms": 4.793
+        },
+        {
+          "label": "induction",
+          "tactic": "induction b <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 98.692
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 6.758
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 10.59
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.mul_comm",
+          "ok": false,
+          "ms": 5.154
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.mul_comm]",
+          "ok": false,
+          "ms": 4.569
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 396.343
+    },
+    {
+      "id": "challenge_std_16",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem challenge_std_16 (u v : Int) (hu : u ≤ v) (hv : v ≤ u + 1) (h : u + v = -15) : u ^ 2 + v ^ 2 = 113 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "grind",
+        "omega",
+        "split",
+        "linarith",
+        "ac_rfl",
+        "nlinarith",
+        "apply",
+        "decide",
+        "simp",
+        "ring",
+        "field_simp",
+        "witness",
+        "norm_num",
+        "assumption",
+        "positivity",
+        "induction",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 75.462
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 76.168
+    },
+    {
+      "id": "challenge_std_17",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nx y : Nat\nhx : 0 < x\nhy : 0 < y\nh : x * y = 91\nleft : ¬x + y = 20\nright : ¬x + y = 92\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] 1 ≤ x\n    [prop] 1 ≤ y\n    [prop] x * y = 91\n    [prop] ¬x + y = 20\n    [prop] ¬x + y = 92\n  [eqc] True propositions\n    [prop] 1 ≤ x\n    [prop] 1 ≤ y\n  [eqc] False propositions\n    [prop] x + y = 20\n    [prop] x + y = 92\n  [eqc] Equivalence classes\n    [eqc] {91, x * y}\n    [eqc] others\n      [eqc] {↑91, ↑(x * y)}\n  [cutsat] Assignment satisfying linear constraints\n    [assign] x := 1\n    [assign] y := 1\n  [ring] Ring `Lean.Grind.Ring.OfSemiring.Q Nat`\n    [basis] Basis\n      [_] ↑x * ↑y + -91 = 0\n    [diseqs] Disequalities\n      [_] ¬↑x + ↑y + -20 = 0\n      [_] ¬↑x + ↑y + -92 = 0",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "split",
+        "grind",
+        "ac_rfl",
+        "apply",
+        "simp",
+        "decide",
+        "nlinarith",
+        "assumption",
+        "witness",
+        "rfl",
+        "linarith",
+        "induction",
+        "norm_num",
+        "positivity",
+        "field_simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 65.765
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 8.05
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [hx]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 5.0
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 17.622
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 6.312
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 13.724
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 7.315
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 7.451
+        },
+        {
+          "label": "induction",
+          "tactic": "induction x <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 87.5
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 30.378
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [hy]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 5.403
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.add_comm",
+          "ok": false,
+          "ms": 4.26
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 10.616
+        },
+        {
+          "label": "induction",
+          "tactic": "induction y <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 78.046
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 7.738
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.neg_add_cancel_left",
+          "ok": false,
+          "ms": 3.473
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 11.005
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Rat.add_comm]",
+          "ok": false,
+          "ms": 5.457
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 389.208
+    },
+    {
+      "id": "challenge_std_18",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nz : Int\nh : ¬-31 * z + z ^ 5 = 0\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] ¬-31 * z + z ^ 5 = 0\n  [eqc] False propositions\n    [prop] -31 * z + z ^ 5 = 0\n  [eqc] Equivalence classes\n    [eqc] {-31 * z + z ^ 5, z ^ 5 + -31 * z}\n  [ematch] E-matching patterns\n    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]\n    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]\n  [cutsat] Assignment satisfying linear constraints\n    [assign] z := 1\n    [assign] 「z ^ 5」 := 0\n  [ring] Ring `Int`\n    [diseqs] Disequalities\n      [_] ¬z ^ 5 + -31 * z = 0",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "witness",
+        "apply",
+        "simp",
+        "rewrite",
+        "omega",
+        "assumption",
+        "split",
+        "induction",
+        "rfl",
+        "norm_num",
+        "ring",
+        "linarith",
+        "nlinarith",
+        "positivity",
+        "decide",
+        "grind",
+        "ac_rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "witness",
+          "tactic": "refine ⟨z, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 47.586
+        },
+        {
+          "label": "apply",
+          "tactic": "first | exact Int.dvd_mul_right _ _ | exact Int.dvd_mul_left _ _",
+          "ok": false,
+          "ms": 22.903
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 4.245
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.dvd_pow]",
+          "ok": false,
+          "ms": 5.307
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 7.475
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 2.994
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 4.193
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 33.152
+        },
+        {
+          "label": "witness",
+          "tactic": "refine ⟨0, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 26.386
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.dvd_add <;> assumption",
+          "ok": false,
+          "ms": 8.077
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 5.479
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.pow_dvd_pow]",
+          "ok": false,
+          "ms": 2.775
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 30.733
+        },
+        {
+          "label": "witness",
+          "tactic": "refine ⟨1, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 27.999
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.dvd_pow",
+          "ok": false,
+          "ms": 5.273
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 3.579
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.pow_dvd_pow_iff]",
+          "ok": false,
+          "ms": 3.857
+        },
+        {
+          "label": "witness",
+          "tactic": "refine ⟨z + 1, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 28.612
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": true,
+      "elapsed_ms": 274.302
+    },
+    {
+      "id": "challenge_std_19",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "simp_all made no progress",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "simp",
+        "rewrite",
+        "apply",
+        "rfl",
+        "induction",
+        "split",
+        "ring",
+        "witness",
+        "norm_num",
+        "positivity",
+        "assumption",
+        "nlinarith",
+        "linarith",
+        "grind",
+        "omega",
+        "decide",
+        "field_simp",
+        "ac_rfl"
+      ],
+      "trace": [
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 25.315
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.gcd_add_one]",
+          "ok": false,
+          "ms": 5.124
+        },
+        {
+          "label": "apply",
+          "tactic": "first | exact Nat.gcd_dvd_left _ _ | exact Nat.gcd_dvd_right _ _ | apply Nat.dvd_gcd <;> assumption",
+          "ok": false,
+          "ms": 5.346
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 4.244
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 29.371
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 3.797
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 21.608
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 4.627
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 22.641
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 11.106
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.sign_natCast_add_one]",
+          "ok": false,
+          "ms": 2.707
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.gcd_add_one",
+          "ok": false,
+          "ms": 3.007
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 20.459
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 11.653
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_one_mul_add_one]",
+          "ok": false,
+          "ms": 4.457
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.sign_natCast_add_one",
+          "ok": false,
+          "ms": 3.833
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all [Nat.gcd_comm, Nat.lcm_comm]",
+          "ok": false,
+          "ms": 20.619
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.subNatNat_add_right]",
+          "ok": false,
+          "ms": 3.423
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": true,
+      "elapsed_ms": 208.643
+    },
+    {
+      "id": "challenge_std_20",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Invalid rewrite argument: Expected an equality or iff proof or definition name, but `ha` is a proof of\n  0 < a",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "apply",
+        "split",
+        "simp",
+        "omega",
+        "witness",
+        "induction",
+        "linarith",
+        "decide",
+        "ac_rfl",
+        "grind",
+        "positivity",
+        "norm_num",
+        "nlinarith",
+        "ring",
+        "field_simp",
+        "rfl",
+        "assumption"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [ha]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 9.881
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.self_add_pred",
+          "ok": false,
+          "ms": 4.604
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 7.704
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 5.027
+        },
+        {
+          "label": "induction",
+          "tactic": "induction a <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 85.225
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 11.798
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 21.425
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 4.301
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 3.661
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [hb]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 3.362
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.pred_add_self",
+          "ok": false,
+          "ms": 4.205
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 8.967
+        },
+        {
+          "label": "induction",
+          "tactic": "induction b <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 36.688
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 23.668
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.self_add_pred]",
+          "ok": false,
+          "ms": 3.959
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.sub_one_add_self",
+          "ok": false,
+          "ms": 3.806
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 7.9
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.pred_add_self]",
+          "ok": false,
+          "ms": 4.318
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": true,
+      "elapsed_ms": 254.518
+    },
+    {
+      "id": "challenge_std_21",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "split",
+        "simp",
+        "apply",
+        "witness",
+        "linarith",
+        "grind",
+        "assumption",
+        "nlinarith",
+        "induction",
+        "norm_num",
+        "decide",
+        "field_simp",
+        "ring",
+        "positivity",
+        "rfl",
+        "ac_rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 28.976
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 32.286
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 4.598
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 5.64
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.neg_emod_two",
+          "ok": false,
+          "ms": 8.771
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 5.263
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 6.3
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 13.118
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 26.056
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.neg_emod_two]",
+          "ok": false,
+          "ms": 3.923
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 6.093
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.emod_two_eq",
+          "ok": false,
+          "ms": 4.552
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.emod_two_eq]",
+          "ok": false,
+          "ms": 3.398
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 7.963
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.mod_two_not_eq_zero",
+          "ok": false,
+          "ms": 4.033
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.mod_two_not_eq_zero]",
+          "ok": false,
+          "ms": 3.082
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.mod_two_not_eq_one",
+          "ok": false,
+          "ms": 4.402
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.mod_two_not_eq_one]",
+          "ok": false,
+          "ms": 4.548
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 177.854
+    },
+    {
+      "id": "challenge_std_22",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nn : Nat\nh : 2 ≤ n\nleft : 2 ^ n + 1 ≤ n ^ 2\nright : ¬n = 3\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] 2 ≤ n\n    [prop] 2 ^ n + 1 ≤ n ^ 2\n    [prop] ¬n = 3\n    [prop] 1 ≤ 2 ^ n\n    [prop] 1 ≤ n → 2 ∣ 2 ^ n\n  [eqc] True propositions\n    [prop] 2 ≤ n\n    [prop] 2 ^ n + 1 ≤ n ^ 2\n    [prop] 2 ∣ 2 ^ n\n    [prop] 1 ≤ n\n    [prop] 1 ≤ 2 ^ n\n    [prop] 1 ≤ n → 2 ∣ 2 ^ n\n  [eqc] False propositions\n    [prop] n = 3\n  [ematch] E-matching patterns\n    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]\n    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]\n    [thm] Nat.dvd_mul_right_of_dvd: [@Dvd.dvd `[Nat] `[Nat.instDvd] #3 #2,\n         @HMul.hMul `[Nat] `[Nat] `[Nat] `[instHMul] #2 #0]\n    [thm] Nat.dvd_mul_left_of_dvd: [@Dvd.dvd `[Nat] `[Nat.instDvd] #3 #2,\n         @HMul.hMul `[Nat] `[Nat] `[Nat] `[instHMul] #0 #2]\n  [cutsat] Assignment satisfying linear constraints\n    [assign] n := 2\n    [assign",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "split",
+        "rewrite",
+        "simp",
+        "apply",
+        "omega",
+        "induction",
+        "witness",
+        "decide",
+        "ac_rfl",
+        "linarith",
+        "norm_num",
+        "rfl",
+        "positivity",
+        "ring",
+        "assumption",
+        "nlinarith",
+        "grind",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 59.791
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 4.364
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 6.433
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.sq_nonneg",
+          "ok": false,
+          "ms": 3.893
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 4.465
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 83.58
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 13.184
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 3.652
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 2.982
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 21.575
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.sq_nonneg]",
+          "ok": false,
+          "ms": 3.965
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 7.1
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.sq_nonnneg",
+          "ok": false,
+          "ms": 3.706
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.sq_nonnneg]",
+          "ok": false,
+          "ms": 3.285
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 6.49
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 3.267
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 3.125
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.pow_two_sub_pow_two",
+          "ok": false,
+          "ms": 2.733
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 242.3
+    },
+    {
+      "id": "challenge_std_23",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  m.gcd n\nin the target expression\n  m = 1\n\nm n : Nat\nh : m.gcd n = 1\nd : m ∣ n ^ 2\n⊢ m = 1",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "apply",
+        "split",
+        "assumption",
+        "simp",
+        "witness",
+        "induction",
+        "rfl",
+        "norm_num",
+        "ac_rfl",
+        "positivity",
+        "grind",
+        "omega",
+        "decide",
+        "field_simp",
+        "nlinarith",
+        "linarith",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [h]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 11.583
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.Coprime.eq_one_of_dvd",
+          "ok": false,
+          "ms": 3.458
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 3.21
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 5.29
+        },
+        {
+          "label": "induction",
+          "tactic": "induction m <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 62.078
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 4.676
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 3.122
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 21.219
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 4.63
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [d]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 3.827
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.eq_one_of_dvd_one",
+          "ok": false,
+          "ms": 3.255
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 5.754
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 23.358
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 18.901
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.Coprime.eq_one_of_dvd]",
+          "ok": false,
+          "ms": 3.201
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.eq_one_of_mul_eq_one_right",
+          "ok": false,
+          "ms": 3.48
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 6.034
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.eq_one_of_dvd_one]",
+          "ok": false,
+          "ms": 3.831
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": true,
+      "elapsed_ms": 195.281
+    },
+    {
+      "id": "challenge_std_24",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "`grind` failed\ncase grind.1\nn : Nat\nh_1 : ¬(n + 1) % 4 = 3\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] ¬(n + 1) % 4 = 3 ∨ ¬(n + 1) % 3 = 1\n    [prop] (↑n + 1) % 3 + -2 ≤ 0\n    [prop] -1 * ((↑n + 1) % 3) ≤ 0\n    [prop] -1 * ↑n + 3 * ((↑n + 1) / 3) + (↑n + 1) % 3 + -1 = 0\n    [prop] (↑n + 1) % 4 + -3 ≤ 0\n    [prop] -1 * ((↑n + 1) % 4) ≤ 0\n    [prop] -1 * ↑n + 4 * ((↑n + 1) / 4) + (↑n + 1) % 4 + -1 = 0\n    [prop] ¬(n + 1) % 4 = 3\n  [eqc] True propositions\n    [prop] ¬(n + 1) % 4 = 3\n    [prop] ¬(n + 1) % 4 = 3 ∨ ¬(n + 1) % 3 = 1\n    [prop] (↑n + 1) % 3 + -2 ≤ 0\n    [prop] (↑n + 1) % 4 + -3 ≤ 0\n    [prop] -1 * ((↑n + 1) % 3) ≤ 0\n    [prop] -1 * ((↑n + 1) % 4) ≤ 0\n  [eqc] False propositions\n    [prop] (n + 1) % 4 = 3\n  [eqc] Equivalence classes\n    [eqc] others\n      [eqc] {0, -1 * ↑n + 3 * ((↑n + 1) / 3) + (↑n + 1) % 3 + -1, -1 * ↑n + 4 * ((↑n + 1) / 4) + (↑n + 1) % 4 + -1}\n  [cases] Case analyses\n    [cases] [1/2]: ¬(n + 1) % 4 = 3 ∨ ¬(n + 1) % 3 = 1\n      [cases]",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "witness",
+        "split",
+        "simp",
+        "induction",
+        "rewrite",
+        "omega",
+        "apply",
+        "decide",
+        "rfl",
+        "assumption",
+        "norm_num",
+        "ac_rfl",
+        "positivity",
+        "grind",
+        "ring",
+        "nlinarith",
+        "field_simp",
+        "linarith"
+      ],
+      "trace": [
+        {
+          "label": "witness",
+          "tactic": "refine ⟨n + 1, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 79.721
+        },
+        {
+          "label": "split",
+          "tactic": "constructor <;> first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 57.443
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 18.323
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 87.553
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 4.416
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 7.133
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 3.359
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 4.326
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 3.262
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 19.753
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 36.122
+        },
+        {
+          "label": "witness",
+          "tactic": "refine ⟨n, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 13.027
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 15.533
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.ediv_emod_unique]",
+          "ok": false,
+          "ms": 5.285
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.ediv_emod_unique",
+          "ok": false,
+          "ms": 4.285
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 35.452
+        },
+        {
+          "label": "witness",
+          "tactic": "refine ⟨0, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 17.089
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 20.197
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": true,
+      "elapsed_ms": 438.857
+    }
+  ]
+}

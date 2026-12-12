@@ -1,0 +1,1219 @@
+{
+  "config": {
+    "dataset": "real_valid",
+    "dataset_sha256": "270e3bd5c910ac95f8fd9c9381716bf5c84f3a67552f4dc99f39a5fc58870093",
+    "lean": "leanprover/lean4:v4.36.0",
+    "model": "base.json",
+    "model_sha256": "c6a2775a0629fb8f21b7c5c4e17a6cc400e853fa4cea1353ea7d2436e9affba5",
+    "order": "learned",
+    "timeout_s": 4.0,
+    "max_attempts": 18,
+    "startup_ms": 26980.131,
+    "restart_ms": 0.219,
+    "wall_s": 41.312
+  },
+  "summary": {
+    "total": 20,
+    "solved": 19,
+    "accuracy": 0.95,
+    "first_try": 12,
+    "statuses": {
+      "proved": 19,
+      "failed": 1
+    },
+    "median_ms": 444.086,
+    "p95_ms": 1757.079,
+    "mean_ms": 705.859,
+    "mean_attempts": 3.6
+  },
+  "records": [
+    {
+      "id": "mathd_algebra_101",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_101 (x : ℝ) (h₀ : x ^ 2 - 5 * x - 4 ≤ 10) : x ≥ -2 ∧ x ≤ 7 := by\n  constructor <;> first | linarith | nlinarith\n",
+      "error": "",
+      "tactic": "constructor <;> first | linarith | nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "split",
+        "apply",
+        "rewrite",
+        "assumption",
+        "decide",
+        "witness",
+        "norm_num",
+        "induction",
+        "ac_rfl",
+        "positivity",
+        "ring",
+        "linarith",
+        "grind",
+        "simp",
+        "nlinarith",
+        "field_simp",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "split",
+          "tactic": "constructor <;> first | linarith | nlinarith",
+          "ok": true,
+          "ms": 1749.927
+        }
+      ],
+      "label": "split",
+      "elapsed_ms": 1757.079
+    },
+    {
+      "id": "mathd_algebra_104",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_104 (x : ℝ) (h₀ : 125 / 8 = x / 12) : x = 375 / 2 := by\n  linarith\n",
+      "error": "",
+      "tactic": "linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "split",
+        "decide",
+        "rewrite",
+        "apply",
+        "witness",
+        "norm_num",
+        "ac_rfl",
+        "grind",
+        "induction",
+        "ring",
+        "linarith",
+        "positivity",
+        "simp",
+        "rfl",
+        "nlinarith",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": true,
+          "ms": 552.369
+        }
+      ],
+      "label": "linarith",
+      "elapsed_ms": 558.037
+    },
+    {
+      "id": "mathd_algebra_109",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_109 (a b : ℝ) (h₀ : 3 * a + 2 * b = 12) (h₁ : a = 4) : b = 0 := by\n  linarith\n",
+      "error": "",
+      "tactic": "linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "split",
+        "rewrite",
+        "witness",
+        "apply",
+        "assumption",
+        "simp",
+        "induction",
+        "decide",
+        "norm_num",
+        "linarith",
+        "positivity",
+        "ring",
+        "nlinarith",
+        "grind",
+        "rfl",
+        "ac_rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": true,
+          "ms": 178.298
+        }
+      ],
+      "label": "linarith",
+      "elapsed_ms": 184.253
+    },
+    {
+      "id": "mathd_algebra_11",
+      "status": "proved",
+      "passed": true,
+      "attempts": 5,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_11 (a b : ℝ) (h₀ : a ≠ b) (h₁ : a ≠ 2 * b) (h₂ : (4 * a + 3 * b) / (a - 2 * b) = 5) : (a + 11 * b) / (a - b) = 2 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "rewrite",
+        "witness",
+        "split",
+        "ac_rfl",
+        "ring",
+        "apply",
+        "decide",
+        "norm_num",
+        "linarith",
+        "positivity",
+        "simp",
+        "assumption",
+        "nlinarith",
+        "induction",
+        "rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 105.151
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 159.866
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp at * <;> nlinarith",
+          "ok": false,
+          "ms": 783.33
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 32.737
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 221.159
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 1312.256
+    },
+    {
+      "id": "mathd_algebra_116",
+      "status": "proved",
+      "passed": true,
+      "attempts": 11,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_116 (k x : ℝ) (h₀ : x = (13 - Real.sqrt 131) / 4) (h₁ : 2 * x ^ 2 - 13 * x + k = 0) : k = 19 / 4 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "decide",
+        "assumption",
+        "split",
+        "rewrite",
+        "witness",
+        "norm_num",
+        "ac_rfl",
+        "apply",
+        "grind",
+        "linarith",
+        "positivity",
+        "nlinarith",
+        "ring",
+        "simp",
+        "induction",
+        "rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 62.571
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 124.149
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 286.512
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 218.926
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 139.39
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 40.857
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 43.293
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 36.885
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 41.28
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 55.373
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 223.316
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 1278.085
+    },
+    {
+      "id": "mathd_algebra_119",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_119 (d e : ℝ) (h₀ : 2 * d = 17 * e - 8) (h₁ : 2 * e = d - 9) : e = 2 := by\n  linarith\n",
+      "error": "",
+      "tactic": "linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "apply",
+        "split",
+        "assumption",
+        "witness",
+        "decide",
+        "ac_rfl",
+        "norm_num",
+        "grind",
+        "induction",
+        "linarith",
+        "ring",
+        "positivity",
+        "simp",
+        "nlinarith",
+        "rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": true,
+          "ms": 161.81
+        }
+      ],
+      "label": "linarith",
+      "elapsed_ms": 168.292
+    },
+    {
+      "id": "mathd_algebra_126",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_126 (x y : ℝ) (h₀ : 2 * 3 = x - 9) (h₁ : 2 * -5 = y + 1) : x = 15 ∧ y = -11 := by\n  constructor <;> first | linarith | nlinarith\n",
+      "error": "",
+      "tactic": "constructor <;> first | linarith | nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "split",
+        "decide",
+        "assumption",
+        "ac_rfl",
+        "rewrite",
+        "witness",
+        "norm_num",
+        "grind",
+        "apply",
+        "simp",
+        "linarith",
+        "rfl",
+        "induction",
+        "ring",
+        "positivity",
+        "nlinarith",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "split",
+          "tactic": "constructor <;> first | linarith | nlinarith",
+          "ok": true,
+          "ms": 181.78
+        }
+      ],
+      "label": "split",
+      "elapsed_ms": 187.14
+    },
+    {
+      "id": "mathd_algebra_181",
+      "status": "proved",
+      "passed": true,
+      "attempts": 3,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_181 (n : ℝ) (h₀ : n ≠ 3) (h₁ : (n + 5) / (n - 3) = 2) : n = 11 := by\n  field_simp at * <;> nlinarith\n",
+      "error": "",
+      "tactic": "field_simp at * <;> nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "split",
+        "rewrite",
+        "ac_rfl",
+        "witness",
+        "decide",
+        "apply",
+        "norm_num",
+        "linarith",
+        "positivity",
+        "induction",
+        "grind",
+        "ring",
+        "simp",
+        "rfl",
+        "nlinarith",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 89.62
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 88.65
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp at * <;> nlinarith",
+          "ok": true,
+          "ms": 297.57
+        }
+      ],
+      "label": "field_simp",
+      "elapsed_ms": 481.888
+    },
+    {
+      "id": "mathd_algebra_190",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_190 : ((3 : ℝ) / 8 + 7 / 8) / (4 / 5) = 25 / 16 := by\n  norm_num\n",
+      "error": "",
+      "tactic": "norm_num",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "decide",
+        "omega",
+        "rfl",
+        "assumption",
+        "norm_num",
+        "ac_rfl",
+        "witness",
+        "grind",
+        "simp",
+        "apply",
+        "ring",
+        "positivity",
+        "rewrite",
+        "field_simp",
+        "linarith",
+        "nlinarith",
+        "split",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": true,
+          "ms": 58.643
+        }
+      ],
+      "label": "norm_num",
+      "elapsed_ms": 61.809
+    },
+    {
+      "id": "mathd_algebra_234",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_234 (d : ℝ) (h₀ : 27 / 125 * d = 9 / 25) : 3 / 5 * d ^ 3 = 25 / 9 := by\n  have hv0 : d = 5 / 3 := by linarith\n  norm_num [hv0]\n",
+      "error": "",
+      "tactic": "have hv0 : d = 5 / 3 := by linarith\nnorm_num [hv0]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "assumption",
+        "decide",
+        "norm_num",
+        "ring",
+        "split",
+        "rewrite",
+        "witness",
+        "apply",
+        "rfl",
+        "positivity",
+        "ac_rfl",
+        "linarith",
+        "nlinarith",
+        "field_simp",
+        "simp",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "have hv0 : d = 5 / 3 := by linarith\nnorm_num [hv0]",
+          "ok": true,
+          "ms": 447.408
+        }
+      ],
+      "label": "linarith",
+      "elapsed_ms": 453.965
+    },
+    {
+      "id": "mathd_algebra_251",
+      "status": "proved",
+      "passed": true,
+      "attempts": 3,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_251 (x : ℝ) (h₀ : x ≠ 0) (h₁ : 3 + 1 / x = 7 / x) : x = 2 := by\n  field_simp at * <;> nlinarith\n",
+      "error": "",
+      "tactic": "field_simp at * <;> nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "split",
+        "apply",
+        "simp",
+        "witness",
+        "assumption",
+        "norm_num",
+        "decide",
+        "induction",
+        "ac_rfl",
+        "linarith",
+        "ring",
+        "positivity",
+        "nlinarith",
+        "field_simp",
+        "rfl",
+        "grind"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 68.584
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 128.861
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp at * <;> nlinarith",
+          "ok": true,
+          "ms": 213.623
+        }
+      ],
+      "label": "field_simp",
+      "elapsed_ms": 415.968
+    },
+    {
+      "id": "mathd_algebra_267",
+      "status": "proved",
+      "passed": true,
+      "attempts": 13,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_267 (x : ℝ) (h₀ : x ≠ 1) (h₁ : x ≠ -2) (h₂ : (x + 1) / (x - 1) = (x - 2) / (x + 2)) : x = 0 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "apply",
+        "rewrite",
+        "split",
+        "simp",
+        "witness",
+        "induction",
+        "norm_num",
+        "decide",
+        "linarith",
+        "positivity",
+        "ac_rfl",
+        "rfl",
+        "ring",
+        "nlinarith",
+        "field_simp",
+        "assumption",
+        "grind"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 63.999
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 109.252
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp at * <;> nlinarith",
+          "ok": false,
+          "ms": 315.399
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 26.341
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.eq_zero_of_add_eq_zero_left",
+          "ok": false,
+          "ms": 31.829
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 26.862
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 94.397
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 31.73
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 43.515
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 27.899
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 55.905
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 31.127
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 186.028
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 1050.037
+    },
+    {
+      "id": "mathd_algebra_37",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_37 (x y : ℝ) (h₀ : x + y = 7) (h₁ : 3 * x + y = 45) : x ^ 2 - y ^ 2 = 217 := by\n  have hv0 : x = 19 := by linarith\n  have hv1 : y = -12 := by linarith\n  norm_num [hv0, hv1]\n",
+      "error": "",
+      "tactic": "have hv0 : x = 19 := by linarith\nhave hv1 : y = -12 := by linarith\nnorm_num [hv0, hv1]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "omega",
+        "split",
+        "rewrite",
+        "decide",
+        "witness",
+        "norm_num",
+        "ring",
+        "assumption",
+        "apply",
+        "simp",
+        "linarith",
+        "positivity",
+        "ac_rfl",
+        "nlinarith",
+        "induction",
+        "rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "have hv0 : x = 19 := by linarith\nhave hv1 : y = -12 := by linarith\nnorm_num [hv0, hv1]",
+          "ok": true,
+          "ms": 427.694
+        }
+      ],
+      "label": "linarith",
+      "elapsed_ms": 438.043
+    },
+    {
+      "id": "mathd_algebra_410",
+      "status": "proved",
+      "passed": true,
+      "attempts": 3,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_410 (x y : ℝ) (h₀ : y = x ^ 2 - 6 * x + 13) : 4 ≤ y := by\n  nlinarith [sq_nonneg (2 * x - 6)]\n",
+      "error": "",
+      "tactic": "nlinarith [sq_nonneg (2 * x - 6)]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "apply",
+        "witness",
+        "decide",
+        "rewrite",
+        "norm_num",
+        "split",
+        "positivity",
+        "induction",
+        "linarith",
+        "nlinarith",
+        "ring",
+        "simp",
+        "ac_rfl",
+        "field_simp",
+        "grind",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 35.061
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 44.851
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith [sq_nonneg (2 * x - 6)]",
+          "ok": true,
+          "ms": 365.166
+        }
+      ],
+      "label": "nlinarith",
+      "elapsed_ms": 450.129
+    },
+    {
+      "id": "mathd_algebra_421",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "linarith failed to find a contradiction\ncase h1\na b c d : ℝ\nh₀ : b = a ^ 2 + 4 * a + 6\nh₁ : b = 1 / 2 * a ^ 2 + a + 6\nh₂ : d = c ^ 2 + 4 * c + 6\nh₃ : d = 1 / 2 * c ^ 2 + c + 6\nh₄ : a < c\na✝ : c - a < 6\n⊢ False\nfailed",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "assumption",
+        "split",
+        "decide",
+        "rewrite",
+        "witness",
+        "grind",
+        "apply",
+        "norm_num",
+        "nlinarith",
+        "linarith",
+        "simp",
+        "positivity",
+        "ring",
+        "ac_rfl",
+        "rfl",
+        "field_simp",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 662.333
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 281.841
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 94.163
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 93.13
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 118.45
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 109.283
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 302.07
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 114.196
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 114.879
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 315.032
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 215.566
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 137.771
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 123.515
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 158.995
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 276.749
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.sub_eq_of_eq_add",
+          "ok": false,
+          "ms": 62.276
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> omega",
+          "ok": false,
+          "ms": 298.12
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 346.656
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 3834.343
+    },
+    {
+      "id": "mathd_algebra_455",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_455 (x : ℝ) (h₀ : 2 * (2 * (2 * (2 * x))) = 48) : x = 3 := by\n  linarith\n",
+      "error": "",
+      "tactic": "linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "split",
+        "decide",
+        "apply",
+        "rewrite",
+        "grind",
+        "assumption",
+        "ac_rfl",
+        "witness",
+        "norm_num",
+        "simp",
+        "rfl",
+        "positivity",
+        "linarith",
+        "nlinarith",
+        "ring",
+        "induction",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": true,
+          "ms": 142.738
+        }
+      ],
+      "label": "linarith",
+      "elapsed_ms": 149.949
+    },
+    {
+      "id": "mathd_algebra_51",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_51 (a b : ℝ) (h₀ : 0 < a ∧ 0 < b) (h₁ : a + b = 35) (h₂ : a = 2 / 5 * b) : b - a = 15 := by\n  linarith\n",
+      "error": "",
+      "tactic": "linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "split",
+        "rewrite",
+        "apply",
+        "witness",
+        "decide",
+        "assumption",
+        "grind",
+        "norm_num",
+        "simp",
+        "induction",
+        "linarith",
+        "ac_rfl",
+        "ring",
+        "positivity",
+        "nlinarith",
+        "rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": true,
+          "ms": 304.63
+        }
+      ],
+      "label": "linarith",
+      "elapsed_ms": 310.362
+    },
+    {
+      "id": "mathd_algebra_510",
+      "status": "proved",
+      "passed": true,
+      "attempts": 4,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_510 (x y : ℝ) (h₀ : x + y = 13) (h₁ : x * y = 24) : Real.sqrt (x ^ 2 + y ^ 2) = 11 := by\n  apply (Real.sqrt_eq_iff_mul_self_eq_of_pos (by norm_num)).mpr\n  nlinarith\n",
+      "error": "",
+      "tactic": "apply (Real.sqrt_eq_iff_mul_self_eq_of_pos (by norm_num)).mpr\nnlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "rewrite",
+        "split",
+        "decide",
+        "omega",
+        "apply",
+        "ac_rfl",
+        "ring",
+        "simp",
+        "norm_num",
+        "assumption",
+        "witness",
+        "positivity",
+        "linarith",
+        "nlinarith",
+        "induction",
+        "rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 136.379
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 41.056
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 56.903
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "apply (Real.sqrt_eq_iff_mul_self_eq_of_pos (by norm_num)).mpr\nnlinarith",
+          "ok": true,
+          "ms": 416.134
+        }
+      ],
+      "label": "nlinarith",
+      "elapsed_ms": 655.864
+    },
+    {
+      "id": "mathd_algebra_55",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_55 (q p : ℝ) (h₀ : q = 2 - 4 + 6 - 8 + 10 - 12 + 14) (h₁ : p = 3 - 6 + 9 - 12 + 15 - 18 + 21) : q / p = 2 / 3 := by\n  have hv0 : q = 8 := by linarith\n  have hv1 : p = 12 := by linarith\n  norm_num [hv0, hv1]\n",
+      "error": "",
+      "tactic": "have hv0 : q = 8 := by linarith\nhave hv1 : p = 12 := by linarith\nnorm_num [hv0, hv1]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "assumption",
+        "split",
+        "decide",
+        "witness",
+        "apply",
+        "norm_num",
+        "ac_rfl",
+        "linarith",
+        "positivity",
+        "ring",
+        "grind",
+        "induction",
+        "nlinarith",
+        "simp",
+        "rfl",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "have hv0 : q = 8 := by linarith\nhave hv1 : p = 12 := by linarith\nnorm_num [hv0, hv1]",
+          "ok": true,
+          "ms": 239.078
+        }
+      ],
+      "label": "linarith",
+      "elapsed_ms": 249.67
+    },
+    {
+      "id": "mathd_algebra_568",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_568 (a : ℝ) : (a - 1) * (a + 1) * (a + 2) - (a - 2) * (a + 1) = a ^ 3 + a ^ 2 := by\n  ring\n",
+      "error": "",
+      "tactic": "ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "simp",
+        "rewrite",
+        "split",
+        "apply",
+        "rfl",
+        "ring",
+        "norm_num",
+        "witness",
+        "omega",
+        "induction",
+        "ac_rfl",
+        "linarith",
+        "positivity",
+        "decide",
+        "nlinarith",
+        "field_simp",
+        "assumption"
+      ],
+      "trace": [
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": true,
+          "ms": 104.608
+        }
+      ],
+      "label": "ring",
+      "elapsed_ms": 120.012
+    }
+  ]
+}

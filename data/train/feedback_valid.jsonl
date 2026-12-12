@@ -1,0 +1,26 @@
+{"id": "mathd_algebra_123", "label": "omega", "tactic": "omega"}
+{"id": "mathd_algebra_144", "label": "omega", "tactic": "omega"}
+{"id": "mathd_algebra_15", "label": "rewrite", "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all"}
+{"id": "mathd_numbertheory_101", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_102", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_110", "label": "omega", "tactic": "omega"}
+{"id": "mathd_numbertheory_132", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_136", "label": "omega", "tactic": "omega"}
+{"id": "mathd_numbertheory_188", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_198", "label": "grind", "tactic": "grind"}
+{"id": "mathd_numbertheory_200", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_202", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_236", "label": "grind", "tactic": "grind"}
+{"id": "mathd_numbertheory_269", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_284", "label": "omega", "tactic": "omega"}
+{"id": "mathd_numbertheory_30", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_33", "label": "omega", "tactic": "omega"}
+{"id": "mathd_numbertheory_335", "label": "omega", "tactic": "omega"}
+{"id": "mathd_numbertheory_37", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_370", "label": "omega", "tactic": "omega"}
+{"id": "mathd_numbertheory_45", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_458", "label": "omega", "tactic": "omega"}
+{"id": "mathd_numbertheory_640", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_81", "label": "decide", "tactic": "decide"}
+{"id": "mathd_numbertheory_92", "label": "omega", "tactic": "omega"}
+{"id": "mathd_numbertheory_961", "label": "decide", "tactic": "decide"}

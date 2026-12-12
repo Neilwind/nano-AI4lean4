@@ -1,0 +1,422 @@
+[
+  {
+    "id": "mathd_algebra_101",
+    "trials": {
+      "grind": [
+        false,
+        404.407
+      ],
+      "grind only": [
+        false,
+        136.786
+      ],
+      "grind -ematch": [
+        false,
+        131.764
+      ],
+      "grind (splits := 0)": [
+        false,
+        138.095
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_104",
+    "trials": {
+      "grind only": [
+        true,
+        257.911
+      ],
+      "grind -ematch": [
+        false,
+        183.411
+      ],
+      "grind (splits := 0)": [
+        true,
+        158.803
+      ],
+      "grind": [
+        true,
+        172.85
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_109",
+    "trials": {
+      "grind -ematch": [
+        false,
+        169.13
+      ],
+      "grind (splits := 0)": [
+        true,
+        153.049
+      ],
+      "grind": [
+        true,
+        179.485
+      ],
+      "grind only": [
+        true,
+        334.555
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_11",
+    "trials": {
+      "grind (splits := 0)": [
+        true,
+        259.096
+      ],
+      "grind": [
+        true,
+        257.244
+      ],
+      "grind only": [
+        true,
+        242.663
+      ],
+      "grind -ematch": [
+        false,
+        272.641
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_116",
+    "trials": {
+      "grind": [
+        true,
+        259.85
+      ],
+      "grind only": [
+        false,
+        208.432
+      ],
+      "grind -ematch": [
+        false,
+        212.642
+      ],
+      "grind (splits := 0)": [
+        true,
+        190.239
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_119",
+    "trials": {
+      "grind only": [
+        true,
+        163.087
+      ],
+      "grind -ematch": [
+        false,
+        147.518
+      ],
+      "grind (splits := 0)": [
+        true,
+        166.442
+      ],
+      "grind": [
+        true,
+        159.689
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_126",
+    "trials": {
+      "grind -ematch": [
+        false,
+        206.63
+      ],
+      "grind (splits := 0)": [
+        true,
+        257.447
+      ],
+      "grind": [
+        true,
+        194.389
+      ],
+      "grind only": [
+        true,
+        155.108
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_181",
+    "trials": {
+      "grind (splits := 0)": [
+        true,
+        153.05
+      ],
+      "grind": [
+        true,
+        159.734
+      ],
+      "grind only": [
+        true,
+        172.289
+      ],
+      "grind -ematch": [
+        false,
+        176.199
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_190",
+    "trials": {
+      "grind": [
+        true,
+        205.366
+      ],
+      "grind only": [
+        true,
+        272.674
+      ],
+      "grind -ematch": [
+        false,
+        287.549
+      ],
+      "grind (splits := 0)": [
+        true,
+        201.148
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_234",
+    "trials": {
+      "grind only": [
+        true,
+        224.997
+      ],
+      "grind -ematch": [
+        false,
+        175.368
+      ],
+      "grind (splits := 0)": [
+        true,
+        211.222
+      ],
+      "grind": [
+        true,
+        176.968
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_251",
+    "trials": {
+      "grind -ematch": [
+        false,
+        322.638
+      ],
+      "grind (splits := 0)": [
+        true,
+        167.474
+      ],
+      "grind": [
+        true,
+        213.518
+      ],
+      "grind only": [
+        true,
+        153.93
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_267",
+    "trials": {
+      "grind (splits := 0)": [
+        true,
+        212.29
+      ],
+      "grind": [
+        true,
+        269.052
+      ],
+      "grind only": [
+        true,
+        234.848
+      ],
+      "grind -ematch": [
+        false,
+        200.082
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_37",
+    "trials": {
+      "grind": [
+        true,
+        293.572
+      ],
+      "grind only": [
+        true,
+        221.983
+      ],
+      "grind -ematch": [
+        false,
+        198.358
+      ],
+      "grind (splits := 0)": [
+        true,
+        181.577
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_410",
+    "trials": {
+      "grind only": [
+        false,
+        182.237
+      ],
+      "grind -ematch": [
+        false,
+        185.452
+      ],
+      "grind (splits := 0)": [
+        false,
+        176.345
+      ],
+      "grind": [
+        false,
+        183.413
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_421",
+    "trials": {
+      "grind -ematch": [
+        false,
+        274.19
+      ],
+      "grind (splits := 0)": [
+        false,
+        171.311
+      ],
+      "grind": [
+        false,
+        218.917
+      ],
+      "grind only": [
+        false,
+        147.061
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_455",
+    "trials": {
+      "grind (splits := 0)": [
+        true,
+        166.648
+      ],
+      "grind": [
+        true,
+        158.567
+      ],
+      "grind only": [
+        true,
+        147.828
+      ],
+      "grind -ematch": [
+        false,
+        142.364
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_51",
+    "trials": {
+      "grind": [
+        true,
+        199.771
+      ],
+      "grind only": [
+        true,
+        197.498
+      ],
+      "grind -ematch": [
+        false,
+        226.679
+      ],
+      "grind (splits := 0)": [
+        true,
+        171.132
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_510",
+    "trials": {
+      "grind only": [
+        false,
+        183.374
+      ],
+      "grind -ematch": [
+        false,
+        249.427
+      ],
+      "grind (splits := 0)": [
+        false,
+        336.428
+      ],
+      "grind": [
+        false,
+        243.566
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_55",
+    "trials": {
+      "grind -ematch": [
+        false,
+        321.973
+      ],
+      "grind (splits := 0)": [
+        false,
+        244.905
+      ],
+      "grind": [
+        true,
+        307.402
+      ],
+      "grind only": [
+        true,
+        361.948
+      ]
+    }
+  },
+  {
+    "id": "mathd_algebra_568",
+    "trials": {
+      "grind (splits := 0)": [
+        true,
+        195.441
+      ],
+      "grind": [
+        true,
+        201.445
+      ],
+      "grind only": [
+        true,
+        200.729
+      ],
+      "grind -ematch": [
+        false,
+        192.38
+      ]
+    }
+  }
+]

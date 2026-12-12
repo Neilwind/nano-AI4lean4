@@ -1,0 +1,1719 @@
+{
+  "config": {
+    "dataset": "portable_valid",
+    "dataset_sha256": "99fc735c7b1061f289bbb4a9ec2b505cf65a4f9cd0528e5d9dd07624ef4e6f80",
+    "search": "v5",
+    "schedule_sha256": "afa38755385dc80d83a57c1ff0cef1913a29372ae3a2fe205c68a30d5a6c84e5",
+    "lean": "leanprover/lean4:v4.36.0",
+    "model": "policy.json",
+    "model_sha256": "45c0fdb82edfbe583ac752b618864cb6d8ce84d668c728c835d8ae31034ebe58",
+    "order": "learned",
+    "timeout_s": 2.0,
+    "max_attempts": 18,
+    "startup_ms": 3329.286,
+    "restart_ms": 0.326,
+    "wall_s": 7.819
+  },
+  "summary": {
+    "total": 34,
+    "solved": 33,
+    "accuracy": 0.9706,
+    "first_try": 33,
+    "statuses": {
+      "proved": 33,
+      "failed": 1
+    },
+    "median_ms": 55.527,
+    "p95_ms": 422.316,
+    "mean_ms": 129.99,
+    "mean_attempts": 1.5
+  },
+  "records": [
+    {
+      "id": "mathd_algebra_123",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_123 (a b : Nat) (h₀ : 0 < a ∧ 0 < b) (h₁ : a + b = 20) (h₂ : a = 3 * b) : a - b = 10 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "linarith",
+        "split",
+        "witness",
+        "apply",
+        "decide",
+        "grind",
+        "simp",
+        "nlinarith",
+        "induction",
+        "field_simp",
+        "assumption",
+        "norm_num",
+        "rfl",
+        "positivity",
+        "ac_rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 78.906
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 85.686
+    },
+    {
+      "id": "mathd_algebra_144",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_144 (a b c d : Nat) (h₀ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d) (h₀ : (c : Int) - b = d) (h₁ : (b : Int) - a = d) (h₂ : a + b + c = 60) (h₃ : a + b > c) : d < 10 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "apply",
+        "assumption",
+        "decide",
+        "witness",
+        "linarith",
+        "simp",
+        "split",
+        "nlinarith",
+        "norm_num",
+        "induction",
+        "field_simp",
+        "positivity",
+        "grind",
+        "ac_rfl",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 70.706
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 71.646
+    },
+    {
+      "id": "mathd_algebra_15",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_15 (s : Nat → Nat → Nat) (h₀ : ∀ a b, 0 < a ∧ 0 < b → s a b = a ^ (b : Nat) + b ^ (a : Nat)) : s 2 6 = 100 := by\n  rw [h₀]\n  all_goals first | omega | grind | simp_all\n",
+      "error": "",
+      "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "simp",
+        "decide",
+        "split",
+        "apply",
+        "induction",
+        "witness",
+        "norm_num",
+        "omega",
+        "grind",
+        "ac_rfl",
+        "assumption",
+        "linarith",
+        "nlinarith",
+        "positivity",
+        "rfl",
+        "field_simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": true,
+          "ms": 27.0
+        }
+      ],
+      "label": "rewrite",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 27.843
+    },
+    {
+      "id": "mathd_algebra_69",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_69 (rows seats : Nat) (h₀ : rows * seats = 450) (h₁ : (rows + 5) * (seats - 3) = 450) : rows = 25 := by\n  rw [Nat.mul_sub, Nat.add_mul, h₀, Nat.add_mul] at h₁\n  by_cases hi : 26 ≤ rows\n  · have := Nat.mul_le_mul hi (show 19 ≤ seats by omega)\n    omega\n  by_cases lo : rows ≤ 24\n  · have := Nat.mul_le_mul lo (show seats ≤ 17 by omega)\n    omega\n  omega\n",
+      "error": "",
+      "tactic": "rw [Nat.mul_sub, Nat.add_mul, h₀, Nat.add_mul] at h₁\nby_cases hi : 26 ≤ rows\n· have := Nat.mul_le_mul hi (show 19 ≤ seats by omega)\n  omega\nby_cases lo : rows ≤ 24\n· have := Nat.mul_le_mul lo (show seats ≤ 17 by omega)\n  omega\nomega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "nlinarith",
+        "linarith",
+        "rewrite",
+        "assumption",
+        "decide",
+        "field_simp",
+        "split",
+        "ac_rfl",
+        "apply",
+        "witness",
+        "norm_num",
+        "rfl",
+        "positivity",
+        "induction",
+        "simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "rw [Nat.mul_sub, Nat.add_mul, h₀, Nat.add_mul] at h₁\nby_cases hi : 26 ≤ rows\n· have := Nat.mul_le_mul hi (show 19 ≤ seats by omega)\n  omega\nby_cases lo : rows ≤ 24\n· have := Nat.mul_le_mul lo (show seats ≤ 17 by omega)\n  omega\nomega",
+          "ok": true,
+          "ms": 329.067
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 330.86
+    },
+    {
+      "id": "mathd_numbertheory_101",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_101 : 17 * 18 % 4 = 2 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "omega",
+        "simp",
+        "rfl",
+        "ac_rfl",
+        "rewrite",
+        "apply",
+        "witness",
+        "linarith",
+        "ring",
+        "field_simp",
+        "nlinarith",
+        "assumption",
+        "positivity",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 17.091
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 17.992
+    },
+    {
+      "id": "mathd_numbertheory_102",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_102 : 2 ^ 8 % 5 = 1 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "simp",
+        "grind",
+        "rewrite",
+        "norm_num",
+        "rfl",
+        "apply",
+        "ring",
+        "assumption",
+        "linarith",
+        "nlinarith",
+        "witness",
+        "field_simp",
+        "positivity",
+        "ac_rfl",
+        "induction",
+        "split",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 16.629
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 17.18
+    },
+    {
+      "id": "mathd_numbertheory_110",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_110 (a b : Nat) (h₀ : 0 < a ∧ 0 < b ∧ b ≤ a) (h₁ : (a + b) % 10 = 2) (h₂ : (2 * a + b) % 10 = 1) : (a - b) % 10 = 6 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "decide",
+        "grind",
+        "linarith",
+        "split",
+        "simp",
+        "witness",
+        "assumption",
+        "norm_num",
+        "nlinarith",
+        "apply",
+        "field_simp",
+        "induction",
+        "positivity",
+        "rfl",
+        "ring",
+        "ac_rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 139.528
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 147.272
+    },
+    {
+      "id": "mathd_numbertheory_126",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h₀` is a proof of\n  0 < x ∧ 0 < a",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "linarith",
+        "assumption",
+        "split",
+        "decide",
+        "nlinarith",
+        "apply",
+        "field_simp",
+        "induction",
+        "witness",
+        "norm_num",
+        "positivity",
+        "grind",
+        "simp",
+        "ac_rfl",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 20.52
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 8.057
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 7.03
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 5.583
+        },
+        {
+          "label": "induction",
+          "tactic": "induction x <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 186.486
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 77.034
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 73.704
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 5.652
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 5.96
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 6.905
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.base_induction",
+          "ok": false,
+          "ms": 6.352
+        },
+        {
+          "label": "induction",
+          "tactic": "induction a <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 377.568
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 61.63
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 111.573
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 6.752
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_def",
+          "ok": false,
+          "ms": 5.136
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 117.116
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.base_induction]",
+          "ok": false,
+          "ms": 5.718
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": true,
+      "elapsed_ms": 1142.063
+    },
+    {
+      "id": "mathd_numbertheory_132",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_132 : 2004 % 12 = 0 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "rfl",
+        "simp",
+        "rewrite",
+        "omega",
+        "apply",
+        "witness",
+        "assumption",
+        "linarith",
+        "nlinarith",
+        "positivity",
+        "field_simp",
+        "induction",
+        "ring",
+        "ac_rfl",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 9.189
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 9.639
+    },
+    {
+      "id": "mathd_numbertheory_136",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_136 (n : Nat) (h₀ : 123 * n + 17 = 39500) : n = 321 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "linarith",
+        "assumption",
+        "grind",
+        "rewrite",
+        "split",
+        "witness",
+        "decide",
+        "field_simp",
+        "nlinarith",
+        "norm_num",
+        "rfl",
+        "apply",
+        "ac_rfl",
+        "induction",
+        "simp",
+        "positivity",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 33.146
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 33.851
+    },
+    {
+      "id": "mathd_numbertheory_156",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_156 (n : Nat) (h₀ : 0 < n) : Nat.gcd (n + 7) (2 * n + 1) ≤ 13 := by\n  have hd := Nat.dvd_sub (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_left (n + 7) (2 * n + 1)) 2) (Nat.gcd_dvd_right (n + 7) (2 * n + 1))\n  have he : 2 * (n + 7) - (2 * n + 1) = 13 := by omega\n  rw [he] at hd\n  have := Nat.le_of_dvd (by decide) hd\n  omega\n",
+      "error": "",
+      "tactic": "have hd := Nat.dvd_sub (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_left (n + 7) (2 * n + 1)) 2) (Nat.gcd_dvd_right (n + 7) (2 * n + 1))\nhave he : 2 * (n + 7) - (2 * n + 1) = 13 := by omega\nrw [he] at hd\nhave := Nat.le_of_dvd (by decide) hd\nomega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "apply",
+        "rewrite",
+        "simp",
+        "split",
+        "decide",
+        "omega",
+        "assumption",
+        "norm_num",
+        "induction",
+        "witness",
+        "ring",
+        "positivity",
+        "ac_rfl",
+        "nlinarith",
+        "grind",
+        "linarith",
+        "field_simp",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "arithmetic",
+          "tactic": "have hd := Nat.dvd_sub (Nat.dvd_mul_left_of_dvd (Nat.gcd_dvd_left (n + 7) (2 * n + 1)) 2) (Nat.gcd_dvd_right (n + 7) (2 * n + 1))\nhave he : 2 * (n + 7) - (2 * n + 1) = 13 := by omega\nrw [he] at hd\nhave := Nat.le_of_dvd (by decide) hd\nomega",
+          "ok": true,
+          "ms": 76.727
+        }
+      ],
+      "label": "arithmetic",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 77.403
+    },
+    {
+      "id": "mathd_numbertheory_188",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_188 : Nat.gcd 180 168 = 12 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "simp",
+        "rfl",
+        "assumption",
+        "rewrite",
+        "apply",
+        "norm_num",
+        "ac_rfl",
+        "linarith",
+        "field_simp",
+        "witness",
+        "nlinarith",
+        "positivity",
+        "ring",
+        "split",
+        "induction",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 4.322
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 4.649
+    },
+    {
+      "id": "mathd_numbertheory_198",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_198 : 5 ^ 2005 % 100 = 25 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "decide",
+        "rfl",
+        "norm_num",
+        "simp",
+        "rewrite",
+        "apply",
+        "assumption",
+        "linarith",
+        "nlinarith",
+        "witness",
+        "ring",
+        "field_simp",
+        "positivity",
+        "ac_rfl",
+        "induction",
+        "omega",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 28.363
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind",
+        "omega"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 28.734
+    },
+    {
+      "id": "mathd_numbertheory_200",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_200 : 139 % 11 = 7 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "rfl",
+        "omega",
+        "rewrite",
+        "simp",
+        "assumption",
+        "apply",
+        "witness",
+        "linarith",
+        "nlinarith",
+        "field_simp",
+        "ac_rfl",
+        "positivity",
+        "ring",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 10.105
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 10.433
+    },
+    {
+      "id": "mathd_numbertheory_202",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_202 : (19 ^ 19 + 99 ^ 99) % 10 = 8 := by\n  rfl\n",
+      "error": "",
+      "tactic": "rfl",
+      "axioms": [],
+      "ranking": [
+        "grind",
+        "decide",
+        "rfl",
+        "norm_num",
+        "simp",
+        "assumption",
+        "ring",
+        "rewrite",
+        "nlinarith",
+        "apply",
+        "witness",
+        "ac_rfl",
+        "linarith",
+        "field_simp",
+        "positivity",
+        "omega",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": true,
+          "ms": 39.167
+        }
+      ],
+      "label": "rfl",
+      "priorities": [
+        "rfl",
+        "decide"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 39.596
+    },
+    {
+      "id": "mathd_numbertheory_22",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_22 (b : Nat) (h₀ : b < 10) (h₁ : Nat.sqrt (10 * b + 6) * Nat.sqrt (10 * b + 6) = 10 * b + 6) : b = 3 ∨ b = 1 := by\n  let y := Nat.sqrt (10 * b + 6)\n  have hy : y ^ 2 = 10 * b + 6 := by simpa only [Nat.pow_two] using h₁\n  have hb : y < 10 := (Nat.pow_lt_pow_iff_left (by decide : (2 : Nat) ≠ 0)).mp (by rw [hy]; omega)\n  have ht : ∀ b : Nat, b < 10 → ∀ j : Nat, j < 10 → j ^ 2 = 10 * b + 6 → (b = 3 ∨ b = 1) := by decide\n  exact ht b h₀ y hb hy\n",
+      "error": "",
+      "tactic": "let y := Nat.sqrt (10 * b + 6)\nhave hy : y ^ 2 = 10 * b + 6 := by simpa only [Nat.pow_two] using h₁\nhave hb : y < 10 := (Nat.pow_lt_pow_iff_left (by decide : (2 : Nat) ≠ 0)).mp (by rw [hy]; omega)\nhave ht : ∀ b : Nat, b < 10 → ∀ j : Nat, j < 10 → j ^ 2 = 10 * b + 6 → (b = 3 ∨ b = 1) := by decide\nexact ht b h₀ y hb hy",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "linarith",
+        "split",
+        "assumption",
+        "rewrite",
+        "grind",
+        "nlinarith",
+        "witness",
+        "field_simp",
+        "norm_num",
+        "ac_rfl",
+        "decide",
+        "induction",
+        "rfl",
+        "simp",
+        "positivity",
+        "apply",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "arithmetic",
+          "tactic": "let y := Nat.sqrt (10 * b + 6)\nhave hy : y ^ 2 = 10 * b + 6 := by simpa only [Nat.pow_two] using h₁\nhave hb : y < 10 := (Nat.pow_lt_pow_iff_left (by decide : (2 : Nat) ≠ 0)).mp (by rw [hy]; omega)\nhave ht : ∀ b : Nat, b < 10 → ∀ j : Nat, j < 10 → j ^ 2 = 10 * b + 6 → (b = 3 ∨ b = 1) := by decide\nexact ht b h₀ y hb hy",
+          "ok": true,
+          "ms": 147.532
+        }
+      ],
+      "label": "arithmetic",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 148.984
+    },
+    {
+      "id": "mathd_numbertheory_236",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_236 : 1999 ^ 2000 % 5 = 1 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "decide",
+        "norm_num",
+        "rfl",
+        "simp",
+        "rewrite",
+        "assumption",
+        "apply",
+        "linarith",
+        "witness",
+        "nlinarith",
+        "ring",
+        "induction",
+        "positivity",
+        "field_simp",
+        "ac_rfl",
+        "omega",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 30.136
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind",
+        "omega"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 30.559
+    },
+    {
+      "id": "mathd_numbertheory_269",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_269 : (2005 ^ 2 + 2005 ^ 0 + 2005 ^ 0 + 2005 ^ 5) % 100 = 52 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "simp",
+        "rewrite",
+        "ring",
+        "rfl",
+        "nlinarith",
+        "apply",
+        "linarith",
+        "witness",
+        "positivity",
+        "assumption",
+        "field_simp",
+        "induction",
+        "ac_rfl",
+        "omega",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 70.993
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 71.458
+    },
+    {
+      "id": "mathd_numbertheory_284",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_284 (a b : Nat) (h₀ : 1 ≤ a ∧ a ≤ 9 ∧ b ≤ 9) (h₁ : 10 * a + b = 2 * (a + b)) : 10 * a + b = 18 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "decide",
+        "linarith",
+        "nlinarith",
+        "rewrite",
+        "witness",
+        "norm_num",
+        "ac_rfl",
+        "split",
+        "apply",
+        "field_simp",
+        "assumption",
+        "positivity",
+        "ring",
+        "induction",
+        "rfl",
+        "simp"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 72.828
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 73.603
+    },
+    {
+      "id": "mathd_numbertheory_30",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_30 : (33818 ^ 2 + 33819 ^ 2 + 33820 ^ 2 + 33821 ^ 2 + 33822 ^ 2) % 17 = 0 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "ring",
+        "simp",
+        "nlinarith",
+        "rewrite",
+        "linarith",
+        "apply",
+        "rfl",
+        "witness",
+        "positivity",
+        "ac_rfl",
+        "induction",
+        "field_simp",
+        "omega",
+        "assumption",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 95.353
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 95.737
+    },
+    {
+      "id": "mathd_numbertheory_326",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_326 (n : Int) (h₀ : (n - 1) * n * (n + 1) = 720 ) : n + 1 = 10 := by\n  have hpos : 1 ≤ n := by\n    apply Int.le_of_not_gt\n    intro hbad\n    by_cases hneg : n ≤ -1\n    · have hh := Int.mul_nonneg_of_nonpos_of_nonpos (show n - 1 ≤ 0 by omega) (show n ≤ 0 by omega)\n      have := Int.mul_nonpos_of_nonneg_of_nonpos hh (show n + 1 ≤ 0 by omega)\n      omega\n    have ht : ∀ i : Nat, i < 2 → ¬ ((((i : Int) - 1) - 1) * ((i : Int) - 1) * (((i : Int) - 1) + 1) = 720) := by decide\n    apply ht (n+1).toNat (by omega)\n    rw [show (((n+1).toNat : Int) - 1) = n by omega]\n    exact h₀\n  by_cases hlo : n ≤ 8\n  · have hm := Int.mul_le_mul (show n - 1 ≤ 7 by omega) hlo (by omega) (by decide)\n    have := Int.mul_le_mul hm (show n + 1 ≤ 9 by omega) (by omega) (by decide)\n    omega\n  by_cases hhi : 10 ≤ n\n  · have hm := Int.mul_le_mul (show 9 ≤ n - 1 by omega) hhi (by decide) (by omega)\n    have := Int.mul_le_mul hm (show 11 ≤ n + 1 by omega) (by decide) (Int.mul_nonneg (by omega) (by omega))\n    omega\n  omega\n",
+      "error": "",
+      "tactic": "have hpos : 1 ≤ n := by\n  apply Int.le_of_not_gt\n  intro hbad\n  by_cases hneg : n ≤ -1\n  · have hh := Int.mul_nonneg_of_nonpos_of_nonpos (show n - 1 ≤ 0 by omega) (show n ≤ 0 by omega)\n    have := Int.mul_nonpos_of_nonneg_of_nonpos hh (show n + 1 ≤ 0 by omega)\n    omega\n  have ht : ∀ i : Nat, i < 2 → ¬ ((((i : Int) - 1) - 1) * ((i : Int) - 1) * (((i : Int) - 1) + 1) = 720) := by decide\n  apply ht (n+1).toNat (by omega)\n  rw [show (((n+1).toNat : Int) - 1) = n by omega]\n  exact h₀\nby_cases hlo : n ≤ 8\n· have hm := Int.mul_le_mul (show n - 1 ≤ 7 by omega) hlo (by omega) (by decide)\n  have := Int.mul_le_mul hm (show n + 1 ≤ 9 by omega) (by omega) (by decide)\n  omega\nby_cases hhi : 10 ≤ n\n· have hm := Int.mul_le_mul (show 9 ≤ n - 1 by omega) hhi (by decide) (by omega)\n  have := Int.mul_le_mul hm (show 11 ≤ n + 1 by omega) (by decide) (Int.mul_nonneg (by omega) (by omega))\n  omega\nomega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "rewrite",
+        "split",
+        "apply",
+        "ac_rfl",
+        "norm_num",
+        "nlinarith",
+        "assumption",
+        "linarith",
+        "decide",
+        "rfl",
+        "simp",
+        "field_simp",
+        "witness",
+        "positivity",
+        "ring",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "have hpos : 1 ≤ n := by\n  apply Int.le_of_not_gt\n  intro hbad\n  by_cases hneg : n ≤ -1\n  · have hh := Int.mul_nonneg_of_nonpos_of_nonpos (show n - 1 ≤ 0 by omega) (show n ≤ 0 by omega)\n    have := Int.mul_nonpos_of_nonneg_of_nonpos hh (show n + 1 ≤ 0 by omega)\n    omega\n  have ht : ∀ i : Nat, i < 2 → ¬ ((((i : Int) - 1) - 1) * ((i : Int) - 1) * (((i : Int) - 1) + 1) = 720) := by decide\n  apply ht (n+1).toNat (by omega)\n  rw [show (((n+1).toNat : Int) - 1) = n by omega]\n  exact h₀\nby_cases hlo : n ≤ 8\n· have hm := Int.mul_le_mul (show n - 1 ≤ 7 by omega) hlo (by omega) (by decide)\n  have := Int.mul_le_mul hm (show n + 1 ≤ 9 by omega) (by omega) (by decide)\n  omega\nby_cases hhi : 10 ≤ n\n· have hm := Int.mul_le_mul (show 9 ≤ n - 1 by omega) hhi (by decide) (by omega)\n  have := Int.mul_le_mul hm (show 11 ≤ n + 1 by omega) (by decide) (Int.mul_nonneg (by omega) (by omega))\n  omega\nomega",
+          "ok": true,
+          "ms": 397.654
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 399.061
+    },
+    {
+      "id": "mathd_numbertheory_33",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_33 (n : Nat) (h₀ : n < 398) (h₁ : n * 7 % 398 = 1) : n = 57 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "split",
+        "rewrite",
+        "decide",
+        "ac_rfl",
+        "linarith",
+        "apply",
+        "field_simp",
+        "norm_num",
+        "witness",
+        "nlinarith",
+        "grind",
+        "simp",
+        "rfl",
+        "induction",
+        "positivity",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 304.587
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 305.383
+    },
+    {
+      "id": "mathd_numbertheory_335",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_335 (n : Nat) (h₀ : n % 7 = 5) : 5 * n % 7 = 4 := by\n  have nres0 : ((5 * n) : Nat) % 7 = 4 := by\n    rw [Nat.mul_mod, h₀] <;> decide\n  exact nres0\n",
+      "error": "",
+      "tactic": "have nres0 : ((5 * n) : Nat) % 7 = 4 := by\n  rw [Nat.mul_mod, h₀] <;> decide\nexact nres0",
+      "axioms": [
+        "propext"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "grind",
+        "decide",
+        "rewrite",
+        "norm_num",
+        "linarith",
+        "witness",
+        "ac_rfl",
+        "nlinarith",
+        "field_simp",
+        "split",
+        "positivity",
+        "apply",
+        "simp",
+        "rfl",
+        "induction",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "arithmetic",
+          "tactic": "have nres0 : ((5 * n) : Nat) % 7 = 4 := by\n  rw [Nat.mul_mod, h₀] <;> decide\nexact nres0",
+          "ok": true,
+          "ms": 18.151
+        }
+      ],
+      "label": "arithmetic",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 19.185
+    },
+    {
+      "id": "mathd_numbertheory_37",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_37 : Nat.lcm 9999 100001 = 90900909 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "rfl",
+        "simp",
+        "norm_num",
+        "apply",
+        "rewrite",
+        "ac_rfl",
+        "assumption",
+        "witness",
+        "linarith",
+        "field_simp",
+        "nlinarith",
+        "positivity",
+        "ring",
+        "split",
+        "omega",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 4.707
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 5.126
+    },
+    {
+      "id": "mathd_numbertheory_370",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_370 (n : Nat) (h₀ : n % 7 = 3) : (2 * n + 1) % 7 = 0 := by\n  have nres0 : ((2 * n) : Nat) % 7 = 6 := by\n    rw [Nat.mul_mod, h₀] <;> decide\n  have nres1 : (((2 * n) + 1) : Nat) % 7 = 0 := by\n    rw [Nat.add_mod, nres0] <;> decide\n  exact nres1\n",
+      "error": "",
+      "tactic": "have nres0 : ((2 * n) : Nat) % 7 = 6 := by\n  rw [Nat.mul_mod, h₀] <;> decide\nhave nres1 : (((2 * n) + 1) : Nat) % 7 = 0 := by\n  rw [Nat.add_mod, nres0] <;> decide\nexact nres1",
+      "axioms": [
+        "propext"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "decide",
+        "assumption",
+        "simp",
+        "grind",
+        "split",
+        "norm_num",
+        "linarith",
+        "ring",
+        "apply",
+        "positivity",
+        "witness",
+        "field_simp",
+        "nlinarith",
+        "induction",
+        "ac_rfl",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "arithmetic",
+          "tactic": "have nres0 : ((2 * n) : Nat) % 7 = 6 := by\n  rw [Nat.mul_mod, h₀] <;> decide\nhave nres1 : (((2 * n) + 1) : Nat) % 7 = 0 := by\n  rw [Nat.add_mod, nres0] <;> decide\nexact nres1",
+          "ok": true,
+          "ms": 29.254
+        }
+      ],
+      "label": "arithmetic",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 29.826
+    },
+    {
+      "id": "mathd_numbertheory_412",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_412 (x y : Int) (h₀ : x % 19 = 4) (h₁ : y % 19 = 7) : (x + 1) ^ 2 * (y + 5) ^ 3 % 19 = 13 := by\n  have nres0 : ((x + 1) : Int) % 19 = 5 := by\n    rw [Int.add_emod, h₀] <;> decide\n  have nres1 : (((x + 1) ^ 2) : Int) % 19 = 6 := by\n    rw [show (((x + 1) ^ 2) : Int) = (x + 1) * (x + 1) by grind]\n    rw [Int.mul_emod, nres0] <;> decide\n  have nres2 : ((y + 5) : Int) % 19 = 12 := by\n    rw [Int.add_emod, h₁] <;> decide\n  have nres3 : (((y + 5) ^ 2) : Int) % 19 = 11 := by\n    rw [show (((y + 5) ^ 2) : Int) = (y + 5) * (y + 5) by grind]\n    rw [Int.mul_emod, nres2] <;> decide\n  have nres4 : (((y + 5) ^ 3) : Int) % 19 = 18 := by\n    rw [show (((y + 5) ^ 3) : Int) = ((y + 5) ^ 2) * (y + 5) by grind]\n    rw [Int.mul_emod, nres3, nres2] <;> decide\n  have nres5 : ((((x + 1) ^ 2) * ((y + 5) ^ 3)) : Int) % 19 = 13 := by\n    rw [Int.mul_emod, nres1, nres4] <;> decide\n  exact nres5\n",
+      "error": "",
+      "tactic": "have nres0 : ((x + 1) : Int) % 19 = 5 := by\n  rw [Int.add_emod, h₀] <;> decide\nhave nres1 : (((x + 1) ^ 2) : Int) % 19 = 6 := by\n  rw [show (((x + 1) ^ 2) : Int) = (x + 1) * (x + 1) by grind]\n  rw [Int.mul_emod, nres0] <;> decide\nhave nres2 : ((y + 5) : Int) % 19 = 12 := by\n  rw [Int.add_emod, h₁] <;> decide\nhave nres3 : (((y + 5) ^ 2) : Int) % 19 = 11 := by\n  rw [show (((y + 5) ^ 2) : Int) = (y + 5) * (y + 5) by grind]\n  rw [Int.mul_emod, nres2] <;> decide\nhave nres4 : (((y + 5) ^ 3) : Int) % 19 = 18 := by\n  rw [show (((y + 5) ^ 3) : Int) = ((y + 5) ^ 2) * (y + 5) by grind]\n  rw [Int.mul_emod, nres3, nres2] <;> decide\nhave nres5 : ((((x + 1) ^ 2) * ((y + 5) ^ 3)) : Int) % 19 = 13 := by\n  rw [Int.mul_emod, nres1, nres4] <;> decide\nexact nres5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "rewrite",
+        "assumption",
+        "omega",
+        "linarith",
+        "ring",
+        "ac_rfl",
+        "decide",
+        "norm_num",
+        "simp",
+        "field_simp",
+        "nlinarith",
+        "witness",
+        "split",
+        "positivity",
+        "apply",
+        "induction",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "arithmetic",
+          "tactic": "have nres0 : ((x + 1) : Int) % 19 = 5 := by\n  rw [Int.add_emod, h₀] <;> decide\nhave nres1 : (((x + 1) ^ 2) : Int) % 19 = 6 := by\n  rw [show (((x + 1) ^ 2) : Int) = (x + 1) * (x + 1) by grind]\n  rw [Int.mul_emod, nres0] <;> decide\nhave nres2 : ((y + 5) : Int) % 19 = 12 := by\n  rw [Int.add_emod, h₁] <;> decide\nhave nres3 : (((y + 5) ^ 2) : Int) % 19 = 11 := by\n  rw [show (((y + 5) ^ 2) : Int) = (y + 5) * (y + 5) by grind]\n  rw [Int.mul_emod, nres2] <;> decide\nhave nres4 : (((y + 5) ^ 3) : Int) % 19 = 18 := by\n  rw [show (((y + 5) ^ 3) : Int) = ((y + 5) ^ 2) * (y + 5) by grind]\n  rw [Int.mul_emod, nres3, nres2] <;> decide\nhave nres5 : ((((x + 1) ^ 2) * ((y + 5) ^ 3)) : Int) % 19 = 13 := by\n  rw [Int.mul_emod, nres1, nres4] <;> decide\nexact nres5",
+          "ok": true,
+          "ms": 421.333
+        }
+      ],
+      "label": "arithmetic",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 422.316
+    },
+    {
+      "id": "mathd_numbertheory_45",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_45 : Nat.gcd 6432 132 + 11 = 23 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "simp",
+        "rfl",
+        "assumption",
+        "norm_num",
+        "ac_rfl",
+        "rewrite",
+        "apply",
+        "witness",
+        "field_simp",
+        "ring",
+        "nlinarith",
+        "linarith",
+        "positivity",
+        "omega",
+        "split",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 9.346
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 9.721
+    },
+    {
+      "id": "mathd_numbertheory_458",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_458 (n : Nat) (h₀ : n % 8 = 7) : n % 4 = 3 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "decide",
+        "split",
+        "linarith",
+        "grind",
+        "norm_num",
+        "simp",
+        "field_simp",
+        "ac_rfl",
+        "witness",
+        "rfl",
+        "apply",
+        "induction",
+        "nlinarith",
+        "positivity",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 88.444
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 89.877
+    },
+    {
+      "id": "mathd_numbertheory_48",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_48 (b : Nat) (h₀ : 0 < b) (h₁ : 3 * b ^ 2 + 2 * b + 1 = 57) : b = 4 := by\n  have hb : b < 8 := by\n    apply Nat.lt_of_not_le\n    intro hlo\n    have := Nat.pow_le_pow_left hlo 2\n    omega\n  have ht : ∀ b : Nat, b < 8 → (3 * b ^ 2 + 2 * b + 1 = 57) → (b = 4) := by decide\n  exact ht b hb h₁\n",
+      "error": "",
+      "tactic": "have hb : b < 8 := by\n  apply Nat.lt_of_not_le\n  intro hlo\n  have := Nat.pow_le_pow_left hlo 2\n  omega\nhave ht : ∀ b : Nat, b < 8 → (3 * b ^ 2 + 2 * b + 1 = 57) → (b = 4) := by decide\nexact ht b hb h₁",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "linarith",
+        "split",
+        "decide",
+        "nlinarith",
+        "rewrite",
+        "witness",
+        "norm_num",
+        "apply",
+        "assumption",
+        "ac_rfl",
+        "simp",
+        "field_simp",
+        "induction",
+        "positivity",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "arithmetic",
+          "tactic": "have hb : b < 8 := by\n  apply Nat.lt_of_not_le\n  intro hlo\n  have := Nat.pow_le_pow_left hlo 2\n  omega\nhave ht : ∀ b : Nat, b < 8 → (3 * b ^ 2 + 2 * b + 1 = 57) → (b = 4) := by decide\nexact ht b hb h₁",
+          "ok": true,
+          "ms": 117.286
+        }
+      ],
+      "label": "arithmetic",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 118.546
+    },
+    {
+      "id": "mathd_numbertheory_640",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_640 : (91145 + 91146 + 91147 + 91148) % 4 = 2 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "omega",
+        "ac_rfl",
+        "witness",
+        "simp",
+        "rfl",
+        "rewrite",
+        "assumption",
+        "ring",
+        "nlinarith",
+        "field_simp",
+        "linarith",
+        "apply",
+        "positivity",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 24.764
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 25.114
+    },
+    {
+      "id": "mathd_numbertheory_780",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_780 (m x : Int) (h₀ : 0 ≤ x) (h₁ : 10 ≤ m ∧ m ≤ 99) (h₂ : 6 * x % m = 1) (h₃ : (x - 6 ^ 2) % m = 0) : m = 43 := by\n  have hu := Int.emod_add_mul_ediv (6*x) m\n  have hv := Int.emod_add_mul_ediv (x - 6 ^ 2) m\n  rw [h₂] at hu\n  rw [h₃] at hv\n  have hd : m ∣ (215 : Int) := by\n    refine ⟨(6*x)/m - 6*((x - 6 ^ 2)/m), ?_⟩\n    grind\n  have ht : ∀ i : Nat, i < 100 → 10 ≤ i → i ∣ 215 → i = 43 := by decide\n  have hd' : m.toNat ∣ 215 := by\n    apply Int.natCast_dvd_natCast.mp\n    rw [Int.toNat_of_nonneg (by omega)]\n    exact hd\n  have := ht m.toNat (by omega) (by omega) hd'\n  omega\n",
+      "error": "",
+      "tactic": "have hu := Int.emod_add_mul_ediv (6*x) m\nhave hv := Int.emod_add_mul_ediv (x - 6 ^ 2) m\nrw [h₂] at hu\nrw [h₃] at hv\nhave hd : m ∣ (215 : Int) := by\n  refine ⟨(6*x)/m - 6*((x - 6 ^ 2)/m), ?_⟩\n  grind\nhave ht : ∀ i : Nat, i < 100 → 10 ≤ i → i ∣ 215 → i = 43 := by decide\nhave hd' : m.toNat ∣ 215 := by\n  apply Int.natCast_dvd_natCast.mp\n  rw [Int.toNat_of_nonneg (by omega)]\n  exact hd\nhave := ht m.toNat (by omega) (by omega) hd'\nomega",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "assumption",
+        "split",
+        "decide",
+        "grind",
+        "linarith",
+        "ac_rfl",
+        "field_simp",
+        "apply",
+        "witness",
+        "nlinarith",
+        "norm_num",
+        "simp",
+        "positivity",
+        "induction",
+        "ring",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "number_theory",
+          "tactic": "have hu := Int.emod_add_mul_ediv (6*x) m\nhave hv := Int.emod_add_mul_ediv (x - 6 ^ 2) m\nrw [h₂] at hu\nrw [h₃] at hv\nhave hd : m ∣ (215 : Int) := by\n  refine ⟨(6*x)/m - 6*((x - 6 ^ 2)/m), ?_⟩\n  grind\nhave ht : ∀ i : Nat, i < 100 → 10 ≤ i → i ∣ 215 → i = 43 := by decide\nhave hd' : m.toNat ∣ 215 := by\n  apply Int.natCast_dvd_natCast.mp\n  rw [Int.toNat_of_nonneg (by omega)]\n  exact hd\nhave := ht m.toNat (by omega) (by omega) hd'\nomega",
+          "ok": true,
+          "ms": 317.08
+        }
+      ],
+      "label": "number_theory",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 319.161
+    },
+    {
+      "id": "mathd_numbertheory_81",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_81 : 71 % 3 = 2 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "norm_num",
+        "grind",
+        "rewrite",
+        "simp",
+        "rfl",
+        "omega",
+        "apply",
+        "assumption",
+        "linarith",
+        "witness",
+        "field_simp",
+        "nlinarith",
+        "ac_rfl",
+        "ring",
+        "positivity",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 8.281
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "decide",
+        "rfl"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 8.595
+    },
+    {
+      "id": "mathd_numbertheory_92",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_92 (n : Nat) (h₀ : 5 * n % 17 = 8) : n % 17 = 5 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "linarith",
+        "decide",
+        "grind",
+        "split",
+        "norm_num",
+        "field_simp",
+        "simp",
+        "nlinarith",
+        "witness",
+        "rfl",
+        "induction",
+        "apply",
+        "positivity",
+        "ac_rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 191.605
+        }
+      ],
+      "label": "omega",
+      "priorities": [
+        "omega",
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 192.295
+    },
+    {
+      "id": "mathd_numbertheory_961",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_961 : 2003 % 11 = 1 := by\n  rfl\n",
+      "error": "",
+      "tactic": "rfl",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "rfl",
+        "rewrite",
+        "simp",
+        "assumption",
+        "apply",
+        "witness",
+        "omega",
+        "linarith",
+        "nlinarith",
+        "field_simp",
+        "positivity",
+        "ring",
+        "induction",
+        "ac_rfl",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": true,
+          "ms": 9.903
+        }
+      ],
+      "label": "rfl",
+      "priorities": [
+        "rfl",
+        "decide"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 10.26
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "dataset": "remainder_real",
+  "dataset_sha256": "2b9ca5126196a9a7b51d246e3643dd20a16faa3ff06cdb4af2bf23d481843a04",
+  "startup_ms": 25103.98,
+  "timeout_s": 4,
+  "max_attempts": 18,
+  "v2": {
+    "total": 27,
+    "solved": 9,
+    "accuracy": 0.3333,
+    "first_try": 2,
+    "statuses": {
+      "failed": 18,
+      "proved": 9
+    },
+    "median_ms": 733.928,
+    "p95_ms": 2226.956,
+    "mean_ms": 908.797,
+    "mean_attempts": 10.19
+  },
+  "v5": {
+    "total": 27,
+    "solved": 9,
+    "accuracy": 0.3333,
+    "first_try": 3,
+    "statuses": {
+      "failed": 18,
+      "proved": 9
+    },
+    "median_ms": 799.344,
+    "p95_ms": 2603.253,
+    "mean_ms": 985.681,
+    "mean_attempts": 10.44
+  },
+  "records": {
+    "v2": [
+      {
+        "id": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 2089.951,
+        "label": ""
+      },
+      {
+        "id": "numbertheory_fxeq4powxp6powxp9powx_f2powmdvdf2pown",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 2226.956,
+        "label": ""
+      },
+      {
+        "id": "algebra_amgm_sumasqdivbgeqsuma",
+        "status": "failed",
+        "passed": false,
+        "attempts": 13,
+        "elapsed_ms": 2900.233,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_196",
+        "status": "failed",
+        "passed": false,
+        "attempts": 8,
+        "elapsed_ms": 340.676,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_288",
+        "status": "failed",
+        "passed": false,
+        "attempts": 10,
+        "elapsed_ms": 1106.714,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_215",
+        "status": "failed",
+        "passed": false,
+        "attempts": 8,
+        "elapsed_ms": 352.64,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_188",
+        "status": "proved",
+        "passed": true,
+        "attempts": 4,
+        "elapsed_ms": 312.903,
+        "label": "rewrite"
+      },
+      {
+        "id": "mathd_numbertheory_127",
+        "status": "proved",
+        "passed": true,
+        "attempts": 3,
+        "elapsed_ms": 125.508,
+        "label": "decide"
+      },
+      {
+        "id": "numbertheory_x5neqy2p4",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 384.093,
+        "label": ""
+      },
+      {
+        "id": "mathd_numbertheory_150",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 439.793,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_459",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 839.759,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_293",
+        "status": "failed",
+        "passed": false,
+        "attempts": 10,
+        "elapsed_ms": 733.928,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_209",
+        "status": "failed",
+        "passed": false,
+        "attempts": 10,
+        "elapsed_ms": 445.018,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_314",
+        "status": "proved",
+        "passed": true,
+        "attempts": 2,
+        "elapsed_ms": 114.774,
+        "label": "norm_num"
+      },
+      {
+        "id": "algebra_bleqa_apbon2msqrtableqambsqon8b",
+        "status": "failed",
+        "passed": false,
+        "attempts": 14,
+        "elapsed_ms": 1942.442,
+        "label": ""
+      },
+      {
+        "id": "mathd_numbertheory_227",
+        "status": "failed",
+        "passed": false,
+        "attempts": 10,
+        "elapsed_ms": 891.418,
+        "label": ""
+      },
+      {
+        "id": "mathd_numbertheory_239",
+        "status": "proved",
+        "passed": true,
+        "attempts": 4,
+        "elapsed_ms": 102.34,
+        "label": "ac_rfl"
+      },
+      {
+        "id": "mathd_algebra_289",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 2184.528,
+        "label": ""
+      },
+      {
+        "id": "algebra_sqineq_unitcircatbpabsamblt1",
+        "status": "failed",
+        "passed": false,
+        "attempts": 11,
+        "elapsed_ms": 928.23,
+        "label": ""
+      },
+      {
+        "id": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+        "status": "failed",
+        "passed": false,
+        "attempts": 12,
+        "elapsed_ms": 1859.716,
+        "label": ""
+      },
+      {
+        "id": "algebra_sqineq_unitcircatbpamblt1",
+        "status": "proved",
+        "passed": true,
+        "attempts": 11,
+        "elapsed_ms": 976.459,
+        "label": "nlinarith"
+      },
+      {
+        "id": "mathd_algebra_76",
+        "status": "proved",
+        "passed": true,
+        "attempts": 2,
+        "elapsed_ms": 326.019,
+        "label": "grind"
+      },
+      {
+        "id": "mathd_numbertheory_353",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 1266.494,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_156",
+        "status": "failed",
+        "passed": false,
+        "attempts": 10,
+        "elapsed_ms": 898.159,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_346",
+        "status": "proved",
+        "passed": true,
+        "attempts": 1,
+        "elapsed_ms": 201.741,
+        "label": "grind"
+      },
+      {
+        "id": "mathd_numbertheory_3",
+        "status": "proved",
+        "passed": true,
+        "attempts": 5,
+        "elapsed_ms": 218.749,
+        "label": "rfl"
+      },
+      {
+        "id": "mathd_algebra_452",
+        "status": "proved",
+        "passed": true,
+        "attempts": 1,
+        "elapsed_ms": 328.286,
+        "label": "grind"
+      }
+    ],
+    "v5": [
+      {
+        "id": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 799.715,
+        "label": ""
+      },
+      {
+        "id": "numbertheory_fxeq4powxp6powxp9powx_f2powmdvdf2pown",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 3725.316,
+        "label": ""
+      },
+      {
+        "id": "algebra_amgm_sumasqdivbgeqsuma",
+        "status": "failed",
+        "passed": false,
+        "attempts": 14,
+        "elapsed_ms": 2603.253,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_196",
+        "status": "failed",
+        "passed": false,
+        "attempts": 8,
+        "elapsed_ms": 418.898,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_288",
+        "status": "failed",
+        "passed": false,
+        "attempts": 12,
+        "elapsed_ms": 1564.443,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_215",
+        "status": "failed",
+        "passed": false,
+        "attempts": 9,
+        "elapsed_ms": 535.173,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_188",
+        "status": "proved",
+        "passed": true,
+        "attempts": 4,
+        "elapsed_ms": 233.492,
+        "label": "rewrite"
+      },
+      {
+        "id": "mathd_numbertheory_127",
+        "status": "proved",
+        "passed": true,
+        "attempts": 3,
+        "elapsed_ms": 206.957,
+        "label": "decide"
+      },
+      {
+        "id": "numbertheory_x5neqy2p4",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 430.624,
+        "label": ""
+      },
+      {
+        "id": "mathd_numbertheory_150",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 584.934,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_459",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 1062.064,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_293",
+        "status": "failed",
+        "passed": false,
+        "attempts": 11,
+        "elapsed_ms": 816.75,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_209",
+        "status": "failed",
+        "passed": false,
+        "attempts": 10,
+        "elapsed_ms": 436.654,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_314",
+        "status": "proved",
+        "passed": true,
+        "attempts": 2,
+        "elapsed_ms": 132.808,
+        "label": "norm_num"
+      },
+      {
+        "id": "algebra_bleqa_apbon2msqrtableqambsqon8b",
+        "status": "failed",
+        "passed": false,
+        "attempts": 16,
+        "elapsed_ms": 2168.405,
+        "label": ""
+      },
+      {
+        "id": "mathd_numbertheory_227",
+        "status": "failed",
+        "passed": false,
+        "attempts": 10,
+        "elapsed_ms": 799.344,
+        "label": ""
+      },
+      {
+        "id": "mathd_numbertheory_239",
+        "status": "proved",
+        "passed": true,
+        "attempts": 4,
+        "elapsed_ms": 224.372,
+        "label": "ac_rfl"
+      },
+      {
+        "id": "mathd_algebra_289",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 2291.34,
+        "label": ""
+      },
+      {
+        "id": "algebra_sqineq_unitcircatbpabsamblt1",
+        "status": "failed",
+        "passed": false,
+        "attempts": 13,
+        "elapsed_ms": 1008.074,
+        "label": ""
+      },
+      {
+        "id": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+        "status": "failed",
+        "passed": false,
+        "attempts": 13,
+        "elapsed_ms": 2180.299,
+        "label": ""
+      },
+      {
+        "id": "algebra_sqineq_unitcircatbpamblt1",
+        "status": "proved",
+        "passed": true,
+        "attempts": 11,
+        "elapsed_ms": 903.054,
+        "label": "nlinarith"
+      },
+      {
+        "id": "mathd_algebra_76",
+        "status": "proved",
+        "passed": true,
+        "attempts": 2,
+        "elapsed_ms": 276.441,
+        "label": "grind"
+      },
+      {
+        "id": "mathd_numbertheory_353",
+        "status": "failed",
+        "passed": false,
+        "attempts": 18,
+        "elapsed_ms": 1389.604,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_156",
+        "status": "failed",
+        "passed": false,
+        "attempts": 11,
+        "elapsed_ms": 1064.007,
+        "label": ""
+      },
+      {
+        "id": "mathd_algebra_346",
+        "status": "proved",
+        "passed": true,
+        "attempts": 1,
+        "elapsed_ms": 170.557,
+        "label": "grind"
+      },
+      {
+        "id": "mathd_numbertheory_3",
+        "status": "proved",
+        "passed": true,
+        "attempts": 1,
+        "elapsed_ms": 230.975,
+        "label": "finite"
+      },
+      {
+        "id": "mathd_algebra_452",
+        "status": "proved",
+        "passed": true,
+        "attempts": 1,
+        "elapsed_ms": 355.838,
+        "label": "grind"
+      }
+    ]
+  }
+}

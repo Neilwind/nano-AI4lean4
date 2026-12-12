@@ -1,0 +1,2966 @@
+{
+  "config": {
+    "dataset": "portable_test",
+    "dataset_sha256": "e0f97ae0ece7857c01d88412d3493df4315a1e96640267063933bb64a8ad3594",
+    "lean": "leanprover/lean4:v4.36.0",
+    "model": "policy.json",
+    "model_sha256": "45c0fdb82edfbe583ac752b618864cb6d8ce84d668c728c835d8ae31034ebe58",
+    "order": "learned",
+    "timeout_s": 2.0,
+    "max_attempts": 18,
+    "startup_ms": 4987.551,
+    "restart_ms": 0.795,
+    "wall_s": 16.508
+  },
+  "summary": {
+    "total": 42,
+    "solved": 31,
+    "accuracy": 0.7381,
+    "first_try": 26,
+    "statuses": {
+      "proved": 31,
+      "failed": 11
+    },
+    "median_ms": 92.514,
+    "p95_ms": 1073.823,
+    "mean_ms": 272.218,
+    "mean_attempts": 5.69
+  },
+  "records": [
+    {
+      "id": "mathd_algebra_125",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_125 (x y : Nat) (h₀ : 0 < x ∧ 0 < y) (h₁ : 5 * x = y) (h₂ : (↑x - (3:Int)) + (y - (3:Int)) = 30) : x = 6 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "linarith",
+        "assumption",
+        "split",
+        "grind",
+        "decide",
+        "apply",
+        "nlinarith",
+        "witness",
+        "field_simp",
+        "ac_rfl",
+        "norm_num",
+        "induction",
+        "simp",
+        "positivity",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 119.998
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 127.727
+    },
+    {
+      "id": "mathd_algebra_304",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_304 : 91^2 = 8281 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "rfl",
+        "norm_num",
+        "apply",
+        "linarith",
+        "simp",
+        "nlinarith",
+        "witness",
+        "ring",
+        "rewrite",
+        "field_simp",
+        "ac_rfl",
+        "positivity",
+        "assumption",
+        "induction",
+        "split",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 11.48
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 14.202
+    },
+    {
+      "id": "mathd_numbertheory_100",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Tactic `assumption` failed\n\nn : Nat\nh₀ : 0 < n\nh₁ : n.gcd 40 = 10\nh₂ : n.lcm 40 = 280\n⊢ n = 70",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "assumption",
+        "omega",
+        "split",
+        "linarith",
+        "rewrite",
+        "decide",
+        "field_simp",
+        "witness",
+        "ac_rfl",
+        "norm_num",
+        "induction",
+        "apply",
+        "nlinarith",
+        "rfl",
+        "positivity",
+        "grind",
+        "simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 10.671
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 10.488
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 9.814
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 17.863
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 115.127
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 16.338
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 11.462
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 40.364
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 14.248
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 13.621
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_def",
+          "ok": false,
+          "ms": 17.998
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 27.466
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 12.388
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 11.504
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_true_def",
+          "ok": false,
+          "ms": 15.493
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 13.198
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Rat.ofScientific_def]",
+          "ok": false,
+          "ms": 11.742
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_false_def",
+          "ok": false,
+          "ms": 15.512
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 391.507
+    },
+    {
+      "id": "mathd_numbertheory_1124",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_1124 (n : Nat) (h₀ : n ≤ 9) (h₁ : 18∣374 * 10 + n) : n = 4 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "apply",
+        "split",
+        "rewrite",
+        "linarith",
+        "decide",
+        "ac_rfl",
+        "witness",
+        "field_simp",
+        "norm_num",
+        "rfl",
+        "induction",
+        "nlinarith",
+        "simp",
+        "positivity",
+        "grind",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 51.844
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 57.003
+    },
+    {
+      "id": "mathd_numbertheory_175",
+      "status": "proved",
+      "passed": true,
+      "attempts": 2,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_175 : (2^2010) % 10 = 4 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "decide",
+        "grind",
+        "simp",
+        "rewrite",
+        "rfl",
+        "norm_num",
+        "linarith",
+        "apply",
+        "ring",
+        "nlinarith",
+        "assumption",
+        "field_simp",
+        "witness",
+        "ac_rfl",
+        "positivity",
+        "split",
+        "induction",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": false,
+          "ms": 36.794
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 37.136
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 76.51
+    },
+    {
+      "id": "mathd_numbertheory_185",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_185 (n : Nat) (h₀ : n % 5 = 3) : (2 * n) % 5 = 1 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "rewrite",
+        "assumption",
+        "decide",
+        "simp",
+        "linarith",
+        "grind",
+        "norm_num",
+        "split",
+        "witness",
+        "field_simp",
+        "nlinarith",
+        "apply",
+        "positivity",
+        "ring",
+        "induction",
+        "ac_rfl",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 72.403
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 77.588
+    },
+    {
+      "id": "mathd_numbertheory_207",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_207 : 8 * 9^2 + 5 * 9 + 2 = 695 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "decide",
+        "ac_rfl",
+        "norm_num",
+        "ring",
+        "witness",
+        "rfl",
+        "nlinarith",
+        "simp",
+        "linarith",
+        "apply",
+        "omega",
+        "field_simp",
+        "positivity",
+        "rewrite",
+        "assumption",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 35.952
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 40.144
+    },
+    {
+      "id": "mathd_numbertheory_212",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_212 : (16^17 * 17^18 * 18^19) % 10 = 8 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "decide",
+        "rfl",
+        "simp",
+        "norm_num",
+        "apply",
+        "ring",
+        "rewrite",
+        "linarith",
+        "nlinarith",
+        "ac_rfl",
+        "witness",
+        "field_simp",
+        "assumption",
+        "positivity",
+        "induction",
+        "omega",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 46.349
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 49.085
+    },
+    {
+      "id": "mathd_numbertheory_222",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  0 ≤ a ≤ 247\nwhere\n a := ↑b",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "assumption",
+        "linarith",
+        "split",
+        "rewrite",
+        "decide",
+        "field_simp",
+        "witness",
+        "grind",
+        "norm_num",
+        "ac_rfl",
+        "rfl",
+        "apply",
+        "nlinarith",
+        "induction",
+        "positivity",
+        "simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 10.941
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 8.715
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 9.815
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 31.93
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 10.996
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 18.29
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 18.551
+        },
+        {
+          "label": "induction",
+          "tactic": "induction b <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 200.516
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 13.07
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 10.347
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 28.66
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_def",
+          "ok": false,
+          "ms": 14.1
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 10.409
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 9.847
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_true_def",
+          "ok": false,
+          "ms": 13.677
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 9.956
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Rat.ofScientific_def]",
+          "ok": false,
+          "ms": 11.903
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.ofScientific_false_def",
+          "ok": false,
+          "ms": 11.44
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 449.004
+    },
+    {
+      "id": "mathd_numbertheory_229",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_229 : (5^30) % 7 = 1 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "decide",
+        "norm_num",
+        "rfl",
+        "simp",
+        "rewrite",
+        "assumption",
+        "apply",
+        "nlinarith",
+        "witness",
+        "ring",
+        "linarith",
+        "induction",
+        "positivity",
+        "field_simp",
+        "ac_rfl",
+        "omega",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 29.5
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 32.964
+    },
+    {
+      "id": "mathd_numbertheory_234",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  0 ≤ d ≤ 9\n  1 ≤ c ≤ 9\n  c + d ≤ 15\nwhere\n c := ↑a\n d := ↑b",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "split",
+        "rewrite",
+        "assumption",
+        "linarith",
+        "nlinarith",
+        "decide",
+        "ac_rfl",
+        "grind",
+        "witness",
+        "field_simp",
+        "apply",
+        "norm_num",
+        "positivity",
+        "rfl",
+        "induction",
+        "simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 23.67
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 27.038
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 19.912
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 26.697
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 92.749
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 33.248
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 26.895
+        },
+        {
+          "label": "induction",
+          "tactic": "induction a <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 228.212
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 29.767
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 21.99
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 100.269
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.add_comm",
+          "ok": false,
+          "ms": 23.845
+        },
+        {
+          "label": "induction",
+          "tactic": "induction b <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 253.609
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 35.941
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Rat.add_comm]",
+          "ok": false,
+          "ms": 36.3
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.neg_add_cancel_left",
+          "ok": false,
+          "ms": 35.985
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 32.457
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.neg_add_cancel_left]",
+          "ok": false,
+          "ms": 17.635
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 1073.823
+    },
+    {
+      "id": "mathd_numbertheory_235",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_235 : (29 * 79 + 31 * 81) % 10 = 2 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "omega",
+        "norm_num",
+        "ac_rfl",
+        "simp",
+        "witness",
+        "ring",
+        "rfl",
+        "nlinarith",
+        "rewrite",
+        "field_simp",
+        "apply",
+        "linarith",
+        "assumption",
+        "positivity",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 29.633
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 34.254
+    },
+    {
+      "id": "mathd_numbertheory_247",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_247 (n : Nat) (h₀ : (3 * n) % 11 = 2) : n % 11 = 8 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "decide",
+        "linarith",
+        "grind",
+        "simp",
+        "norm_num",
+        "split",
+        "field_simp",
+        "witness",
+        "nlinarith",
+        "rfl",
+        "apply",
+        "induction",
+        "positivity",
+        "ac_rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 186.689
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 193.228
+    },
+    {
+      "id": "mathd_numbertheory_254",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_254 : (239 + 174 + 83) % 10 = 6 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "omega",
+        "rfl",
+        "witness",
+        "ac_rfl",
+        "assumption",
+        "simp",
+        "rewrite",
+        "nlinarith",
+        "ring",
+        "apply",
+        "field_simp",
+        "positivity",
+        "linarith",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 28.139
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 33.221
+    },
+    {
+      "id": "mathd_numbertheory_277",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a + b ≤ 59\nwhere\n a := ↑m\n b := ↑n",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "assumption",
+        "split",
+        "nlinarith",
+        "rewrite",
+        "witness",
+        "induction",
+        "apply",
+        "decide",
+        "norm_num",
+        "linarith",
+        "positivity",
+        "ac_rfl",
+        "field_simp",
+        "simp",
+        "grind",
+        "ring",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 16.081
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 15.289
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 14.83
+        },
+        {
+          "label": "induction",
+          "tactic": "induction m <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 37.509
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_add_left",
+          "ok": false,
+          "ms": 17.102
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 28.485
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 36.786
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 17.764
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 16.402
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 41.683
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_add_right_of_le",
+          "ok": false,
+          "ms": 13.006
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 14.431
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 32.62
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_add_left]",
+          "ok": false,
+          "ms": 13.928
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_add_left_of_le",
+          "ok": false,
+          "ms": 7.292
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 14.966
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_add_right_of_le]",
+          "ok": false,
+          "ms": 14.197
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_add_of_sub_le",
+          "ok": false,
+          "ms": 13.223
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 375.394
+    },
+    {
+      "id": "mathd_numbertheory_293",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_293 (n : Nat) (h₀ : n ≤ 9) (h₁ : 11∣20 * 100 + 10 * n + 7) : n = 5 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "linarith",
+        "rewrite",
+        "apply",
+        "split",
+        "assumption",
+        "decide",
+        "field_simp",
+        "ac_rfl",
+        "nlinarith",
+        "witness",
+        "norm_num",
+        "rfl",
+        "induction",
+        "grind",
+        "positivity",
+        "simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 89.464
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 96.268
+    },
+    {
+      "id": "mathd_numbertheory_296",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Tactic `assumption` failed\n\nn : Nat\nh₀ : 2 ≤ n\nh₁ : ∃ x, x ^ 3 = n\nh₂ : ∃ t, t ^ 4 = n\n⊢ 4096 ≤ n",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "assumption",
+        "omega",
+        "witness",
+        "nlinarith",
+        "rewrite",
+        "decide",
+        "split",
+        "apply",
+        "norm_num",
+        "linarith",
+        "positivity",
+        "induction",
+        "simp",
+        "field_simp",
+        "grind",
+        "ac_rfl",
+        "ring",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 37.088
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 44.37
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 27.262
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_eq",
+          "ok": false,
+          "ms": 28.827
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 268.141
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 30.182
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 87.291
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 23.964
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 20.939
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_succ_le",
+          "ok": false,
+          "ms": 30.335
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 40.448
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 32.121
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_eq]",
+          "ok": false,
+          "ms": 20.977
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_add_right_le",
+          "ok": false,
+          "ms": 22.08
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 28.961
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_succ_le]",
+          "ok": false,
+          "ms": 20.836
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_add_left_le",
+          "ok": false,
+          "ms": 24.912
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_add_right_le]",
+          "ok": false,
+          "ms": 18.923
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 814.471
+    },
+    {
+      "id": "mathd_numbertheory_299",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_299 : (1 * 3 * 5 * 7 * 9 * 11 * 13) % 10 = 5 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "decide",
+        "simp",
+        "norm_num",
+        "rfl",
+        "ac_rfl",
+        "rewrite",
+        "apply",
+        "ring",
+        "witness",
+        "omega",
+        "field_simp",
+        "linarith",
+        "assumption",
+        "positivity",
+        "nlinarith",
+        "split",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 57.133
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 61.018
+    },
+    {
+      "id": "mathd_numbertheory_314",
+      "status": "proved",
+      "passed": true,
+      "attempts": 5,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_314 (r n : Nat) (h₀ : r = 1342 % 13) (h₁ : 0 < n) (h₂ : 1342∣n) (h₃ : n % 13 < r) : 6710 ≤ n := by\n  induction r <;> simp_all <;> grind\n",
+      "error": "",
+      "tactic": "induction r <;> simp_all <;> grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "assumption",
+        "omega",
+        "decide",
+        "rewrite",
+        "witness",
+        "linarith",
+        "nlinarith",
+        "apply",
+        "norm_num",
+        "split",
+        "induction",
+        "field_simp",
+        "positivity",
+        "simp",
+        "grind",
+        "ring",
+        "rfl",
+        "ac_rfl"
+      ],
+      "trace": [
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 32.035
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 56.043
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 18.057
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_eq",
+          "ok": false,
+          "ms": 12.612
+        },
+        {
+          "label": "induction",
+          "tactic": "induction r <;> simp_all <;> grind",
+          "ok": true,
+          "ms": 149.242
+        }
+      ],
+      "label": "induction",
+      "elapsed_ms": 273.487
+    },
+    {
+      "id": "mathd_numbertheory_320",
+      "status": "proved",
+      "passed": true,
+      "attempts": 2,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_320 (n : Nat) (h₀ : n < 101) (h₁ : 101 ∣ (123456 - n)) : n = 34 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "assumption",
+        "omega",
+        "apply",
+        "rewrite",
+        "decide",
+        "ac_rfl",
+        "split",
+        "field_simp",
+        "witness",
+        "linarith",
+        "rfl",
+        "norm_num",
+        "induction",
+        "simp",
+        "grind",
+        "positivity",
+        "nlinarith",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 9.302
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 65.645
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 80.055
+    },
+    {
+      "id": "mathd_numbertheory_328",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_328 : (5^999999) % 7 = 6 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "decide",
+        "rfl",
+        "norm_num",
+        "simp",
+        "rewrite",
+        "apply",
+        "assumption",
+        "linarith",
+        "nlinarith",
+        "witness",
+        "ring",
+        "field_simp",
+        "positivity",
+        "ac_rfl",
+        "induction",
+        "omega",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 85.383
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 88.76
+    },
+    {
+      "id": "mathd_numbertheory_34",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_34 (x: Nat) (h₀ : x < 100) (h₁ : x*9 % 100 = 1) : x = 89 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "split",
+        "rewrite",
+        "decide",
+        "ac_rfl",
+        "linarith",
+        "apply",
+        "field_simp",
+        "norm_num",
+        "witness",
+        "nlinarith",
+        "grind",
+        "simp",
+        "rfl",
+        "induction",
+        "positivity",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 125.724
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 131.294
+    },
+    {
+      "id": "mathd_numbertheory_342",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_342 : 54 % 6 = 0 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "norm_num",
+        "grind",
+        "rfl",
+        "simp",
+        "rewrite",
+        "omega",
+        "apply",
+        "assumption",
+        "witness",
+        "linarith",
+        "nlinarith",
+        "positivity",
+        "field_simp",
+        "induction",
+        "ring",
+        "ac_rfl",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 16.038
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 20.484
+    },
+    {
+      "id": "mathd_numbertheory_345",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_345 : (2000 + 2001 + 2002 + 2003 + 2004 + 2005 + 2006) % 7 = 0 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "omega",
+        "rfl",
+        "simp",
+        "witness",
+        "assumption",
+        "rewrite",
+        "ac_rfl",
+        "ring",
+        "nlinarith",
+        "apply",
+        "positivity",
+        "linarith",
+        "field_simp",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 80.959
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 86.747
+    },
+    {
+      "id": "mathd_numbertheory_430",
+      "status": "proved",
+      "passed": true,
+      "attempts": 2,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_430 (a b c : Nat) (h₀ : 1 ≤ a ∧ a ≤ 9) (h₁ : 1 ≤ b ∧ b ≤ 9) (h₂ : 1 ≤ c ∧ c ≤ 9) (h₃ : a ≠ b) (h₄ : a ≠ c) (h₅ : b ≠ c) (h₆ : a + b = c) (h₇ : 10 * a + a - b = 2 * c) (h₈ : c * b = 10 * a + a + a) : a + b + c = 8 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "grind",
+        "rewrite",
+        "nlinarith",
+        "split",
+        "field_simp",
+        "decide",
+        "linarith",
+        "apply",
+        "witness",
+        "norm_num",
+        "positivity",
+        "ac_rfl",
+        "assumption",
+        "simp",
+        "ring",
+        "rfl",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 51.255
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 157.257
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 215.645
+    },
+    {
+      "id": "mathd_numbertheory_435",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  1 ≤ a ≤ 4\nwhere\n a := ↑k",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "nlinarith",
+        "assumption",
+        "decide",
+        "linarith",
+        "witness",
+        "norm_num",
+        "split",
+        "induction",
+        "apply",
+        "grind",
+        "field_simp",
+        "rewrite",
+        "positivity",
+        "ring",
+        "rfl",
+        "simp",
+        "ac_rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 35.625
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 39.297
+        },
+        {
+          "label": "induction",
+          "tactic": "induction k <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 309.816
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_eq",
+          "ok": false,
+          "ms": 23.549
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 140.787
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 28.623
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 32.16
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 45.856
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_succ_le",
+          "ok": false,
+          "ms": 27.38
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 67.04
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_eq]",
+          "ok": false,
+          "ms": 32.814
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 56.178
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_add_right_le",
+          "ok": false,
+          "ms": 49.183
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_succ_le]",
+          "ok": false,
+          "ms": 26.98
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 57.356
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_add_left_le",
+          "ok": false,
+          "ms": 28.258
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_add_right_le]",
+          "ok": false,
+          "ms": 22.518
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all [Nat.gcd_comm, Nat.lcm_comm]",
+          "ok": false,
+          "ms": 45.886
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 1076.862
+    },
+    {
+      "id": "mathd_numbertheory_483",
+      "status": "proved",
+      "passed": true,
+      "attempts": 4,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_483 (a : Nat → Nat) (h₀ : a 1 = 1) (h₁ : a 2 = 1) (h₂ : ∀ n, a (n + 2) = a (n + 1) + a n) : (a 100) % 4 = 3 := by\n  simp_all\n",
+      "error": "",
+      "tactic": "simp_all",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "rewrite",
+        "omega",
+        "decide",
+        "simp",
+        "norm_num",
+        "assumption",
+        "split",
+        "apply",
+        "witness",
+        "linarith",
+        "nlinarith",
+        "induction",
+        "ac_rfl",
+        "field_simp",
+        "positivity",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 388.823
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 17.612
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 18.41
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": true,
+          "ms": 85.875
+        }
+      ],
+      "label": "simp",
+      "elapsed_ms": 515.593
+    },
+    {
+      "id": "mathd_numbertheory_495",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Tactic `assumption` failed\n\na b : Nat\nh₀ : 0 < a ∧ 0 < b\nh₁ : a % 10 = 2\nh₂ : b % 10 = 4\nh₃ : a.gcd b = 6\n⊢ 108 ≤ a.lcm b",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "assumption",
+        "omega",
+        "rewrite",
+        "linarith",
+        "decide",
+        "apply",
+        "nlinarith",
+        "split",
+        "witness",
+        "norm_num",
+        "induction",
+        "field_simp",
+        "positivity",
+        "simp",
+        "grind",
+        "ring",
+        "rfl",
+        "ac_rfl"
+      ],
+      "trace": [
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 18.327
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 28.496
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 31.944
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.le_lcm_left",
+          "ok": false,
+          "ms": 34.829
+        },
+        {
+          "label": "induction",
+          "tactic": "induction a <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 186.783
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 21.075
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 85.245
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 20.056
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 17.555
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.le_lcm_right",
+          "ok": false,
+          "ms": 19.586
+        },
+        {
+          "label": "induction",
+          "tactic": "induction b <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 180.46
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 22.566
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 74.089
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.le_lcm_left]",
+          "ok": false,
+          "ms": 16.316
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.natAbs_le_lcm_left",
+          "ok": false,
+          "ms": 23.474
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 21.721
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.le_lcm_right]",
+          "ok": false,
+          "ms": 17.151
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.natAbs_le_lcm_right",
+          "ok": false,
+          "ms": 24.706
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 850.249
+    },
+    {
+      "id": "mathd_numbertheory_5",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Tactic `assumption` failed\n\nn : Nat\nh₀ : 10 ≤ n\nh₁ : ∃ x, x ^ 2 = n\nh₂ : ∃ t, t ^ 3 = n\n⊢ 64 ≤ n",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "assumption",
+        "omega",
+        "nlinarith",
+        "witness",
+        "rewrite",
+        "decide",
+        "split",
+        "apply",
+        "norm_num",
+        "positivity",
+        "induction",
+        "linarith",
+        "simp",
+        "field_simp",
+        "ac_rfl",
+        "grind",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 22.933
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 21.383
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 21.575
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_eq",
+          "ok": false,
+          "ms": 20.874
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 200.93
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 31.239
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 78.12
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 22.25
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 18.992
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_succ_le",
+          "ok": false,
+          "ms": 22.754
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 32.935
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 32.567
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_eq]",
+          "ok": false,
+          "ms": 21.426
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_add_right_le",
+          "ok": false,
+          "ms": 30.667
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 35.061
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_succ_le]",
+          "ok": false,
+          "ms": 19.854
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_add_left_le",
+          "ok": false,
+          "ms": 23.482
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_add_right_le]",
+          "ok": false,
+          "ms": 19.031
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 681.61
+    },
+    {
+      "id": "mathd_numbertheory_517",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_517 : (121 * 122 * 123) % 4 = 2 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "omega",
+        "ac_rfl",
+        "simp",
+        "rfl",
+        "witness",
+        "rewrite",
+        "linarith",
+        "ring",
+        "apply",
+        "field_simp",
+        "nlinarith",
+        "assumption",
+        "positivity",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 20.359
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 24.442
+    },
+    {
+      "id": "mathd_numbertheory_541",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nm n : Nat\nh₀ : 1 < m\nh₁ : 1 < n\nh₂ : m * n = 2005\nh : ¬m + n = 406\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] 2 ≤ m\n    [prop] 2 ≤ n\n    [prop] m * n = 2005\n    [prop] ¬m + n = 406\n  [eqc] True propositions\n    [prop] 2 ≤ m\n    [prop] 2 ≤ n\n  [eqc] False propositions\n    [prop] m + n = 406\n  [eqc] Equivalence classes\n    [eqc] {2005, m * n}\n    [eqc] others\n      [eqc] {↑2005, ↑(m * n)}\n  [cutsat] Assignment satisfying linear constraints\n    [assign] m := 2\n    [assign] n := 2\n  [ring] Ring `Lean.Grind.Ring.OfSemiring.Q Nat`\n    [basis] Basis\n      [_] ↑m * ↑n + -2005 = 0\n    [diseqs] Disequalities\n      [_] ¬↑m + ↑n + -406 = 0",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "grind",
+        "omega",
+        "rewrite",
+        "split",
+        "decide",
+        "ac_rfl",
+        "apply",
+        "assumption",
+        "nlinarith",
+        "linarith",
+        "simp",
+        "witness",
+        "norm_num",
+        "induction",
+        "positivity",
+        "rfl",
+        "field_simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 50.731
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 13.107
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 11.213
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 20.202
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.add_eq_three_iff",
+          "ok": false,
+          "ms": 23.927
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 14.883
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 19.804
+        },
+        {
+          "label": "induction",
+          "tactic": "induction m <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 113.741
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 22.979
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 60.179
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 16.071
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.add_comm",
+          "ok": false,
+          "ms": 20.185
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 16.69
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 100.656
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.add_eq_three_iff]",
+          "ok": false,
+          "ms": 13.442
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.neg_add_cancel_left",
+          "ok": false,
+          "ms": 17.266
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 14.522
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Rat.add_comm]",
+          "ok": false,
+          "ms": 12.514
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 568.876
+    },
+    {
+      "id": "mathd_numbertheory_551",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_551 : 1529 % 6 = 5 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "rfl",
+        "omega",
+        "rewrite",
+        "simp",
+        "assumption",
+        "apply",
+        "witness",
+        "linarith",
+        "nlinarith",
+        "field_simp",
+        "ac_rfl",
+        "positivity",
+        "ring",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 10.046
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 12.334
+    },
+    {
+      "id": "mathd_numbertheory_559",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_559 (x y : Nat) (h₀ : x % 3 = 2) (h₁ : y % 5 = 4) (h₂ : x % 10 = y % 10) : 14 ≤ x := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "nlinarith",
+        "linarith",
+        "decide",
+        "witness",
+        "rewrite",
+        "norm_num",
+        "split",
+        "field_simp",
+        "apply",
+        "induction",
+        "positivity",
+        "simp",
+        "grind",
+        "ac_rfl",
+        "rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 154.579
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 159.282
+    },
+    {
+      "id": "mathd_numbertheory_582",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_582 (n : Nat) (h₀ : 0 < n) (h₁ : 3∣n) : ((n + 4) + (n + 6) + (n + 8)) % 9 = 0 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "decide",
+        "ac_rfl",
+        "simp",
+        "witness",
+        "norm_num",
+        "split",
+        "induction",
+        "apply",
+        "grind",
+        "positivity",
+        "rfl",
+        "ring",
+        "field_simp",
+        "linarith",
+        "nlinarith"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 119.414
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 126.587
+    },
+    {
+      "id": "mathd_numbertheory_618",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 2\n  1 ≤ a ≤ 40\nwhere\n a := ↑n\n b := ↑((p n).gcd (p (n + 1)))",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "assumption",
+        "nlinarith",
+        "decide",
+        "apply",
+        "induction",
+        "rewrite",
+        "norm_num",
+        "witness",
+        "split",
+        "simp",
+        "positivity",
+        "grind",
+        "field_simp",
+        "linarith",
+        "rfl",
+        "ac_rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 35.571
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 39.415
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.base_induction",
+          "ok": false,
+          "ms": 50.433
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 417.541
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [hn]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 28.328
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 77.606
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 150.405
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 27.917
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_eq",
+          "ok": false,
+          "ms": 24.467
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 23.693
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 82.967
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 54.268
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_succ_le",
+          "ok": false,
+          "ms": 28.065
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.base_induction]",
+          "ok": false,
+          "ms": 31.757
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 208.281
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_add_right_le",
+          "ok": false,
+          "ms": 31.403
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_eq]",
+          "ok": false,
+          "ms": 25.244
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all [Nat.gcd_comm, Nat.lcm_comm]",
+          "ok": false,
+          "ms": 104.668
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 1450.415
+    },
+    {
+      "id": "mathd_numbertheory_66",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_66 : 194 % 11 = 7 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "norm_num",
+        "rfl",
+        "omega",
+        "rewrite",
+        "simp",
+        "assumption",
+        "apply",
+        "witness",
+        "linarith",
+        "nlinarith",
+        "field_simp",
+        "ac_rfl",
+        "positivity",
+        "ring",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 16.002
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 18.137
+    },
+    {
+      "id": "mathd_numbertheory_711",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 1\n  a ≥ 1\n  a + b ≤ 71\nwhere\n a := ↑m\n b := ↑n",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "split",
+        "induction",
+        "nlinarith",
+        "apply",
+        "witness",
+        "linarith",
+        "decide",
+        "norm_num",
+        "positivity",
+        "field_simp",
+        "simp",
+        "ac_rfl",
+        "ring",
+        "grind",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 19.107
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 18.696
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 15.89
+        },
+        {
+          "label": "induction",
+          "tactic": "induction m <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 120.829
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_add_left",
+          "ok": false,
+          "ms": 16.806
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 17.199
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 36.106
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 13.112
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 17.72
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 138.323
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_add_right_of_le",
+          "ok": false,
+          "ms": 12.9
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 23.324
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 33.193
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_add_left]",
+          "ok": false,
+          "ms": 20.88
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_add_left_of_le",
+          "ok": false,
+          "ms": 16.671
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> grind",
+          "ok": false,
+          "ms": 22.516
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_add_right_of_le]",
+          "ok": false,
+          "ms": 13.253
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_add_of_sub_le",
+          "ok": false,
+          "ms": 16.755
+        }
+      ],
+      "label": "",
+      "elapsed_ms": 583.955
+    },
+    {
+      "id": "mathd_numbertheory_728",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_728 : (29^13 - 5^13) % 7 = 3 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "simp",
+        "rfl",
+        "norm_num",
+        "rewrite",
+        "apply",
+        "linarith",
+        "ring",
+        "nlinarith",
+        "assumption",
+        "field_simp",
+        "witness",
+        "positivity",
+        "omega",
+        "induction",
+        "ac_rfl",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 33.88
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 37.587
+    },
+    {
+      "id": "mathd_numbertheory_765",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_765 (x : Int) (h₀ : x < 0) (h₁ : (24 * x) % 1199 = 15) : x ≤ -449 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "linarith",
+        "split",
+        "apply",
+        "decide",
+        "simp",
+        "witness",
+        "nlinarith",
+        "norm_num",
+        "field_simp",
+        "grind",
+        "ac_rfl",
+        "positivity",
+        "induction",
+        "ring",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 81.124
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 86.481
+    },
+    {
+      "id": "mathd_numbertheory_769",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_769 : (129^34 + 96^38) % 11 = 9 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "decide",
+        "norm_num",
+        "rfl",
+        "simp",
+        "rewrite",
+        "witness",
+        "assumption",
+        "ring",
+        "nlinarith",
+        "apply",
+        "linarith",
+        "ac_rfl",
+        "field_simp",
+        "positivity",
+        "omega",
+        "induction",
+        "split"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 40.851
+        }
+      ],
+      "label": "grind",
+      "elapsed_ms": 43.641
+    },
+    {
+      "id": "mathd_numbertheory_85",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_85 : 1 * 3^3 + 2 * 3^2 + 2*3 + 2 = 53 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [],
+      "ranking": [
+        "decide",
+        "grind",
+        "ring",
+        "ac_rfl",
+        "simp",
+        "norm_num",
+        "apply",
+        "rfl",
+        "nlinarith",
+        "linarith",
+        "rewrite",
+        "witness",
+        "field_simp",
+        "positivity",
+        "split",
+        "assumption",
+        "induction",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 78.716
+        }
+      ],
+      "label": "decide",
+      "elapsed_ms": 83.899
+    },
+    {
+      "id": "mathd_numbertheory_99",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Std\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_99 (n : Nat) (h₀ : (2 * n) % 47 = 15) : n % 47 = 31 := by\n  omega\n",
+      "error": "",
+      "tactic": "omega",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "grind",
+        "decide",
+        "linarith",
+        "split",
+        "norm_num",
+        "simp",
+        "witness",
+        "field_simp",
+        "nlinarith",
+        "rfl",
+        "apply",
+        "positivity",
+        "ac_rfl",
+        "induction",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": true,
+          "ms": 213.566
+        }
+      ],
+      "label": "omega",
+      "elapsed_ms": 219.316
+    }
+  ]
+}

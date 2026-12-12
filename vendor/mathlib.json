@@ -1,0 +1,34 @@
+{
+  "modules": [
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Data.Nat.Prime.Basic",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum.PowMod",
+    "Mathlib.Data.Nat.ModEq",
+    "Mathlib.Data.Int.ModEq",
+    "Mathlib.Analysis.Real.Sqrt",
+    "Mathlib.Tactic.NormNum.Prime",
+    "Mathlib.Tactic.NormNum.ModEq",
+    "Mathlib.Tactic.NormNum.GCD",
+    "Mathlib.Tactic.NormNum.NatSqrt",
+    "Mathlib.Tactic.NormNum.RealSqrt",
+    "Mathlib.Tactic.NormNum.Parity",
+    "Mathlib.Tactic.NormNum.NatFactorial"
+  ],
+  "paths": [
+    "vendor/mathlib/.lake/build/lib/lean",
+    "vendor/mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "vendor/mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "vendor/mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "vendor/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "vendor/mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "vendor/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "vendor/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+  ]
+}

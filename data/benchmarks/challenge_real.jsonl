@@ -1,0 +1,24 @@
+{"id":"challenge_real_01","statement":"theorem challenge_real_01 : ((3 : ℝ) / 2 - 5 / 6) ^ 3 + (1 / 3) ^ 3 = 1 / 3","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_02","statement":"theorem challenge_real_02 (x y : ℝ) : (2 * x - 3 * y) ^ 2 + (3 * x + 2 * y) ^ 2 = 13 * (x ^ 2 + y ^ 2)","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_03","statement":"theorem challenge_real_03 (u v w : ℝ) (h : u ≤ v) (k : v < w) : (u + 2 * v) / 3 < w","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_04","statement":"theorem challenge_real_04 (x : ℝ) (h : (x - 7) / 4 = (x + 5) / 10) : x = 15","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_05","statement":"theorem challenge_real_05 (p q : ℝ) (hp : p ≠ 0) (hq : q ≠ 0) : (p / q - q / p) * (p * q) = p ^ 2 - q ^ 2","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_06","statement":"theorem challenge_real_06 (a b : ℝ) : 0 ≤ a ^ 2 * (b ^ 2 + 1) + b ^ 2","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_07","statement":"theorem challenge_real_07 : Real.sqrt (81 / 16) * Real.sqrt 4 = 9 / 2","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_08","statement":"theorem challenge_real_08 (a b c : ℝ) (ha : a + b = 3) (hb : b + c = 8) (hc : c + a = 5) : a * b * c = 0","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_09","statement":"theorem challenge_real_09 (x y : ℝ) (h : x + y = 6) : x * y ≤ 9","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_10","statement":"theorem challenge_real_10 (u v : ℝ) (hu : u - 2 * v = 1) (h : u * v = 6) : u = 4 ∨ u = -3","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_11","statement":"theorem challenge_real_11 (x y : ℝ) (hx : 2 < x) (hy : 1 < y) : x * y + 2 > x + 2 * y","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_12","statement":"theorem challenge_real_12 (u v : ℝ) (h : u ^ 2 + v ^ 2 = 17) (k : u * v = 4) : (u ^ 2 - v ^ 2) ^ 2 = 225","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_13","statement":"theorem challenge_real_13 (a b c : ℝ) : a * b + b * c + c * a ≤ a ^ 2 + b ^ 2 + c ^ 2","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_14","statement":"theorem challenge_real_14 (x : ℝ) : (x - 3) ^ 2 + (x + 1) ^ 2 ≥ 8","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_15","statement":"theorem challenge_real_15 (x y : ℝ) (h : x * y = 5) (k : 1 / x + 1 / y = 2) : x + y = 10","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_16","statement":"theorem challenge_real_16 (z : ℝ) (h : z ≤ 3) : Real.sqrt (z ^ 2 - 6 * z + 9) = 3 - z","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_17","statement":"theorem challenge_real_17 (a b c : ℝ) (h : a + b + c = 0) : a ^ 3 + b ^ 3 + c ^ 3 = 3 * a * b * c","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_18","statement":"theorem challenge_real_18 (p q r s : ℝ) : (p * s - q * r) ^ 2 ≤ (p ^ 2 + q ^ 2) * (r ^ 2 + s ^ 2)","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_19","statement":"theorem challenge_real_19 (x : ℝ) (hx : 0 ≤ x) (h : Real.sqrt (x + 5) = x - 1) : x = 4","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_20","statement":"theorem challenge_real_20 (x y : ℝ) (h : x ≤ y) : ∃ z : ℝ, x ≤ z ∧ z ≤ y ∧ z - x = y - z","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_21","statement":"theorem challenge_real_21 (a b : ℝ) (ha : 0 < a) (hb : 0 < b) (h : a ^ 2 * b ^ 3 = 32) (k : a * b ^ 2 = 8) : a - b = 0","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_22","statement":"theorem challenge_real_22 (t : ℝ) (h : -1 ≤ t) (k : t ≤ 1) : -1 ≤ 4 * t ^ 3 - 3 * t ∧ 4 * t ^ 3 - 3 * t ≤ 1","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_23","statement":"theorem challenge_real_23 (u v w : ℝ) (hu : 0 ≤ u) (hv : 0 ≤ v) (hw : 0 ≤ w) (h : u + v + w = 1) : u * v * w ≤ 1 / 27","split":"test","source":"challenge-v1"}
+{"id":"challenge_real_24","statement":"theorem challenge_real_24 (x y : ℝ) (hx : 0 < x) (hy : 0 < y) (h : x + y = 5) : 1 / (x + 1) + 1 / (y + 1) ≥ 4 / 7","split":"test","source":"challenge-v1"}

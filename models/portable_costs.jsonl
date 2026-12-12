@@ -1,0 +1,176 @@
+{"id": "mathd_algebra_123", "outcomes": {"grind": [true, 217.29], "omega": [true, 74.09], "simp": [false, 34.01], "rfl": [false, 18.01], "ac_rfl": [false, 17.26]}}
+{"id": "mathd_algebra_144", "outcomes": {"grind": [true, 87.7], "omega": [true, 60.17], "simp": [false, 52.63], "rfl": [false, 25.3], "ac_rfl": [false, 25.36]}}
+{"id": "mathd_algebra_15", "outcomes": {"grind": [true, 91.35], "omega": [false, 14.33], "simp": [true, 46.75], "rfl": [false, 18.1], "ac_rfl": [false, 16.03]}}
+{"id": "mathd_algebra_69", "outcomes": {"grind": [false, 86.29], "omega": [false, 15.95], "simp": [false, 17.31], "rfl": [false, 13.28], "ac_rfl": [false, 14.78]}}
+{"id": "mathd_numbertheory_101", "outcomes": {"grind": [true, 14.96], "omega": [true, 22.43], "simp": [true, 14.28], "rfl": [true, 13.52], "ac_rfl": [true, 21.39], "decide": [true, 15.58]}}
+{"id": "mathd_numbertheory_102", "outcomes": {"grind": [true, 30.23], "omega": [true, 34.58], "simp": [true, 19.07], "rfl": [true, 16.5], "ac_rfl": [true, 22.98], "decide": [true, 16.51]}}
+{"id": "mathd_numbertheory_110", "outcomes": {"grind": [true, 302.32], "omega": [true, 218.74], "simp": [false, 66.51], "rfl": [false, 35.57], "ac_rfl": [false, 36.27]}}
+{"id": "mathd_numbertheory_126", "outcomes": {"grind": [false, 175.38], "omega": [false, 34.43], "simp": [false, 136.95], "rfl": [false, 39.36], "ac_rfl": [false, 39.36]}}
+{"id": "mathd_numbertheory_132", "outcomes": {"grind": [true, 18.91], "omega": [true, 24.2], "simp": [true, 15.31], "rfl": [true, 14.43], "ac_rfl": [true, 12.63], "decide": [true, 10.83]}}
+{"id": "mathd_numbertheory_136", "outcomes": {"grind": [true, 51.03], "omega": [true, 38.97], "simp": [false, 24.03], "rfl": [false, 14.04], "ac_rfl": [false, 15.97]}}
+{"id": "mathd_numbertheory_156", "outcomes": {"grind": [false, 45.56], "omega": [false, 25.2], "simp": [false, 22.76], "rfl": [false, 16.23], "ac_rfl": [false, 36.94]}}
+{"id": "mathd_numbertheory_188", "outcomes": {"grind": [true, 10.01], "omega": [false, 8.53], "simp": [true, 5.32], "rfl": [true, 5.97], "ac_rfl": [true, 22.0], "decide": [true, 7.65]}}
+{"id": "mathd_numbertheory_198", "outcomes": {"grind": [true, 37.68], "omega": [true, 31.87], "simp": [false, 22.67], "rfl": [false, 35.21], "ac_rfl": [false, 36.92], "decide": [false, 30.23]}}
+{"id": "mathd_numbertheory_200", "outcomes": {"grind": [true, 16.14], "omega": [true, 22.0], "simp": [true, 11.19], "rfl": [true, 13.48], "ac_rfl": [true, 15.57], "decide": [true, 13.71]}}
+{"id": "mathd_numbertheory_202", "outcomes": {"grind": [true, 51.02], "omega": [true, 94.79], "simp": [true, 48.54], "rfl": [true, 50.15], "ac_rfl": [true, 41.68], "decide": [true, 30.43]}}
+{"id": "mathd_numbertheory_22", "outcomes": {"grind": [false, 134.09], "omega": [false, 20.69], "simp": [false, 19.95], "rfl": [false, 22.94], "ac_rfl": [false, 33.8]}}
+{"id": "mathd_numbertheory_236", "outcomes": {"grind": [true, 38.11], "omega": [true, 29.31], "simp": [false, 20.27], "rfl": [false, 35.02], "ac_rfl": [false, 27.83], "decide": [false, 33.57]}}
+{"id": "mathd_numbertheory_269", "outcomes": {"grind": [true, 75.76], "omega": [true, 71.12], "simp": [true, 90.69], "rfl": [true, 61.36], "ac_rfl": [true, 82.61], "decide": [true, 93.88]}}
+{"id": "mathd_numbertheory_284", "outcomes": {"grind": [true, 61.61], "omega": [true, 92.94], "simp": [false, 46.73], "rfl": [false, 27.7], "ac_rfl": [false, 34.92]}}
+{"id": "mathd_numbertheory_30", "outcomes": {"grind": [true, 113.52], "omega": [true, 101.06], "simp": [true, 126.52], "rfl": [true, 98.87], "ac_rfl": [true, 107.55], "decide": [true, 179.48]}}
+{"id": "mathd_numbertheory_326", "outcomes": {"grind": [false, 38.52], "omega": [false, 14.27], "simp": [false, 16.39], "rfl": [false, 16.64], "ac_rfl": [false, 21.32]}}
+{"id": "mathd_numbertheory_33", "outcomes": {"grind": [true, 78.4], "omega": [true, 226.87], "simp": [false, 19.55], "rfl": [false, 29.94], "ac_rfl": [false, 25.33]}}
+{"id": "mathd_numbertheory_335", "outcomes": {"grind": [true, 125.54], "omega": [true, 87.77], "simp": [false, 26.75], "rfl": [false, 26.58], "ac_rfl": [false, 25.83]}}
+{"id": "mathd_numbertheory_37", "outcomes": {"grind": [false, 30.73], "omega": [false, 10.26], "simp": [false, 11.55], "rfl": [true, 9.16], "ac_rfl": [true, 21.33], "decide": [true, 8.82]}}
+{"id": "mathd_numbertheory_370", "outcomes": {"grind": [true, 153.91], "omega": [true, 134.46], "simp": [false, 38.09], "rfl": [false, 23.87], "ac_rfl": [false, 29.32]}}
+{"id": "mathd_numbertheory_412", "outcomes": {"grind": [false, 334.26], "omega": [false, 43.83], "simp": [false, 63.87], "rfl": [false, 72.56], "ac_rfl": [false, 78.5]}}
+{"id": "mathd_numbertheory_45", "outcomes": {"grind": [true, 21.1], "omega": [false, 16.62], "simp": [true, 12.72], "rfl": [true, 11.75], "ac_rfl": [true, 33.18], "decide": [true, 8.92]}}
+{"id": "mathd_numbertheory_458", "outcomes": {"grind": [true, 75.63], "omega": [true, 75.39], "simp": [false, 12.34], "rfl": [false, 11.95], "ac_rfl": [false, 14.94]}}
+{"id": "mathd_numbertheory_48", "outcomes": {"grind": [false, 84.63], "omega": [false, 33.79], "simp": [false, 49.53], "rfl": [false, 38.51], "ac_rfl": [false, 23.42]}}
+{"id": "mathd_numbertheory_640", "outcomes": {"grind": [true, 28.69], "omega": [true, 35.24], "simp": [true, 29.19], "rfl": [true, 27.92], "ac_rfl": [true, 39.68], "decide": [true, 36.66]}}
+{"id": "mathd_numbertheory_780", "outcomes": {"grind": [false, 62.48], "omega": [false, 28.37], "simp": [false, 69.26], "rfl": [false, 33.08], "ac_rfl": [false, 27.69]}}
+{"id": "mathd_numbertheory_81", "outcomes": {"grind": [true, 19.89], "omega": [true, 21.17], "simp": [true, 11.87], "rfl": [true, 15.77], "ac_rfl": [true, 9.43], "decide": [true, 12.4]}}
+{"id": "mathd_numbertheory_92", "outcomes": {"grind": [true, 95.35], "omega": [true, 143.53], "simp": [false, 13.8], "rfl": [false, 14.28], "ac_rfl": [false, 15.14]}}
+{"id": "mathd_numbertheory_961", "outcomes": {"grind": [true, 12.72], "omega": [true, 20.94], "simp": [true, 10.09], "rfl": [true, 9.82], "ac_rfl": [true, 8.42], "decide": [true, 12.53]}}
+{"id": "seed0001", "outcomes": {"grind": [true, 34.66], "omega": [true, 26.4], "simp": [false, 10.11], "rfl": [false, 10.1], "ac_rfl": [false, 9.99]}}
+{"id": "seed0002", "outcomes": {"grind": [false, 70.39], "omega": [false, 14.56], "simp": [false, 14.56], "rfl": [false, 16.43], "ac_rfl": [false, 14.85]}}
+{"id": "seed0003", "outcomes": {"grind": [true, 83.26], "omega": [true, 46.91], "simp": [false, 12.03], "rfl": [false, 11.82], "ac_rfl": [false, 12.0]}}
+{"id": "seed0004", "outcomes": {"grind": [false, 25.18], "omega": [false, 9.9], "simp": [false, 6.69], "rfl": [false, 9.01], "ac_rfl": [false, 8.53]}}
+{"id": "seed0005", "outcomes": {"grind": [true, 11.02], "omega": [true, 17.33], "simp": [true, 8.58], "rfl": [false, 5.82], "ac_rfl": [false, 7.2], "decide": [true, 7.94]}}
+{"id": "seed0006", "outcomes": {"grind": [true, 58.35], "omega": [true, 38.94], "simp": [false, 24.02], "rfl": [true, 24.75], "ac_rfl": [false, 38.56]}}
+{"id": "seed0007", "outcomes": {"grind": [false, 34.44], "omega": [false, 13.0], "simp": [false, 11.28], "rfl": [false, 12.92], "ac_rfl": [false, 27.68]}}
+{"id": "seed0008", "outcomes": {"grind": [true, 16.7], "omega": [true, 25.6], "simp": [true, 9.17], "rfl": [false, 8.34], "ac_rfl": [false, 7.86], "decide": [true, 10.98]}}
+{"id": "seed0009", "outcomes": {"grind": [false, 120.94], "omega": [false, 45.0], "simp": [false, 20.27], "rfl": [false, 20.16], "ac_rfl": [false, 15.6]}}
+{"id": "seed0010", "outcomes": {"grind": [true, 13.95], "omega": [true, 38.52], "simp": [true, 20.16], "rfl": [true, 17.91], "ac_rfl": [true, 26.5]}}
+{"id": "seed0011", "outcomes": {"grind": [true, 45.06], "omega": [false, 12.27], "simp": [false, 15.65], "rfl": [false, 17.88], "ac_rfl": [false, 46.45]}}
+{"id": "seed0012", "outcomes": {"grind": [true, 14.46], "omega": [true, 18.27], "simp": [true, 10.59], "rfl": [true, 13.84], "ac_rfl": [true, 15.64], "decide": [true, 15.33]}}
+{"id": "seed0013", "outcomes": {"grind": [true, 6.66], "omega": [true, 13.3], "simp": [true, 6.77], "rfl": [false, 6.76], "ac_rfl": [false, 8.83], "decide": [true, 6.4]}}
+{"id": "seed0014", "outcomes": {"grind": [true, 56.31], "omega": [true, 42.35], "simp": [false, 26.11], "rfl": [false, 18.79], "ac_rfl": [false, 24.66]}}
+{"id": "seed0015", "outcomes": {"grind": [true, 53.51], "omega": [false, 16.6], "simp": [false, 62.17], "rfl": [false, 21.19], "ac_rfl": [false, 25.13]}}
+{"id": "seed0016", "outcomes": {"grind": [true, 70.37], "omega": [true, 42.97], "simp": [false, 16.7], "rfl": [false, 10.94], "ac_rfl": [false, 24.64]}}
+{"id": "seed0017", "outcomes": {"grind": [true, 18.77], "omega": [true, 26.36], "simp": [true, 14.58], "rfl": [false, 20.82], "ac_rfl": [false, 23.56]}}
+{"id": "seed0018", "outcomes": {"grind": [true, 57.91], "omega": [false, 16.33], "simp": [false, 13.17], "rfl": [false, 17.33], "ac_rfl": [false, 23.91]}}
+{"id": "seed0019", "outcomes": {"grind": [true, 27.14], "omega": [true, 28.95], "simp": [false, 14.45], "rfl": [false, 15.26], "ac_rfl": [true, 34.79]}}
+{"id": "seed0020", "outcomes": {"grind": [false, 37.37], "omega": [false, 11.27], "simp": [true, 19.22], "rfl": [true, 12.78], "ac_rfl": [true, 19.78]}}
+{"id": "seed0021", "outcomes": {"grind": [true, 10.66], "omega": [false, 8.36], "simp": [false, 7.76], "rfl": [true, 7.67], "ac_rfl": [true, 8.79], "decide": [true, 9.92]}}
+{"id": "seed0022", "outcomes": {"grind": [true, 78.31], "omega": [true, 49.88], "simp": [true, 14.23], "rfl": [false, 16.48], "ac_rfl": [false, 21.13]}}
+{"id": "seed0025", "outcomes": {"grind": [false, 27.71], "omega": [false, 10.2], "simp": [false, 10.08], "rfl": [false, 12.67], "ac_rfl": [false, 22.63]}}
+{"id": "seed0026", "outcomes": {"grind": [true, 35.36], "omega": [true, 31.21], "simp": [false, 9.37], "rfl": [false, 10.34], "ac_rfl": [false, 9.06]}}
+{"id": "seed0027", "outcomes": {"grind": [true, 15.88], "omega": [false, 13.89], "simp": [true, 13.19], "rfl": [false, 17.89], "ac_rfl": [false, 20.1]}}
+{"id": "seed0028", "outcomes": {"grind": [true, 64.22], "omega": [true, 48.75], "simp": [false, 12.31], "rfl": [false, 14.61], "ac_rfl": [false, 30.56]}}
+{"id": "seed0029", "outcomes": {"grind": [true, 8.58], "omega": [true, 13.0], "simp": [true, 9.38], "rfl": [true, 7.33], "ac_rfl": [true, 8.14], "decide": [true, 10.24]}}
+{"id": "seed0030", "outcomes": {"grind": [true, 45.74], "omega": [true, 86.98], "simp": [false, 14.63], "rfl": [false, 17.43], "ac_rfl": [false, 28.11]}}
+{"id": "seed0031", "outcomes": {"grind": [true, 21.19], "omega": [true, 60.97], "simp": [false, 17.18], "rfl": [false, 23.75], "ac_rfl": [false, 29.9]}}
+{"id": "seed0032", "outcomes": {"grind": [true, 17.66], "omega": [true, 26.45], "simp": [false, 12.62], "rfl": [false, 14.93], "ac_rfl": [true, 24.23]}}
+{"id": "seed0034", "outcomes": {"grind": [true, 22.67], "omega": [true, 48.48], "simp": [true, 56.76], "rfl": [false, 29.79], "ac_rfl": [false, 37.58], "decide": [true, 16.36]}}
+{"id": "seed0035", "outcomes": {"grind": [true, 14.95], "omega": [true, 46.12], "simp": [true, 15.8], "rfl": [true, 11.54], "ac_rfl": [true, 19.37]}}
+{"id": "seed0036", "outcomes": {"grind": [true, 14.43], "omega": [true, 39.54], "simp": [true, 17.3], "rfl": [true, 14.26], "ac_rfl": [true, 20.41]}}
+{"id": "seed0037", "outcomes": {"grind": [true, 31.18], "omega": [true, 8.76], "simp": [true, 11.85], "rfl": [false, 14.55], "ac_rfl": [false, 14.37]}}
+{"id": "seed0038", "outcomes": {"grind": [true, 61.5], "omega": [true, 51.53], "simp": [true, 10.96], "rfl": [false, 12.35], "ac_rfl": [false, 19.5]}}
+{"id": "seed0039", "outcomes": {"grind": [true, 50.51], "omega": [true, 28.42], "simp": [true, 15.06], "rfl": [false, 13.8], "ac_rfl": [false, 20.2]}}
+{"id": "seed0041", "outcomes": {"grind": [true, 44.72], "omega": [false, 12.01], "simp": [false, 11.39], "rfl": [false, 13.52], "ac_rfl": [true, 24.28]}}
+{"id": "seed0042", "outcomes": {"grind": [true, 19.68], "omega": [true, 5.9], "simp": [true, 7.19], "rfl": [false, 8.68], "ac_rfl": [false, 9.15]}}
+{"id": "seed0043", "outcomes": {"grind": [true, 18.8], "omega": [true, 28.22], "simp": [false, 11.73], "rfl": [false, 17.52], "ac_rfl": [false, 11.49]}}
+{"id": "seed0044", "outcomes": {"grind": [true, 43.1], "omega": [false, 16.14], "simp": [false, 17.68], "rfl": [false, 22.37], "ac_rfl": [true, 28.61]}}
+{"id": "seed0045", "outcomes": {"grind": [true, 19.39], "omega": [true, 26.84], "simp": [false, 12.87], "rfl": [false, 18.32], "ac_rfl": [true, 27.81]}}
+{"id": "seed0046", "outcomes": {"grind": [false, 65.69], "omega": [false, 17.99], "simp": [false, 16.95], "rfl": [false, 18.75], "ac_rfl": [false, 15.95]}}
+{"id": "seed0047", "outcomes": {"grind": [true, 44.3], "omega": [true, 32.35], "simp": [false, 11.42], "rfl": [false, 15.2], "ac_rfl": [false, 17.75]}}
+{"id": "seed0048", "outcomes": {"grind": [true, 42.41], "omega": [true, 34.71], "simp": [false, 12.72], "rfl": [false, 16.29], "ac_rfl": [false, 19.42]}}
+{"id": "seed0049", "outcomes": {"grind": [true, 44.58], "omega": [true, 34.38], "simp": [false, 11.56], "rfl": [false, 13.87], "ac_rfl": [false, 13.06]}}
+{"id": "seed0050", "outcomes": {"grind": [true, 71.23], "omega": [true, 62.17], "simp": [true, 18.99], "rfl": [false, 17.74], "ac_rfl": [false, 24.98]}}
+{"id": "seed0051", "outcomes": {"grind": [true, 84.78], "omega": [true, 45.27], "simp": [false, 11.02], "rfl": [false, 13.63], "ac_rfl": [false, 29.29]}}
+{"id": "seed0052", "outcomes": {"grind": [true, 19.65], "omega": [true, 29.32], "simp": [true, 18.63], "rfl": [true, 15.67], "ac_rfl": [true, 17.51], "decide": [true, 18.63]}}
+{"id": "seed0053", "outcomes": {"grind": [true, 48.33], "omega": [true, 40.65], "simp": [false, 30.62], "rfl": [false, 16.82], "ac_rfl": [false, 36.2]}}
+{"id": "seed0054", "outcomes": {"grind": [true, 42.15], "omega": [true, 34.6], "simp": [true, 14.17], "rfl": [false, 13.04], "ac_rfl": [false, 18.06]}}
+{"id": "seed0055", "outcomes": {"grind": [true, 75.73], "omega": [false, 26.13], "simp": [false, 25.9], "rfl": [false, 62.12], "ac_rfl": [false, 56.87]}}
+{"id": "seed0058", "outcomes": {"grind": [false, 38.19], "omega": [false, 13.88], "simp": [false, 11.67], "rfl": [false, 13.34], "ac_rfl": [false, 33.63]}}
+{"id": "seed0059", "outcomes": {"grind": [true, 18.78], "omega": [true, 21.18], "simp": [true, 10.39], "rfl": [true, 10.02], "ac_rfl": [true, 10.65], "decide": [true, 8.46]}}
+{"id": "seed0061", "outcomes": {"grind": [true, 8.81], "omega": [false, 6.03], "simp": [true, 5.52], "rfl": [true, 5.44], "ac_rfl": [true, 12.14], "decide": [true, 7.35]}}
+{"id": "seed0063", "outcomes": {"grind": [true, 47.99], "omega": [true, 20.28], "simp": [false, 12.69], "rfl": [false, 9.55], "ac_rfl": [false, 11.86]}}
+{"id": "seed0065", "outcomes": {"grind": [false, 98.78], "omega": [false, 18.0], "simp": [true, 19.4], "rfl": [false, 20.81], "ac_rfl": [false, 45.02]}}
+{"id": "seed0068", "outcomes": {"grind": [true, 22.12], "omega": [true, 20.51], "simp": [true, 17.32], "rfl": [true, 18.48], "ac_rfl": [true, 30.15], "decide": [true, 12.66]}}
+{"id": "seed0069", "outcomes": {"grind": [true, 48.38], "omega": [false, 19.88], "simp": [false, 18.7], "rfl": [true, 19.77], "ac_rfl": [false, 33.31]}}
+{"id": "seed0070", "outcomes": {"grind": [true, 47.48], "omega": [true, 33.38], "simp": [false, 12.86], "rfl": [false, 14.89], "ac_rfl": [false, 19.93]}}
+{"id": "seed0071", "outcomes": {"grind": [false, 116.15], "omega": [false, 22.54], "simp": [false, 25.76], "rfl": [false, 21.4], "ac_rfl": [false, 20.33]}}
+{"id": "seed0072", "outcomes": {"grind": [false, 34.12], "omega": [false, 13.25], "simp": [false, 16.47], "rfl": [false, 11.83], "ac_rfl": [false, 16.84]}}
+{"id": "seed0074", "outcomes": {"grind": [true, 72.03], "omega": [false, 32.18], "simp": [false, 32.51], "rfl": [false, 42.47], "ac_rfl": [false, 59.98]}}
+{"id": "seed0076", "outcomes": {"grind": [true, 17.97], "omega": [true, 25.73], "simp": [true, 13.36], "rfl": [true, 17.53], "ac_rfl": [true, 13.49], "decide": [true, 13.02]}}
+{"id": "seed0078", "outcomes": {"grind": [true, 67.53], "omega": [false, 29.67], "simp": [false, 40.45], "rfl": [false, 40.16], "ac_rfl": [false, 47.18]}}
+{"id": "seed0081", "outcomes": {"grind": [true, 40.81], "omega": [false, 10.91], "simp": [true, 12.08], "rfl": [false, 12.73], "ac_rfl": [true, 17.45]}}
+{"id": "seed0085", "outcomes": {"grind": [true, 17.6], "omega": [true, 29.33], "simp": [false, 11.0], "rfl": [true, 10.25], "ac_rfl": [false, 23.46]}}
+{"id": "seed0088", "outcomes": {"grind": [true, 28.89], "omega": [false, 12.47], "simp": [true, 15.75], "rfl": [false, 17.16], "ac_rfl": [true, 22.72]}}
+{"id": "seed0090", "outcomes": {"grind": [true, 31.3], "omega": [false, 10.99], "simp": [false, 11.77], "rfl": [false, 13.21], "ac_rfl": [true, 26.54]}}
+{"id": "seed0092", "outcomes": {"grind": [false, 26.81], "omega": [false, 9.06], "simp": [false, 8.29], "rfl": [false, 10.54], "ac_rfl": [false, 23.04]}}
+{"id": "seed0093", "outcomes": {"grind": [true, 63.92], "omega": [true, 46.32], "simp": [true, 17.9], "rfl": [false, 17.23], "ac_rfl": [false, 12.67]}}
+{"id": "seed0096", "outcomes": {"grind": [true, 23.22], "omega": [true, 36.82], "simp": [true, 17.53], "rfl": [true, 14.49], "ac_rfl": [true, 10.1], "decide": [true, 17.36]}}
+{"id": "seed0097", "outcomes": {"grind": [true, 44.87], "omega": [true, 34.97], "simp": [false, 11.04], "rfl": [false, 13.22], "ac_rfl": [false, 11.63]}}
+{"id": "seed0101", "outcomes": {"grind": [true, 65.83], "omega": [false, 19.89], "simp": [false, 19.49], "rfl": [false, 25.5], "ac_rfl": [false, 43.5]}}
+{"id": "seed0102", "outcomes": {"grind": [true, 15.7], "omega": [true, 29.14], "simp": [true, 16.54], "rfl": [true, 18.39], "ac_rfl": [true, 14.97], "decide": [true, 12.92]}}
+{"id": "seed0103", "outcomes": {"grind": [true, 66.04], "omega": [false, 26.1], "simp": [false, 31.91], "rfl": [false, 39.95], "ac_rfl": [false, 57.1]}}
+{"id": "seed0104", "outcomes": {"grind": [true, 16.15], "omega": [true, 34.77], "simp": [true, 19.89], "rfl": [false, 11.64], "ac_rfl": [false, 16.76]}}
+{"id": "seed0105", "outcomes": {"grind": [true, 46.85], "omega": [false, 21.46], "simp": [false, 18.03], "rfl": [false, 25.72], "ac_rfl": [false, 34.18]}}
+{"id": "seed0106", "outcomes": {"grind": [true, 36.98], "omega": [false, 9.94], "simp": [false, 14.49], "rfl": [false, 11.17], "ac_rfl": [false, 15.48]}}
+{"id": "seed0109", "outcomes": {"grind": [true, 33.52], "omega": [true, 29.07], "simp": [false, 10.1], "rfl": [false, 9.46], "ac_rfl": [false, 8.67]}}
+{"id": "seed0111", "outcomes": {"grind": [true, 18.85], "omega": [true, 42.66], "simp": [true, 9.86], "rfl": [false, 12.51], "ac_rfl": [false, 20.78]}}
+{"id": "seed0117", "outcomes": {"grind": [true, 11.83], "omega": [true, 13.08], "simp": [true, 8.31], "rfl": [true, 10.07], "ac_rfl": [true, 9.37], "decide": [true, 11.61]}}
+{"id": "seed0118", "outcomes": {"grind": [true, 17.26], "omega": [true, 20.39], "simp": [false, 11.14], "rfl": [true, 9.47], "ac_rfl": [true, 15.41]}}
+{"id": "seed0123", "outcomes": {"grind": [true, 56.94], "omega": [true, 61.03], "simp": [true, 12.99], "rfl": [false, 18.31], "ac_rfl": [false, 24.61]}}
+{"id": "seed0124", "outcomes": {"grind": [true, 47.81], "omega": [true, 27.59], "simp": [false, 11.49], "rfl": [false, 13.27], "ac_rfl": [false, 15.77]}}
+{"id": "seed0126", "outcomes": {"grind": [true, 15.79], "omega": [true, 22.13], "simp": [true, 18.18], "rfl": [true, 14.66], "ac_rfl": [true, 17.4], "decide": [true, 19.77]}}
+{"id": "seed0127", "outcomes": {"grind": [true, 37.43], "omega": [false, 12.0], "simp": [false, 9.57], "rfl": [false, 17.92], "ac_rfl": [true, 23.67]}}
+{"id": "seed0128", "outcomes": {"grind": [false, 22.2], "omega": [false, 7.61], "simp": [false, 7.47], "rfl": [true, 5.95], "ac_rfl": [true, 14.51], "decide": [true, 6.96]}}
+{"id": "seed0130", "outcomes": {"grind": [true, 46.52], "omega": [true, 41.63], "simp": [false, 22.74], "rfl": [false, 16.7], "ac_rfl": [false, 30.89]}}
+{"id": "seed0131", "outcomes": {"grind": [true, 92.25], "omega": [false, 23.69], "simp": [false, 31.73], "rfl": [false, 29.42], "ac_rfl": [false, 48.05]}}
+{"id": "seed0132", "outcomes": {"grind": [true, 32.87], "omega": [true, 17.51], "simp": [false, 12.04], "rfl": [false, 15.04], "ac_rfl": [false, 15.96]}}
+{"id": "seed0140", "outcomes": {"grind": [true, 75.9], "omega": [true, 76.81], "simp": [false, 44.92], "rfl": [false, 75.67], "ac_rfl": [true, 60.01]}}
+{"id": "seed0141", "outcomes": {"grind": [false, 60.0], "omega": [false, 18.39], "simp": [false, 35.62], "rfl": [false, 22.96], "ac_rfl": [false, 44.69]}}
+{"id": "seed0142", "outcomes": {"grind": [false, 81.3], "omega": [false, 11.45], "simp": [false, 17.25], "rfl": [false, 21.7], "ac_rfl": [false, 18.78]}}
+{"id": "seed0145", "outcomes": {"grind": [true, 14.34], "omega": [true, 16.53], "simp": [true, 8.96], "rfl": [true, 10.32], "ac_rfl": [true, 20.24], "decide": [true, 6.23]}}
+{"id": "seed0149", "outcomes": {"grind": [true, 27.77], "omega": [false, 9.17], "simp": [false, 15.41], "rfl": [false, 11.54], "ac_rfl": [false, 26.26]}}
+{"id": "seed0150", "outcomes": {"grind": [true, 27.61], "omega": [false, 10.68], "simp": [true, 12.23], "rfl": [false, 10.84], "ac_rfl": [false, 13.96]}}
+{"id": "seed0154", "outcomes": {"grind": [true, 63.58], "omega": [true, 32.91], "simp": [false, 12.49], "rfl": [false, 17.13], "ac_rfl": [false, 18.46]}}
+{"id": "seed0155", "outcomes": {"grind": [false, 33.92], "omega": [false, 8.58], "simp": [false, 14.22], "rfl": [false, 11.49], "ac_rfl": [false, 15.25]}}
+{"id": "seed0156", "outcomes": {"grind": [true, 52.64], "omega": [true, 37.63], "simp": [false, 17.11], "rfl": [false, 13.3], "ac_rfl": [false, 24.35]}}
+{"id": "seed0157", "outcomes": {"grind": [true, 59.62], "omega": [true, 35.5], "simp": [false, 27.51], "rfl": [false, 23.71], "ac_rfl": [false, 29.43]}}
+{"id": "seed0162", "outcomes": {"grind": [false, 29.97], "omega": [false, 11.74], "simp": [true, 9.99], "rfl": [false, 13.1], "ac_rfl": [false, 22.38]}}
+{"id": "seed0167", "outcomes": {"grind": [false, 44.53], "omega": [false, 8.65], "simp": [false, 8.79], "rfl": [false, 12.55], "ac_rfl": [false, 8.66]}}
+{"id": "seed0169", "outcomes": {"grind": [true, 126.11], "omega": [false, 60.84], "simp": [false, 47.25], "rfl": [false, 405.22], "ac_rfl": [false, 187.03]}}
+{"id": "seed0174", "outcomes": {"grind": [true, 65.3], "omega": [true, 18.54], "simp": [true, 20.21], "rfl": [false, 16.28], "ac_rfl": [false, 14.64]}}
+{"id": "seed0176", "outcomes": {"grind": [true, 31.87], "omega": [true, 6.8], "simp": [true, 10.36], "rfl": [false, 15.81], "ac_rfl": [false, 23.26]}}
+{"id": "seed0183", "outcomes": {"grind": [true, 18.55], "omega": [true, 29.95], "simp": [true, 18.35], "rfl": [true, 20.23], "ac_rfl": [true, 16.39], "decide": [true, 15.28]}}
+{"id": "seed0184", "outcomes": {"grind": [true, 132.68], "omega": [false, 42.29], "simp": [true, 37.32], "rfl": [false, 35.61], "ac_rfl": [false, 40.25]}}
+{"id": "seed0185", "outcomes": {"grind": [false, 37.34], "omega": [false, 9.22], "simp": [false, 14.44], "rfl": [false, 18.43], "ac_rfl": [false, 10.53]}}
+{"id": "seed0186", "outcomes": {"grind": [true, 151.36], "omega": [false, 46.86], "simp": [false, 42.78], "rfl": [false, 51.4], "ac_rfl": [false, 84.2]}}
+{"id": "seed0187", "outcomes": {"grind": [true, 77.27], "omega": [false, 18.52], "simp": [false, 18.69], "rfl": [false, 27.4], "ac_rfl": [false, 33.68]}}
+{"id": "seed0189", "outcomes": {"grind": [true, 29.92], "omega": [true, 49.85], "simp": [true, 18.01], "rfl": [false, 24.89], "ac_rfl": [true, 37.2]}}
+{"id": "seed0195", "outcomes": {"grind": [false, 74.33], "omega": [false, 13.35], "simp": [false, 17.18], "rfl": [false, 24.68], "ac_rfl": [false, 17.32]}}
+{"id": "seed0197", "outcomes": {"grind": [true, 59.7], "omega": [true, 36.19], "simp": [false, 13.16], "rfl": [false, 11.91], "ac_rfl": [false, 10.56]}}
+{"id": "seed0200", "outcomes": {"grind": [false, 45.32], "omega": [false, 12.88], "simp": [false, 14.12], "rfl": [false, 13.98], "ac_rfl": [false, 24.46]}}
+{"id": "seed0204", "outcomes": {"grind": [true, 59.19], "omega": [true, 44.89], "simp": [false, 24.79], "rfl": [false, 13.06], "ac_rfl": [false, 25.69]}}
+{"id": "seed0205", "outcomes": {"grind": [false, 35.4], "omega": [false, 14.23], "simp": [false, 16.26], "rfl": [false, 16.34], "ac_rfl": [false, 21.46]}}
+{"id": "seed0214", "outcomes": {"grind": [true, 106.55], "omega": [false, 28.74], "simp": [false, 37.68], "rfl": [false, 59.38], "ac_rfl": [false, 62.18]}}
+{"id": "seed0217", "outcomes": {"grind": [true, 38.01], "omega": [true, 27.14], "simp": [false, 15.66], "rfl": [false, 12.32], "ac_rfl": [false, 26.87]}}
+{"id": "seed0219", "outcomes": {"grind": [true, 10.97], "omega": [true, 21.65], "simp": [true, 12.16], "rfl": [true, 11.95], "ac_rfl": [true, 15.28]}}
+{"id": "seed0223", "outcomes": {"grind": [true, 29.37], "omega": [true, 66.96], "simp": [true, 11.63], "rfl": [false, 12.36], "ac_rfl": [false, 12.5]}}
+{"id": "seed0230", "outcomes": {"grind": [true, 49.21], "omega": [false, 16.46], "simp": [false, 19.99], "rfl": [false, 28.01], "ac_rfl": [false, 39.82]}}
+{"id": "seed0232", "outcomes": {"grind": [true, 32.56], "omega": [false, 13.71], "simp": [false, 12.48], "rfl": [false, 18.69], "ac_rfl": [true, 33.02]}}
+{"id": "seed0244", "outcomes": {"grind": [true, 9.2], "omega": [true, 13.29], "simp": [true, 9.61], "rfl": [true, 7.76], "ac_rfl": [true, 7.91], "decide": [true, 7.06]}}
+{"id": "seed0247", "outcomes": {"grind": [true, 92.02], "omega": [true, 111.47], "simp": [true, 15.12], "rfl": [false, 20.4], "ac_rfl": [false, 28.3]}}
+{"id": "seed0254", "outcomes": {"grind": [true, 59.64], "omega": [false, 22.51], "simp": [false, 15.58], "rfl": [false, 21.75], "ac_rfl": [false, 43.2]}}
+{"id": "seed0269", "outcomes": {"grind": [true, 41.51], "omega": [true, 38.42], "simp": [false, 16.61], "rfl": [false, 14.02], "ac_rfl": [false, 17.88]}}
+{"id": "seed0280", "outcomes": {"grind": [true, 104.02], "omega": [true, 20.0], "simp": [true, 17.35], "rfl": [false, 17.88], "ac_rfl": [false, 17.59]}}
+{"id": "seed0282", "outcomes": {"grind": [true, 29.34], "omega": [true, 18.75], "simp": [false, 8.63], "rfl": [false, 9.08], "ac_rfl": [false, 14.37]}}
+{"id": "seed0285", "outcomes": {"grind": [true, 13.18], "omega": [true, 33.38], "simp": [true, 12.2], "rfl": [true, 10.41], "ac_rfl": [true, 21.01]}}
+{"id": "seed0318", "outcomes": {"grind": [true, 46.64], "omega": [true, 42.23], "simp": [false, 25.38], "rfl": [false, 17.22], "ac_rfl": [false, 27.51]}}
+{"id": "seed0330", "outcomes": {"grind": [true, 25.98], "omega": [false, 10.62], "simp": [false, 10.8], "rfl": [false, 13.0], "ac_rfl": [true, 21.83]}}
+{"id": "seed0332", "outcomes": {"grind": [true, 49.34], "omega": [false, 16.35], "simp": [false, 15.03], "rfl": [false, 19.51], "ac_rfl": [false, 29.66]}}
+{"id": "seed0333", "outcomes": {"grind": [false, 29.85], "omega": [false, 12.08], "simp": [false, 11.62], "rfl": [false, 14.49], "ac_rfl": [false, 23.28]}}
+{"id": "seed0343", "outcomes": {"grind": [true, 32.24], "omega": [false, 16.0], "simp": [true, 18.15], "rfl": [false, 16.31], "ac_rfl": [true, 22.41]}}
+{"id": "seed0354", "outcomes": {"grind": [true, 13.71], "omega": [true, 14.3], "simp": [true, 10.46], "rfl": [false, 10.49], "ac_rfl": [false, 11.32], "decide": [true, 9.79]}}
+{"id": "seed0367", "outcomes": {"grind": [false, 60.31], "omega": [false, 25.59], "simp": [false, 30.24], "rfl": [false, 32.19], "ac_rfl": [false, 43.36]}}
+{"id": "seed0373", "outcomes": {"grind": [true, 10.76], "omega": [true, 17.48], "simp": [true, 9.97], "rfl": [true, 10.53], "ac_rfl": [true, 12.45], "decide": [true, 9.13]}}
+{"id": "seed0392", "outcomes": {"grind": [true, 42.81], "omega": [true, 30.19], "simp": [false, 12.86], "rfl": [false, 12.09], "ac_rfl": [false, 10.62]}}
+{"id": "seed0432", "outcomes": {"grind": [true, 55.61], "omega": [true, 46.56], "simp": [false, 11.7], "rfl": [false, 12.53], "ac_rfl": [false, 24.62]}}
+{"id": "seed0458", "outcomes": {"grind": [true, 61.71], "omega": [true, 43.32], "simp": [false, 13.25], "rfl": [false, 14.56], "ac_rfl": [false, 33.57]}}
+{"id": "seed0489", "outcomes": {"grind": [true, 24.65], "omega": [true, 33.41], "simp": [true, 23.14], "rfl": [true, 26.38], "ac_rfl": [true, 26.42], "decide": [true, 26.72]}}
+{"id": "seed0490", "outcomes": {"grind": [true, 81.5], "omega": [true, 38.9], "simp": [false, 11.11], "rfl": [false, 14.57], "ac_rfl": [false, 18.0]}}

@@ -1,0 +1,2793 @@
+{
+  "config": {
+    "dataset": "remainder_real",
+    "dataset_sha256": "2b9ca5126196a9a7b51d246e3643dd20a16faa3ff06cdb4af2bf23d481843a04",
+    "search": "v5",
+    "schedule_sha256": "afa38755385dc80d83a57c1ff0cef1913a29372ae3a2fe205c68a30d5a6c84e5",
+    "lean": "leanprover/lean4:v4.36.0",
+    "model": "policy.json",
+    "model_sha256": "45c0fdb82edfbe583ac752b618864cb6d8ce84d668c728c835d8ae31034ebe58",
+    "order": "learned",
+    "timeout_s": 4.0,
+    "max_attempts": 18,
+    "startup_ms": 23594.246,
+    "restart_ms": 0.289,
+    "wall_s": 54.556
+  },
+  "summary": {
+    "total": 27,
+    "solved": 9,
+    "accuracy": 0.3333,
+    "first_try": 3,
+    "statuses": {
+      "failed": 18,
+      "proved": 9
+    },
+    "median_ms": 946.955,
+    "p95_ms": 2776.249,
+    "mean_ms": 1137.865,
+    "mean_attempts": 10.44
+  },
+  "records": [
+    {
+      "id": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h₁` is a proof of\n  4 ∣ b",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "assumption",
+        "simp",
+        "apply",
+        "split",
+        "linarith",
+        "ac_rfl",
+        "norm_num",
+        "ring",
+        "witness",
+        "grind",
+        "decide",
+        "induction",
+        "nlinarith",
+        "field_simp",
+        "positivity",
+        "omega",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 245.047
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 14.305
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 72.792
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.sq_nonneg",
+          "ok": false,
+          "ms": 8.849
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 536.838
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 18.963
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> grind",
+          "ok": false,
+          "ms": 573.314
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 726.97
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 68.463
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 162.801
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 76.696
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 43.217
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 24.607
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 18.515
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₂]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 16.678
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 73.329
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.sq_nonnneg",
+          "ok": false,
+          "ms": 9.66
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 19.876
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 2761.221
+    },
+    {
+      "id": "numbertheory_fxeq4powxp6powxp9powx_f2powmdvdf2pown",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "unsolved goals\nm n : ℕ\nf : ℕ → ℕ\nh₀ : ∀ (x : ℕ), f x = 4 ^ x + 6 ^ x + 9 ^ x\nh₁ : 0 < m ∧ 0 < n\nh₂ : m ≤ n\n⊢ 4 ^ 2 ^ m + 6 ^ 2 ^ m + 9 ^ 2 ^ m ∣ 4 ^ 2 ^ n + 6 ^ 2 ^ n + 9 ^ 2 ^ n",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "split",
+        "induction",
+        "simp",
+        "witness",
+        "apply",
+        "omega",
+        "assumption",
+        "linarith",
+        "nlinarith",
+        "positivity",
+        "field_simp",
+        "decide",
+        "norm_num",
+        "ring",
+        "rfl",
+        "ac_rfl",
+        "grind"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 346.405
+        },
+        {
+          "label": "split",
+          "tactic": "interval_cases m <;> norm_num at *",
+          "ok": false,
+          "ms": 72.904
+        },
+        {
+          "label": "induction",
+          "tactic": "induction m <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 630.231
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 118.428
+        },
+        {
+          "label": "witness",
+          "tactic": "refine ⟨m, ?_⟩\nfirst | rfl | omega | grind",
+          "ok": false,
+          "ms": 174.684
+        },
+        {
+          "label": "apply",
+          "tactic": "first | exact Nat.dvd_mul_right _ _ | exact Nat.dvd_mul_left _ _",
+          "ok": false,
+          "ms": 11.939
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 12.793
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 8.367
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 114.328
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 127.163
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 11.321
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 10.95
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> grind",
+          "ok": false,
+          "ms": 226.255
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 84.402
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 11.979
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 153.398
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 11.76
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 626.438
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 2757.093
+    },
+    {
+      "id": "algebra_amgm_sumasqdivbgeqsuma",
+      "status": "failed",
+      "passed": false,
+      "attempts": 14,
+      "code": "",
+      "error": "`grind` failed\ncase grind.2.2.2.2.1.1.2\na b c d : ℝ\nh₀ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d\nh : ¬a + b + c + d ≤ a ^ 2 * b⁻¹ + b ^ 2 * c⁻¹ + c ^ 2 * d⁻¹ + d ^ 2 * a⁻¹\nh_1 : ¬b = 0\nh_2 : ¬c = 0\nh_3 : ¬d = 0\nh_4 : ¬a = 0\nh_5 : c = d\nh_6 : b = d\nh_7 : ¬a = d\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d\n    [prop] ¬a + b + c + d ≤ a ^ 2 * b⁻¹ + b ^ 2 * c⁻¹ + c ^ 2 * d⁻¹ + d ^ 2 * a⁻¹\n    [prop] if a = 0 then a⁻¹ = 0 else a * a⁻¹ = 1\n    [prop] if d = 0 then d⁻¹ = 0 else d * d⁻¹ = 1\n    [prop] if c = 0 then c⁻¹ = 0 else c * c⁻¹ = 1\n    [prop] if b = 0 then b⁻¹ = 0 else b * b⁻¹ = 1\n    [prop] ¬b = 0\n    [prop] ¬c = 0\n    [prop] ¬d = 0\n    [prop] ¬a = 0\n    [prop] c = d\n    [prop] b = d\n    [prop] ¬a = d\n  [eqc] True propositions\n    [prop] 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d\n    [prop] 0 < b ∧ 0 < c ∧ 0 < d\n    [prop] 0 < c ∧ 0 < d\n    [prop] b = c\n    [prop] b = d\n    [prop] c = d\n    [prop] a * a⁻¹ = 1\n    [prop] b * b⁻¹ = 1\n    [prop] c * c⁻¹ = 1",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "split",
+        "apply",
+        "linarith",
+        "simp",
+        "induction",
+        "ring",
+        "norm_num",
+        "witness",
+        "positivity",
+        "nlinarith",
+        "ac_rfl",
+        "field_simp",
+        "decide",
+        "rfl",
+        "assumption",
+        "grind",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 380.908
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp at * <;> nlinarith",
+          "ok": false,
+          "ms": 1031.225
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 83.806
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 16.921
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 318.691
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 15.558
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 90.595
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 182.36
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 103.006
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 35.225
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 8.588
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 230.304
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith [sq_nonneg (a - b), sq_nonneg (a + b)]",
+          "ok": false,
+          "ms": 491.806
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> nlinarith",
+          "ok": false,
+          "ms": 379.886
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind",
+        "field_simp"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 3374.047
+    },
+    {
+      "id": "mathd_algebra_196",
+      "status": "failed",
+      "passed": false,
+      "attempts": 8,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nS : Finset ℝ\nh₀ : ∀ (x : ℝ), x ∈ S ↔ |2 - x| = 3\nh : ¬∑ k ∈ S, k = 4\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] ∀ (x : ℝ), (x ∈ S) = (|2 - x| = 3)\n    [prop] ¬∑ k ∈ S, k = 4\n  [eqc] True propositions\n    [prop] ∀ (x : ℝ), (x ∈ S) = (|2 - x| = 3)\n  [eqc] False propositions\n    [prop] ∑ k ∈ S, k = 4\n  [ematch] E-matching patterns\n    [thm] abs.eq_1: [@abs #3 #2 #1 #0]\n    [thm] h₀: [@Membership.mem `[ℝ] `[Finset ℝ] `[SetLike.instMembership] `[S] #0]\n    [thm] Multiset.notMem_zero: [@Membership.mem #1 _ _ (@OfNat.ofNat _ `[0] _) #0]\n    [thm] h₀: [@abs `[ℝ] `[Real.lattice] `[Real.instAddGroup] (@HSub.hSub `[ℝ] `[ℝ] `[ℝ] `[instHSub] `[2] #0)]\n  [linarith] Linarith assignment for `ℝ`\n    [assign] ∑ k ∈ S, k := 2",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "linarith",
+        "ac_rfl",
+        "split",
+        "rewrite",
+        "apply",
+        "induction",
+        "field_simp",
+        "witness",
+        "assumption",
+        "nlinarith",
+        "grind",
+        "simp",
+        "norm_num",
+        "rfl",
+        "omega",
+        "positivity",
+        "decide",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 235.64
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 17.973
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 55.51
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 8.693
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 26.941
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 45.997
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 12.836
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 55.415
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind",
+        "linarith"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 460.561
+    },
+    {
+      "id": "mathd_algebra_288",
+      "status": "failed",
+      "passed": false,
+      "attempts": 12,
+      "code": "",
+      "error": "`grind` failed\ncase grind.1.1.1.2\nx y : ℝ\nn : NNReal\nh₀ : x < 0 ∧ y < 0\nh₁ : |y| = 6\nh₂ : √((x - 8) ^ 2 + (y - 3) ^ 2) = 15\nh₃ : √(x ^ 2 + y ^ 2) = √↑n\nh : ¬n = 52\nh_1 : y ≤ -y\nh_2 : ↑n ≤ 0\nh_3 : x ^ 2 + y ^ 2 ≤ 0\nh_4 : ¬(x - 8) ^ 2 + (y - 3) ^ 2 ≤ 0\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] x < 0 ∧ y < 0\n    [prop] |y| = 6\n    [prop] √((x - 8) ^ 2 + (y - 3) ^ 2) = 15\n    [prop] √(x ^ 2 + y ^ 2) = √↑n\n    [prop] ¬n = 52\n    [prop] |y| = max y (-y)\n    [prop] √↑n ^ 2 = max (↑n) 0\n    [prop] √(x ^ 2 + y ^ 2) ^ 2 = max (x ^ 2 + y ^ 2) 0\n    [prop] √((x - 8) ^ 2 + (y - 3) ^ 2) ^ 2 = max ((x - 8) ^ 2 + (y - 3) ^ 2) 0\n    [prop] √1 = 1\n    [prop] √0 = 0\n    [prop] √0 ^ 2 = max 0 0\n    [prop] √1 ^ 2 = max 1 0\n    [prop] max ((x - 8) ^ 2 + (y - 3) ^ 2) 0 = if (x - 8) ^ 2 + (y - 3) ^ 2 ≤ 0 then 0 else (x - 8) ^ 2 + (y - 3) ^ 2\n    [prop] max (x ^ 2 + y ^ 2) 0 = if x ^ 2 + y ^ 2 ≤ 0 then 0 else x ^ 2 + y ^ 2\n    [prop] max (↑n) 0 = if ↑n ≤ 0 then 0 else ↑n\n    [prop] m",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "grind",
+        "linarith",
+        "nlinarith",
+        "field_simp",
+        "rewrite",
+        "omega",
+        "assumption",
+        "split",
+        "decide",
+        "witness",
+        "norm_num",
+        "ac_rfl",
+        "apply",
+        "positivity",
+        "simp",
+        "ring",
+        "rfl",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 608.31
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 35.636
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 254.261
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 138.62
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 56.594
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 11.481
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 12.81
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 57.811
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 16.498
+        },
+        {
+          "label": "grind",
+          "tactic": "ring_nf at * <;> grind",
+          "ok": false,
+          "ms": 580.679
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "simp (disch := positivity) only [Real.sq_sqrt, Real.sqrt_sq_eq_abs, abs_of_nonneg] at * <;> nlinarith",
+          "ok": false,
+          "ms": 57.742
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 15.738
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 1848.607
+    },
+    {
+      "id": "mathd_algebra_215",
+      "status": "failed",
+      "passed": false,
+      "attempts": 9,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nS : Finset ℝ\nh₀ : ∀ (x : ℝ), x ∈ S ↔ (x + 3) ^ 2 = 121\nh : ¬∑ k ∈ S, k = -6\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] ∀ (x : ℝ), (x ∈ S) = ((x + 3) ^ 2 = 121)\n    [prop] ¬∑ k ∈ S, k = -6\n  [eqc] True propositions\n    [prop] ∀ (x : ℝ), (x ∈ S) = ((x + 3) ^ 2 = 121)\n  [eqc] False propositions\n    [prop] ∑ k ∈ S, k = -6\n  [ematch] E-matching patterns\n    [thm] Nat.pow_pos: [@HPow.hPow `[ℕ] `[ℕ] `[ℕ] `[instHPow] #2 #1]\n    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[ℕ] `[ℕ] `[ℕ] `[instHPow] #2 #1]\n    [thm] Multiset.mem_add: [@Membership.mem #3 _ _ (@HAdd.hAdd _ _ _ _ #1 #0) #2]\n    [thm] h₀: [@Membership.mem `[ℝ] `[Finset ℝ] `[SetLike.instMembership] `[S] #0]\n    [thm] Multiset.notMem_zero: [@Membership.mem #1 _ _ (@OfNat.ofNat _ `[0] _) #0]\n    [thm] h₀: [@HPow.hPow `[ℝ] `[ℕ] `[ℝ] `[instHPow] (@HAdd.hAdd `[ℝ] `[ℝ] `[ℝ] `[instHAdd] #0 `[3]) `[2]]\n  [linarith] Linarith assignment for `ℝ`\n    [assign] ∑ k ∈ S, k := 2",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "linarith",
+        "split",
+        "rewrite",
+        "witness",
+        "nlinarith",
+        "field_simp",
+        "assumption",
+        "ac_rfl",
+        "simp",
+        "apply",
+        "omega",
+        "induction",
+        "rfl",
+        "norm_num",
+        "decide",
+        "grind",
+        "positivity",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 211.91
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 29.371
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 66.522
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 8.761
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 24.198
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 22.776
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 89.399
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 129.362
+        },
+        {
+          "label": "grind",
+          "tactic": "ring_nf at * <;> grind",
+          "ok": false,
+          "ms": 235.21
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 818.858
+    },
+    {
+      "id": "mathd_algebra_188",
+      "status": "proved",
+      "passed": true,
+      "attempts": 4,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_188 (σ : Equiv ℝ ℝ) (h : σ.1 2 = σ.2 2) : σ.1 (σ.1 2) = 2 := by\n  rw [h] <;> first | norm_num | ring\n",
+      "error": "",
+      "tactic": "rw [h] <;> first | norm_num | ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "linarith",
+        "simp",
+        "apply",
+        "split",
+        "ac_rfl",
+        "induction",
+        "witness",
+        "field_simp",
+        "nlinarith",
+        "norm_num",
+        "positivity",
+        "ring",
+        "decide",
+        "rfl",
+        "assumption",
+        "omega",
+        "grind"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 133.849
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 28.833
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 71.285
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h] <;> first | norm_num | ring",
+          "ok": true,
+          "ms": 161.882
+        }
+      ],
+      "label": "rewrite",
+      "priorities": [
+        "grind",
+        "linarith"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 396.688
+    },
+    {
+      "id": "mathd_numbertheory_127",
+      "status": "proved",
+      "passed": true,
+      "attempts": 3,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_127 : (∑ k ∈ (Finset.range 101), 2^k) % 7 = 3 := by\n  decide\n",
+      "error": "",
+      "tactic": "decide",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "grind",
+        "decide",
+        "ac_rfl",
+        "simp",
+        "apply",
+        "linarith",
+        "rfl",
+        "omega",
+        "split",
+        "norm_num",
+        "induction",
+        "assumption",
+        "ring",
+        "witness",
+        "field_simp",
+        "positivity",
+        "nlinarith"
+      ],
+      "trace": [
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> grind",
+          "ok": false,
+          "ms": 138.92
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 64.711
+        },
+        {
+          "label": "decide",
+          "tactic": "decide",
+          "ok": true,
+          "ms": 64.24
+        }
+      ],
+      "label": "decide",
+      "priorities": [
+        "ring",
+        "norm_num"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 269.54
+    },
+    {
+      "id": "numbertheory_x5neqy2p4",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Invalid rewrite argument: Expected an equality or iff proof or definition name, but `Int.sq_nonneg ?m` is a proof of\n  0 ≤ ?m ^ 2",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "ac_rfl",
+        "rewrite",
+        "apply",
+        "simp",
+        "witness",
+        "split",
+        "ring",
+        "norm_num",
+        "decide",
+        "grind",
+        "linarith",
+        "assumption",
+        "induction",
+        "rfl",
+        "nlinarith",
+        "positivity",
+        "omega",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.sq_nonneg]",
+          "ok": false,
+          "ms": 34.864
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.sq_nonneg",
+          "ok": false,
+          "ms": 10.398
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 19.564
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 63.358
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 28.999
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 47.661
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 23.502
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 9.909
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 12.663
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 63.584
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 15.281
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 9.345
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 11.427
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Int.sq_nonnneg]",
+          "ok": false,
+          "ms": 7.47
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Int.sq_nonnneg",
+          "ok": false,
+          "ms": 8.478
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 20.026
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> omega",
+          "ok": false,
+          "ms": 23.665
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 25.111
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 440.312
+    },
+    {
+      "id": "mathd_numbertheory_150",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  0 ≤ a ≤ 5\nwhere\n a := ↑n",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "witness",
+        "rewrite",
+        "assumption",
+        "apply",
+        "nlinarith",
+        "norm_num",
+        "split",
+        "simp",
+        "induction",
+        "decide",
+        "linarith",
+        "positivity",
+        "rfl",
+        "field_simp",
+        "ring",
+        "ac_rfl",
+        "grind"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 14.893
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_eq]",
+          "ok": false,
+          "ms": 7.143
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 7.023
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_eq",
+          "ok": false,
+          "ms": 6.698
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 57.74
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 11.313
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 9.718
+        },
+        {
+          "label": "induction",
+          "tactic": "induction n <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 78.487
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 27.812
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 9.053
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 9.546
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 8.679
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 24.468
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 31.825
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.le_of_succ_le]",
+          "ok": false,
+          "ms": 12.336
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.le_of_succ_le",
+          "ok": false,
+          "ms": 9.354
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "ring_nf at * <;> first | omega | grind",
+          "ok": false,
+          "ms": 92.923
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> omega",
+          "ok": false,
+          "ms": 30.76
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind",
+        "nlinarith"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 453.185
+    },
+    {
+      "id": "mathd_algebra_459",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  e ≥ 0\n  e + f ≤ 27\nwhere\n e := ↑d.den\n f := d.num",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "linarith",
+        "nlinarith",
+        "grind",
+        "decide",
+        "field_simp",
+        "rewrite",
+        "norm_num",
+        "assumption",
+        "split",
+        "positivity",
+        "rfl",
+        "ring",
+        "ac_rfl",
+        "witness",
+        "simp",
+        "apply",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 45.633
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 35.621
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 235.66
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 69.654
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 16.636
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 9.472
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 47.893
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 13.553
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 10.796
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 11.988
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 87.795
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 19.355
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 50.781
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Rat.num_add",
+          "ok": false,
+          "ms": 9.981
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "ring_nf at * <;> first | omega | grind",
+          "ok": false,
+          "ms": 250.331
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 75.837
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 11.087
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> omega",
+          "ok": false,
+          "ms": 102.339
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind",
+        "linarith"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 1107.744
+    },
+    {
+      "id": "mathd_algebra_293",
+      "status": "failed",
+      "passed": false,
+      "attempts": 11,
+      "code": "",
+      "error": "Tactic `apply` failed: could not unify the conclusion of `(Real.sqrt_eq_iff_mul_self_eq_of_pos ?m.47).mpr`\n  √?m.45 = ?m.46\nwith the goal\n  √(60 * ↑x) * √(12 * ↑x) * √(63 * ↑x) = 36 * ↑x * √(35 * ↑x)\n\nNote: The full type of `(Real.sqrt_eq_iff_mul_self_eq_of_pos ?m.47).mpr` is\n  ?m.46 * ?m.46 = ?m.45 → √?m.45 = ?m.46\n\nx : NNReal\n⊢ √(60 * ↑x) * √(12 * ↑x) * √(63 * ↑x) = 36 * ↑x * √(35 * ↑x)",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "ac_rfl",
+        "rewrite",
+        "grind",
+        "simp",
+        "apply",
+        "witness",
+        "split",
+        "rfl",
+        "decide",
+        "norm_num",
+        "ring",
+        "nlinarith",
+        "induction",
+        "omega",
+        "assumption",
+        "positivity",
+        "linarith",
+        "field_simp"
+      ],
+      "trace": [
+        {
+          "label": "nlinarith",
+          "tactic": "apply (Real.sqrt_eq_iff_mul_self_eq_of_pos (by norm_num)).mpr\nnlinarith",
+          "ok": false,
+          "ms": 45.27
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 126.306
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 172.375
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 17.219
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 240.199
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 105.828
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 25.86
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 8.124
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 70.901
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num [Real.sqrt_sq_eq_abs]",
+          "ok": false,
+          "ms": 107.407
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "simp (disch := positivity) only [Real.sq_sqrt, Real.sqrt_sq_eq_abs, abs_of_nonneg] at * <;> nlinarith",
+          "ok": false,
+          "ms": 26.07
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 946.955
+    },
+    {
+      "id": "mathd_algebra_209",
+      "status": "failed",
+      "passed": false,
+      "attempts": 10,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nσ : ℝ ≃ ℝ\nh₀ : σ.invFun 2 = 10\nh₁ : σ.invFun 10 = 1\nh₂ : σ.invFun 1 = 2\nh : ¬σ.toFun (σ.toFun 10) = 1\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] σ.invFun 2 = 10\n    [prop] σ.invFun 10 = 1\n    [prop] σ.invFun 1 = 2\n    [prop] ¬σ.toFun (σ.toFun 10) = 1\n  [eqc] False propositions\n    [prop] σ.toFun (σ.toFun 10) = 1\n  [eqc] Equivalence classes\n    [eqc] {1, σ.invFun 10}\n    [eqc] {2, σ.invFun 1}\n    [eqc] {10, σ.invFun 2}\n  [linarith] Linarith assignment for `ℝ`\n    [assign] σ.invFun 1 := 2\n    [assign] σ.invFun 2 := 10\n    [assign] σ.invFun 10 := 1\n    [assign] σ.toFun 10 := 4\n    [assign] σ.toFun (σ.toFun 10) := 3",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "linarith",
+        "assumption",
+        "rewrite",
+        "split",
+        "field_simp",
+        "norm_num",
+        "simp",
+        "ac_rfl",
+        "nlinarith",
+        "induction",
+        "witness",
+        "decide",
+        "grind",
+        "positivity",
+        "rfl",
+        "apply",
+        "ring",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 196.794
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 33.521
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 115.13
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 11.595
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 8.451
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 59.37
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 67.006
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 13.278
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 59.836
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 8.569
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind",
+        "linarith"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 574.871
+    },
+    {
+      "id": "mathd_algebra_314",
+      "status": "proved",
+      "passed": true,
+      "attempts": 2,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_314 (n : ℕ) (h₀ : n = 11) : (1 / 4)^(n + 1) * 2^(2 * n) = 1 / 4 := by\n  norm_num\n",
+      "error": "",
+      "tactic": "norm_num",
+      "axioms": [
+        "propext"
+      ],
+      "ranking": [
+        "rewrite",
+        "norm_num",
+        "omega",
+        "apply",
+        "linarith",
+        "split",
+        "grind",
+        "ring",
+        "decide",
+        "simp",
+        "induction",
+        "positivity",
+        "witness",
+        "ac_rfl",
+        "assumption",
+        "nlinarith",
+        "field_simp",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 75.753
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": true,
+          "ms": 55.006
+        }
+      ],
+      "label": "norm_num",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 131.579
+    },
+    {
+      "id": "algebra_bleqa_apbon2msqrtableqambsqon8b",
+      "status": "failed",
+      "passed": false,
+      "attempts": 16,
+      "code": "",
+      "error": "linarith failed to find a contradiction\na b : ℝ\nh₀ : 0 < a ∧ 0 < b\nh₁ : b ≤ a\na✝ : (a - b) ^ 2 / (8 * b) < (a + b) / 2 - √(a * b)\n⊢ False\nfailed",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "grind",
+        "apply",
+        "linarith",
+        "ring",
+        "simp",
+        "split",
+        "witness",
+        "induction",
+        "norm_num",
+        "positivity",
+        "nlinarith",
+        "decide",
+        "omega",
+        "ac_rfl",
+        "field_simp",
+        "rfl",
+        "assumption"
+      ],
+      "trace": [
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 166.6
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 155.699
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 123.321
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 14.008
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 211.748
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp at * <;> nlinarith",
+          "ok": false,
+          "ms": 356.546
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 11.344
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 206.69
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 135.953
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 24.223
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 18.098
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith [sq_nonneg (a - b), sq_nonneg (a + b)]",
+          "ok": false,
+          "ms": 515.623
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 279.606
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 16.066
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "simp (disch := positivity) only [Real.sq_sqrt, Real.sqrt_sq_eq_abs, abs_of_nonneg] at * <;> nlinarith",
+          "ok": false,
+          "ms": 12.536
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> nlinarith",
+          "ok": false,
+          "ms": 525.149
+        }
+      ],
+      "label": "",
+      "priorities": [],
+      "retrieved": false,
+      "elapsed_ms": 2776.249
+    },
+    {
+      "id": "mathd_numbertheory_227",
+      "status": "failed",
+      "passed": false,
+      "attempts": 10,
+      "code": "",
+      "error": "`grind` failed\ncase grind.1\nx y n : ℕ+\nh₀ : ↑↑x / 4 + ↑↑y / 6 = (↑↑x + ↑↑y) / ↑↑n\nh : ¬n = 5\nh_1 : ↑↑n = 0\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] ↑↑x * 4⁻¹ + ↑↑y * 6⁻¹ = (↑↑x + ↑↑y) * (↑↑n)⁻¹\n    [prop] if ↑↑n = 0 then (↑↑n)⁻¹ = 0 else ↑↑n * (↑↑n)⁻¹ = 1\n    [prop] 6 * 6⁻¹ = 1\n    [prop] 4 * 4⁻¹ = 1\n    [prop] ¬n = 5\n    [prop] 0 ≤ ↑↑x\n    [prop] 0 ≤ ↑↑y\n    [prop] 0 ≤ ↑↑x\n    [prop] 0 ≤ ↑↑y\n    [prop] 0 ≤ ↑↑x\n    [prop] 0 ≤ ↑↑y\n    [prop] ↑↑n = 0\n    [prop] 0 ≤ ↑↑n\n    [prop] 0 ≤ ↑↑n\n    [prop] 0 ≤ ↑↑n\n  [eqc] True propositions\n    [prop] (↑↑n)⁻¹ = 0\n    [prop] ↑↑n = 0\n    [prop] 0 ≤ ↑↑x\n    [prop] 0 ≤ ↑↑y\n    [prop] 0 ≤ ↑↑n\n    [prop] if ↑↑n = 0 then (↑↑n)⁻¹ = 0 else ↑↑n * (↑↑n)⁻¹ = 1\n  [eqc] False propositions\n    [prop] n = 5\n  [eqc] Equivalence classes\n    [eqc] {(↑↑n)⁻¹, 0}\n      [eqc] {↑↑n}\n    [eqc] {1, 4 * 4⁻¹, 6 * 6⁻¹}\n    [eqc] {↑↑x * 4⁻¹ + ↑↑y * 6⁻¹, (↑↑x + ↑↑y) * (↑↑n)⁻¹}\n  [cases] Case analyses\n    [cases] [1/2]: if ↑↑n = 0 then (↑↑n)⁻¹ = 0 el",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "field_simp",
+        "linarith",
+        "assumption",
+        "rewrite",
+        "apply",
+        "witness",
+        "ac_rfl",
+        "grind",
+        "split",
+        "nlinarith",
+        "decide",
+        "norm_num",
+        "rfl",
+        "induction",
+        "positivity",
+        "simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 351.522
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp at * <;> nlinarith",
+          "ok": false,
+          "ms": 381.0
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 127.636
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 119.429
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 12.164
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 62.119
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 12.116
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 30.491
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 57.26
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 13.143
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind",
+        "field_simp"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 1168.479
+    },
+    {
+      "id": "mathd_numbertheory_239",
+      "status": "proved",
+      "passed": true,
+      "attempts": 4,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_239 : (∑ k ∈ Finset.Icc 1 12, k) % 4 = 2 := by\n  ac_rfl\n",
+      "error": "",
+      "tactic": "ac_rfl",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "simp",
+        "omega",
+        "ac_rfl",
+        "apply",
+        "decide",
+        "norm_num",
+        "assumption",
+        "grind",
+        "rfl",
+        "linarith",
+        "split",
+        "witness",
+        "ring",
+        "induction",
+        "field_simp",
+        "positivity",
+        "nlinarith"
+      ],
+      "trace": [
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> grind",
+          "ok": false,
+          "ms": 168.134
+        },
+        {
+          "label": "simp",
+          "tactic": "simp",
+          "ok": false,
+          "ms": 53.912
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 13.716
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": true,
+          "ms": 30.171
+        }
+      ],
+      "label": "ac_rfl",
+      "priorities": [
+        "norm_num",
+        "ring"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 266.981
+    },
+    {
+      "id": "mathd_algebra_289",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h₁` is a proof of\n  t < k",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "grind",
+        "apply",
+        "simp",
+        "nlinarith",
+        "split",
+        "ac_rfl",
+        "induction",
+        "witness",
+        "rfl",
+        "decide",
+        "omega",
+        "positivity",
+        "norm_num",
+        "ring",
+        "linarith",
+        "field_simp",
+        "assumption"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 70.965
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 248.69
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.pow_self_mul_pow_self_le",
+          "ok": false,
+          "ms": 24.7
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 318.567
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 600.24
+        },
+        {
+          "label": "split",
+          "tactic": "interval_cases k <;> norm_num at *",
+          "ok": false,
+          "ms": 16.799
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 48.553
+        },
+        {
+          "label": "induction",
+          "tactic": "induction k <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 837.845
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 13.693
+        },
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 15.566
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 10.611
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num",
+          "ok": false,
+          "ms": 23.016
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 118.646
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 214.314
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 13.882
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 15.606
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₂]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 12.036
+        },
+        {
+          "label": "grind",
+          "tactic": "grind => ring",
+          "ok": false,
+          "ms": 107.334
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 2722.96
+    },
+    {
+      "id": "algebra_sqineq_unitcircatbpabsamblt1",
+      "status": "failed",
+      "passed": false,
+      "attempts": 13,
+      "code": "",
+      "error": "linarith failed to find a contradiction\na b : ℝ\nh₀ : a ^ 2 + b ^ 2 = 1\na✝ : 1 < a * b + |a - b|\n⊢ False\nfailed",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "simp",
+        "split",
+        "grind",
+        "apply",
+        "witness",
+        "ring",
+        "induction",
+        "nlinarith",
+        "linarith",
+        "positivity",
+        "norm_num",
+        "field_simp",
+        "rfl",
+        "ac_rfl",
+        "assumption",
+        "omega",
+        "decide"
+      ],
+      "trace": [
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 183.624
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 21.49
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 14.039
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 8.613
+        },
+        {
+          "label": "simp",
+          "tactic": "simp only [abs_le, abs_lt, sq_abs] <;> constructor <;> linarith",
+          "ok": false,
+          "ms": 15.343
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 136.439
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 76.223
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 40.141
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 14.004
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 11.806
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith [sq_nonneg (a - b), sq_nonneg (a + b)]",
+          "ok": false,
+          "ms": 253.902
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 27.739
+        },
+        {
+          "label": "grind",
+          "tactic": "ring_nf at * <;> grind",
+          "ok": false,
+          "ms": 228.874
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "nlinarith"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 1035.205
+    },
+    {
+      "id": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+      "status": "failed",
+      "passed": false,
+      "attempts": 13,
+      "code": "",
+      "error": "`grind` failed\ncase grind.2.2.2.1.1.1.1\na b : ℝ\nh : ¬|a + b| * (1 + |a + b|)⁻¹ ≤ |a| * (1 + |a|)⁻¹ + |b| * (1 + |b|)⁻¹\nh_1 : ¬1 + |a + b| = 0\nh_2 : ¬1 + |a| = 0\nh_3 : ¬1 + |b| = 0\nh_4 : b ≤ -b\nh_5 : a ≤ -a\nh_6 : a + b ≤ -(a + b)\nh_7 : a = b\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] ¬|a + b| * (1 + |a + b|)⁻¹ ≤ |a| * (1 + |a|)⁻¹ + |b| * (1 + |b|)⁻¹\n    [prop] if 1 + |b| = 0 then (1 + |b|)⁻¹ = 0 else (1 + |b|) * (1 + |b|)⁻¹ = 1\n    [prop] if 1 + |a| = 0 then (1 + |a|)⁻¹ = 0 else (1 + |a|) * (1 + |a|)⁻¹ = 1\n    [prop] if 1 + |a + b| = 0 then (1 + |a + b|)⁻¹ = 0 else (1 + |a + b|) * (1 + |a + b|)⁻¹ = 1\n    [prop] |b| = max b (-b)\n    [prop] |a| = max a (-a)\n    [prop] |a + b| = max (a + b) (-(a + b))\n    [prop] max (a + b) (-(a + b)) = if a + b ≤ -(a + b) then -(a + b) else a + b\n    [prop] max a (-a) = if a ≤ -a then -a else a\n    [prop] max b (-b) = if b ≤ -b then -b else b\n    [prop] ¬1 + |a + b| = 0\n    [prop] ¬1 + |a| = 0\n    [prop] ¬1 + |b| = 0\n    [prop] b",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "rewrite",
+        "apply",
+        "simp",
+        "split",
+        "induction",
+        "witness",
+        "norm_num",
+        "omega",
+        "ring",
+        "positivity",
+        "rfl",
+        "linarith",
+        "nlinarith",
+        "ac_rfl",
+        "assumption",
+        "field_simp",
+        "grind",
+        "decide"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 680.838
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp at * <;> nlinarith",
+          "ok": false,
+          "ms": 226.349
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 55.877
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 109.686
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 14.792
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 49.996
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 106.516
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 26.097
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 18.496
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 7.986
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 257.542
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith [sq_nonneg (a - b), sq_nonneg (a + b)]",
+          "ok": false,
+          "ms": 188.749
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> nlinarith",
+          "ok": false,
+          "ms": 194.605
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind",
+        "field_simp"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 1938.919
+    },
+    {
+      "id": "algebra_sqineq_unitcircatbpamblt1",
+      "status": "proved",
+      "passed": true,
+      "attempts": 11,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem algebra_sqineq_unitcircatbpamblt1 (a b: ℝ) (h₀ : a^2 + b^2 = 1) : a * b + (a - b) ≤ 1 := by\n  nlinarith [sq_nonneg (a - b), sq_nonneg (a + b)]\n",
+      "error": "",
+      "tactic": "nlinarith [sq_nonneg (a - b), sq_nonneg (a + b)]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "simp",
+        "grind",
+        "split",
+        "apply",
+        "witness",
+        "ring",
+        "induction",
+        "nlinarith",
+        "linarith",
+        "positivity",
+        "norm_num",
+        "field_simp",
+        "rfl",
+        "ac_rfl",
+        "omega",
+        "assumption",
+        "decide"
+      ],
+      "trace": [
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 146.651
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 20.474
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 13.784
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 8.92
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 23.858
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 91.886
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 106.607
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 75.798
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 19.723
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 10.505
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith [sq_nonneg (a - b), sq_nonneg (a + b)]",
+          "ok": true,
+          "ms": 530.446
+        }
+      ],
+      "label": "nlinarith",
+      "priorities": [
+        "nlinarith"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 1051.49
+    },
+    {
+      "id": "mathd_algebra_76",
+      "status": "proved",
+      "passed": true,
+      "attempts": 2,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_76 (f : ℤ → ℤ) (h₀ : ∀n, Odd n → f n = n^2) (h₁ : ∀ n, Even n → f n = n^2 - 4*n -1) : f 4 = -1 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "rewrite",
+        "grind",
+        "assumption",
+        "split",
+        "omega",
+        "simp",
+        "norm_num",
+        "nlinarith",
+        "apply",
+        "witness",
+        "decide",
+        "linarith",
+        "ac_rfl",
+        "induction",
+        "positivity",
+        "rfl",
+        "field_simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 235.233
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 73.298
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 309.503
+    },
+    {
+      "id": "mathd_numbertheory_353",
+      "status": "failed",
+      "passed": false,
+      "attempts": 18,
+      "code": "",
+      "error": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  a ≥ 0\n  1 ≤ a - 2009*b ≤ 2008\nwhere\n a := ↑(∑ k ∈ Finset.Icc 2010 4018, k)\n b := ↑s / 2009",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "omega",
+        "assumption",
+        "rewrite",
+        "decide",
+        "simp",
+        "split",
+        "linarith",
+        "apply",
+        "witness",
+        "induction",
+        "norm_num",
+        "grind",
+        "field_simp",
+        "positivity",
+        "nlinarith",
+        "rfl",
+        "ac_rfl",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "omega",
+          "tactic": "omega",
+          "ok": false,
+          "ms": 42.317
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 7.373
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀]\nall_goals first | omega | grind | simp_all",
+          "ok": false,
+          "ms": 89.201
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 45.203
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 50.36
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.mod_self",
+          "ok": false,
+          "ms": 7.791
+        },
+        {
+          "label": "induction",
+          "tactic": "induction s <;> simp_all <;> grind",
+          "ok": false,
+          "ms": 618.079
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at * <;> grind",
+          "ok": false,
+          "ms": 57.015
+        },
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 37.169
+        },
+        {
+          "label": "field_simp",
+          "tactic": "field_simp <;> ring",
+          "ok": false,
+          "ms": 8.679
+        },
+        {
+          "label": "positivity",
+          "tactic": "positivity",
+          "ok": false,
+          "ms": 7.422
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 96.539
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 9.567
+        },
+        {
+          "label": "ac_rfl",
+          "tactic": "ac_rfl",
+          "ok": false,
+          "ms": 8.319
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 47.054
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [Nat.mod_self]",
+          "ok": false,
+          "ms": 5.733
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all <;> omega",
+          "ok": false,
+          "ms": 60.859
+        },
+        {
+          "label": "apply",
+          "tactic": "apply Nat.mod_eq_zero_of_dvd",
+          "ok": false,
+          "ms": 6.016
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind",
+        "linarith"
+      ],
+      "retrieved": true,
+      "elapsed_ms": 1208.959
+    },
+    {
+      "id": "mathd_algebra_156",
+      "status": "failed",
+      "passed": false,
+      "attempts": 11,
+      "code": "",
+      "error": "`grind` failed\ncase grind\nx y : ℝ\nf g : ℝ → ℝ\nh₀ : ∀ (t : ℝ), f t = t ^ 4\nh₁ : ∀ (t : ℝ), g t = 5 * t ^ 2 - 6\nh₂ : f x = g x\nh₃ : f y = g y\nh₄ : x ^ 2 < y ^ 2\nh : ¬y ^ 2 - x ^ 2 = 1\n⊢ False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] ∀ (t : ℝ), f t = t ^ 4\n    [prop] ∀ (t : ℝ), g t = 5 * t ^ 2 - 6\n    [prop] f x = g x\n    [prop] f y = g y\n    [prop] x ^ 2 < y ^ 2\n    [prop] ¬y ^ 2 - x ^ 2 = 1\n    [prop] f y = y ^ 4\n    [prop] f x = x ^ 4\n    [prop] g y = 5 * y ^ 2 - 6\n    [prop] g x = 5 * x ^ 2 - 6\n  [eqc] True propositions\n    [prop] x ^ 2 < y ^ 2\n    [prop] ∀ (t : ℝ), f t = t ^ 4\n    [prop] ∀ (t : ℝ), g t = 5 * t ^ 2 - 6\n  [eqc] False propositions\n    [prop] y ^ 2 - x ^ 2 = 1\n  [eqc] Equivalence classes\n    [eqc] {f x, g x, x ^ 4, 5 * x ^ 2 - 6}\n    [eqc] {f y, g y, y ^ 4, 5 * y ^ 2 - 6}\n    [eqc] {1, (y ^ 2 - x ^ 2 - 1) * (y ^ 2 - x ^ 2 - 1)⁻¹}\n  [ematch] E-matching patterns\n    [thm] Nat.pow_pos: [@HPow.hPow `[ℕ] `[ℕ] `[ℕ] `[instHPow] #2 #1]\n    [thm] Nat.div_pow_o",
+      "tactic": "",
+      "axioms": [],
+      "ranking": [
+        "linarith",
+        "nlinarith",
+        "grind",
+        "rewrite",
+        "split",
+        "ring",
+        "witness",
+        "simp",
+        "field_simp",
+        "apply",
+        "norm_num",
+        "positivity",
+        "induction",
+        "assumption",
+        "decide",
+        "rfl",
+        "ac_rfl",
+        "omega"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": false,
+          "ms": 331.123
+        },
+        {
+          "label": "linarith",
+          "tactic": "linarith",
+          "ok": false,
+          "ms": 30.403
+        },
+        {
+          "label": "nlinarith",
+          "tactic": "nlinarith",
+          "ok": false,
+          "ms": 229.471
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₀] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 18.611
+        },
+        {
+          "label": "ring",
+          "tactic": "ring",
+          "ok": false,
+          "ms": 110.85
+        },
+        {
+          "label": "simp",
+          "tactic": "simp_all",
+          "ok": false,
+          "ms": 82.966
+        },
+        {
+          "label": "norm_num",
+          "tactic": "norm_num at *",
+          "ok": false,
+          "ms": 58.986
+        },
+        {
+          "label": "assumption",
+          "tactic": "assumption",
+          "ok": false,
+          "ms": 16.042
+        },
+        {
+          "label": "rfl",
+          "tactic": "rfl",
+          "ok": false,
+          "ms": 22.902
+        },
+        {
+          "label": "grind",
+          "tactic": "ring_nf at * <;> grind",
+          "ok": false,
+          "ms": 243.933
+        },
+        {
+          "label": "rewrite",
+          "tactic": "rw [h₁] <;> first | norm_num | ring",
+          "ok": false,
+          "ms": 15.424
+        }
+      ],
+      "label": "",
+      "priorities": [
+        "grind"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 1163.053
+    },
+    {
+      "id": "mathd_algebra_346",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_346 (f g : ℝ → ℝ) (h₀ : ∀ x, f x = 2 * x - 3) (h₁ : ∀ x, g x = x + 1) : g (f 5 - 1) = 7 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "linarith",
+        "split",
+        "grind",
+        "rewrite",
+        "omega",
+        "nlinarith",
+        "norm_num",
+        "field_simp",
+        "apply",
+        "simp",
+        "decide",
+        "induction",
+        "witness",
+        "ac_rfl",
+        "positivity",
+        "ring",
+        "assumption",
+        "rfl"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 204.246
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind",
+        "linarith"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 205.291
+    },
+    {
+      "id": "mathd_numbertheory_3",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_numbertheory_3 : (∑ x ∈ Finset.range 10, ((x + 1)^2)) % 10 = 5 := by\n  norm_num [Finset.sum_range_succ] at * <;> first | omega | linarith | grind\n",
+      "error": "",
+      "tactic": "norm_num [Finset.sum_range_succ] at * <;> first | omega | linarith | grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "rewrite",
+        "simp",
+        "apply",
+        "ring",
+        "rfl",
+        "ac_rfl",
+        "norm_num",
+        "decide",
+        "omega",
+        "linarith",
+        "assumption",
+        "split",
+        "positivity",
+        "nlinarith",
+        "field_simp",
+        "witness",
+        "induction"
+      ],
+      "trace": [
+        {
+          "label": "finite",
+          "tactic": "norm_num [Finset.sum_range_succ] at * <;> first | omega | linarith | grind",
+          "ok": true,
+          "ms": 225.291
+        }
+      ],
+      "label": "finite",
+      "priorities": [
+        "ring",
+        "norm_num"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 225.693
+    },
+    {
+      "id": "mathd_algebra_452",
+      "status": "proved",
+      "passed": true,
+      "attempts": 1,
+      "code": "import Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Tactic.IntervalCases\nimport Mathlib.Tactic.LinearCombination\nimport Mathlib.Tactic.NormNum.PowMod\nimport Mathlib.Data.Nat.ModEq\nimport Mathlib.Data.Int.ModEq\nimport Mathlib.Analysis.Real.Sqrt\nimport Mathlib.Tactic.NormNum.Prime\nimport Mathlib.Tactic.NormNum.ModEq\nimport Mathlib.Tactic.NormNum.GCD\nimport Mathlib.Tactic.NormNum.NatSqrt\nimport Mathlib.Tactic.NormNum.RealSqrt\nimport Mathlib.Tactic.NormNum.Parity\nimport Mathlib.Tactic.NormNum.NatFactorial\n\nset_option autoImplicit false\n\ntheorem mathd_algebra_452 (a : ℕ → ℝ) (h₀ : ∀ n, a (n + 2) - a (n + 1) = a (n + 1) - a n) (h₁ : a 1 = 2 / 3) (h₂ : a 9 = 4 / 5) : a 5 = 11 / 15 := by\n  grind\n",
+      "error": "",
+      "tactic": "grind",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ranking": [
+        "grind",
+        "linarith",
+        "omega",
+        "field_simp",
+        "norm_num",
+        "assumption",
+        "decide",
+        "nlinarith",
+        "rewrite",
+        "split",
+        "positivity",
+        "ac_rfl",
+        "witness",
+        "induction",
+        "rfl",
+        "apply",
+        "simp",
+        "ring"
+      ],
+      "trace": [
+        {
+          "label": "grind",
+          "tactic": "grind",
+          "ok": true,
+          "ms": 307.363
+        }
+      ],
+      "label": "grind",
+      "priorities": [
+        "grind",
+        "linarith"
+      ],
+      "retrieved": false,
+      "elapsed_ms": 308.299
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+theorem odd_mod_four (n : Nat) (h : n % 2 = 1) : (2 * n + 1) % 4 = 3

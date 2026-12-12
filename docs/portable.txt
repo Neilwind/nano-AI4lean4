@@ -1,0 +1,31 @@
+NanoLean · {edition} · Windows x64
+CPU 离线证明工具
+
+1. 将压缩包「全部解压」到可写的短路径，保留 app 文件夹。
+2. 双击 NanoLean.exe。无需安装 Python、Lean 或配置环境变量。
+3. 保留已填好的例题，点「生成证明」或按 Ctrl+Enter。可以在预热时提交。
+4. 看到「Lean 核验通过」后，点「复制源码」。换成自己的 Lean 4 命题即可继续。
+
+{scope}
+
+输入示例
+theorem add_bound (a b : Nat) (h : a ≤ b) : a + 3 ≤ b + 3
+
+只需粘贴一条 Lean 4 声明。中文题面转换仍未启用。单题时限从预热完成后开始计算。
+超时一律计为失败。未找到证明并不说明命题是假命题。
+关闭程序后可移动整个目录，保留 app 文件夹与启动程序的相对位置。
+
+如有启动问题
+双击「环境自检.cmd」，等待核验结束。若提示缺文件，重新完整解压，避免过长路径。
+不要在压缩包里直接运行，也不要单独复制 exe。首次加载需要一点时间。
+本便携版不写系统配置，退出后移除整个解压目录即可卸载。请先保留自己保存的证明。
+
+可选的命令行用法
+在解压目录打开 PowerShell，输入下列任一命令。
+.\nano.cmd doctor
+.\nano.cmd shell --timeout 2
+.\nano.cmd prove --file examples\mod.txt --warm --timeout 2 --output outputs\mod.lean
+{more}
+
+本程序只在本机处理输入，不需要在线账户。请仅核验受信任的数学声明。
+运行库及相关许可保存在 app\runtime 和 app\licenses。

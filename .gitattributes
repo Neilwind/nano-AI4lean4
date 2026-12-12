@@ -1,0 +1,16 @@
+*.py text eol=lf
+*.lean text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.sha256 text eol=lf
+*.cmd text eol=crlf
+*.zip binary
+*.gz binary
+*.idx binary
+*.md text eol=lf
+*.txt text eol=lf
+*.c text eol=lf
+lean-toolchain text eol=lf
+# Preserve the pinned byte-level checksums recorded in reports/v5.
+src/engine.py -text
+vendor/mathlib.json -text

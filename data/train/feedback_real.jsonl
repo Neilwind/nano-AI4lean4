@@ -1,0 +1,19 @@
+{"id": "mathd_algebra_101", "label": "split", "tactic": "constructor <;> first | linarith | nlinarith"}
+{"id": "mathd_algebra_104", "label": "linarith", "tactic": "linarith"}
+{"id": "mathd_algebra_109", "label": "linarith", "tactic": "linarith"}
+{"id": "mathd_algebra_11", "label": "grind", "tactic": "grind"}
+{"id": "mathd_algebra_116", "label": "grind", "tactic": "grind"}
+{"id": "mathd_algebra_119", "label": "linarith", "tactic": "linarith"}
+{"id": "mathd_algebra_126", "label": "split", "tactic": "constructor <;> first | linarith | nlinarith"}
+{"id": "mathd_algebra_181", "label": "field_simp", "tactic": "field_simp at * <;> nlinarith"}
+{"id": "mathd_algebra_190", "label": "norm_num", "tactic": "norm_num"}
+{"id": "mathd_algebra_234", "label": "linarith", "tactic": "have hv0 : d = 5 / 3 := by linarith\nnorm_num [hv0]"}
+{"id": "mathd_algebra_251", "label": "field_simp", "tactic": "field_simp at * <;> nlinarith"}
+{"id": "mathd_algebra_267", "label": "grind", "tactic": "grind"}
+{"id": "mathd_algebra_37", "label": "linarith", "tactic": "have hv0 : x = 19 := by linarith\nhave hv1 : y = -12 := by linarith\nnorm_num [hv0, hv1]"}
+{"id": "mathd_algebra_410", "label": "nlinarith", "tactic": "nlinarith [sq_nonneg (2 * x - 6)]"}
+{"id": "mathd_algebra_455", "label": "linarith", "tactic": "linarith"}
+{"id": "mathd_algebra_51", "label": "linarith", "tactic": "linarith"}
+{"id": "mathd_algebra_510", "label": "nlinarith", "tactic": "apply (Real.sqrt_eq_iff_mul_self_eq_of_pos (by norm_num)).mpr\nnlinarith"}
+{"id": "mathd_algebra_55", "label": "linarith", "tactic": "have hv0 : q = 8 := by linarith\nhave hv1 : p = 12 := by linarith\nnorm_num [hv0, hv1]"}
+{"id": "mathd_algebra_568", "label": "ring", "tactic": "ring"}

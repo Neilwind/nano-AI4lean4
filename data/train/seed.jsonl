@@ -1,0 +1,492 @@
+{"id": "seed0001", "statement": "theorem seed0001 (w r : Nat) (h : w + r < 18) : r < 18", "proof": "by omega", "label": "omega"}
+{"id": "seed0002", "statement": "theorem seed0002 (b : Nat) : 4 ^ b ≤ 5 ^ b", "proof": "by induction b with\n  | zero => decide\n  | succ b ih => rw [Nat.pow_succ, Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0003", "statement": "theorem seed0003 (t : Nat) : t % 6 = 0 ↔ 6 ∣ t", "proof": "by omega", "label": "omega"}
+{"id": "seed0004", "statement": "theorem seed0004 (p b : Int) (h : p ∣ b) (g : b ∣ 4) : p ∣ 4", "proof": "by apply Int.dvd_trans h g", "label": "apply"}
+{"id": "seed0005", "statement": "theorem seed0005 : ¬ (10 : Nat) ∣ 381", "proof": "by decide", "label": "decide"}
+{"id": "seed0006", "statement": "theorem seed0006 (t : Nat) : 10 ^ (t + 1) = 10 ^ t * 10", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0007", "statement": "theorem seed0007 (p s : Nat) : Nat.gcd p (s * 7) ∣ s * 7", "proof": "by apply Nat.gcd_dvd_right", "label": "apply"}
+{"id": "seed0008", "statement": "theorem seed0008 : (3 : Int) ∣ -138", "proof": "by decide", "label": "decide"}
+{"id": "seed0009", "statement": "theorem seed0009 (c : Nat) : 7 ^ c % 6 = 1", "proof": "by induction c with\n  | zero => decide\n  | succ c ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0010", "statement": "theorem seed0010 (b : Nat) : (b + 6) - 2 = b + 4", "proof": "by omega", "label": "omega"}
+{"id": "seed0011", "statement": "theorem seed0011 (a x : Nat) : a * (x + 13) = a * x + 13 * a", "proof": "by grind", "label": "grind"}
+{"id": "seed0012", "statement": "theorem seed0012 : (-21 : Int) ^ 3 = -9261", "proof": "by decide", "label": "decide"}
+{"id": "seed0013", "statement": "theorem seed0013 : (10 : Nat) ∣ 380", "proof": "by decide", "label": "decide"}
+{"id": "seed0014", "statement": "theorem seed0014 (r c u : Nat) (h : r + 9 ≤ c) (g : c + 18 ≤ u) : r + 27 ≤ u", "proof": "by omega", "label": "omega"}
+{"id": "seed0015", "statement": "theorem seed0015 (m : Nat) : (if m ≤ 7 then 7 - m else 0) = 7 - m", "proof": "by split <;> omega", "label": "split"}
+{"id": "seed0016", "statement": "theorem seed0016 (n : Int) : 18 * n + 9 ≤ 27 → n ≤ 1", "proof": "by omega", "label": "omega"}
+{"id": "seed0017", "statement": "theorem seed0017 (b : Int) : -(-(7 * b)) = 7 * b", "proof": "by simp", "label": "simp"}
+{"id": "seed0018", "statement": "theorem seed0018 (y u : Nat) (h : y * u = 15) : y * (u + 1) = y + 15", "proof": "by grind", "label": "grind"}
+{"id": "seed0019", "statement": "theorem seed0019 (v q t : Nat) : v + (7 + (q + t)) = t + v + (q + 7)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0020", "statement": "theorem seed0020 (u : Nat) : (u + 7).pred = u + 6", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0021", "statement": "theorem seed0021 : Nat.Coprime 21 22", "proof": "by decide", "label": "decide"}
+{"id": "seed0022", "statement": "theorem seed0022 (x : Int) : (8 * x - 4) % 8 = 4", "proof": "by omega", "label": "omega"}
+{"id": "seed0023", "statement": "theorem seed0023 (b m : Nat) : Nat.gcd b (m * 4) ∣ m * 4", "proof": "by apply Nat.gcd_dvd_right", "label": "apply"}
+{"id": "seed0024", "statement": "theorem seed0024 : (-20 : Int) ^ 5 = -3200000", "proof": "by decide", "label": "decide"}
+{"id": "seed0025", "statement": "theorem seed0025 (r z : Nat) : Nat.gcd (r + 10) z ∣ r + 10", "proof": "by apply Nat.gcd_dvd_left", "label": "apply"}
+{"id": "seed0026", "statement": "theorem seed0026 (r : Nat) (h : 8 * r = 32) : r = 4", "proof": "by omega", "label": "omega"}
+{"id": "seed0027", "statement": "theorem seed0027 (a : Int) : (a + 10) ^ 0 = 1", "proof": "by simp", "label": "simp"}
+{"id": "seed0028", "statement": "theorem seed0028 (t : Nat) : (18 * t + 9) / 18 = t", "proof": "by omega", "label": "omega"}
+{"id": "seed0029", "statement": "theorem seed0029 : (46 : Nat) - 49 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0030", "statement": "theorem seed0030 (x : Int) : (x / 21) * 21 + x % 21 = x", "proof": "by omega", "label": "omega"}
+{"id": "seed0031", "statement": "theorem seed0031 (z p : Int) : (z - p) * 11 = 11 * z - p * 11", "proof": "by grind", "label": "grind"}
+{"id": "seed0032", "statement": "theorem seed0032 (p n : Nat) : (p + 10) + n = n + p + 10", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0033", "statement": "theorem seed0033 (a c : Nat) (h : a + c < 6) : c < 6", "proof": "by omega", "label": "omega"}
+{"id": "seed0034", "statement": "theorem seed0034 : (20 : Nat) % 8 < 8 ∧ 20 / 8 ≤ 20", "proof": "by decide", "label": "decide"}
+{"id": "seed0035", "statement": "theorem seed0035 (c : Nat) : (c + 8) - 4 = c + 4", "proof": "by omega", "label": "omega"}
+{"id": "seed0036", "statement": "theorem seed0036 (t : Nat) : (t + 11) - 1 = t + 10", "proof": "by omega", "label": "omega"}
+{"id": "seed0037", "statement": "theorem seed0037 (a m : Int) (h : a + 10 = m) : a + 10 = m", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0038", "statement": "theorem seed0038 (t : Nat) : (t * 4) % 4 = 0", "proof": "by simp", "label": "simp"}
+{"id": "seed0039", "statement": "theorem seed0039 (t : Int) (h : t = 10) : 0 < t ∧ t ≤ 10", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0040", "statement": "theorem seed0040 : ¬ (3 : Nat) ∣ 139", "proof": "by decide", "label": "decide"}
+{"id": "seed0041", "statement": "theorem seed0041 (y s : Nat) : y * 10 * s = s * (10 * y)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0042", "statement": "theorem seed0042 (t : Nat) (h : 4 ∣ t) : 4 ∣ t", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0043", "statement": "theorem seed0043 (u : Int) : u - 10 = 0 ↔ u = 10", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0044", "statement": "theorem seed0044 (s a : Int) : (s + 7) * (a - 7) = (a - 7) * (s + 7)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0045", "statement": "theorem seed0045 (q p : Int) : q + p + 7 + q = q + 7 + q + p", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0046", "statement": "theorem seed0046 (t q : Nat) (h : t < q) : 4 ^ t < 4 ^ q", "proof": "by apply Nat.pow_lt_pow_right (by decide) h", "label": "apply"}
+{"id": "seed0047", "statement": "theorem seed0047 (v : Nat) : (v + 1) % 11 ≤ 10", "proof": "by omega", "label": "omega"}
+{"id": "seed0048", "statement": "theorem seed0048 (y : Nat) : (y + 4) % 8 ≤ 7", "proof": "by omega", "label": "omega"}
+{"id": "seed0049", "statement": "theorem seed0049 (y n : Int) (h : y + n = 10) (g : y - n = 8) : n = 1", "proof": "by omega", "label": "omega"}
+{"id": "seed0050", "statement": "theorem seed0050 (w : Int) : (6 * w - 2) % 6 = 4", "proof": "by omega", "label": "omega"}
+{"id": "seed0051", "statement": "theorem seed0051 (m : Nat) : 7 ∣ m * 7 + 49", "proof": "by exact ⟨m + 7, by omega⟩", "label": "witness"}
+{"id": "seed0052", "statement": "theorem seed0052 : (16 : Nat) ^ 5 % 4 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0053", "statement": "theorem seed0053 (n q : Nat) (h : n ≤ q) : 8 * n + 4 ≤ 8 * q + 8", "proof": "by omega", "label": "omega"}
+{"id": "seed0054", "statement": "theorem seed0054 (w x : Int) (h : w ≤ x) : 10 * w ≤ 10 * x", "proof": "by apply Int.mul_le_mul_of_nonneg_left h; decide", "label": "apply"}
+{"id": "seed0055", "statement": "theorem seed0055 (x : Nat) : (x + 5)^2 = x^2 + 10 * x + 25", "proof": "by grind", "label": "grind"}
+{"id": "seed0056", "statement": "theorem seed0056 (x m : Int) : (x + 10) * (m - 10) = (m - 10) * (x + 10)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0057", "statement": "theorem seed0057 (a : Nat) : (a + 9) % 18 ≤ 17", "proof": "by omega", "label": "omega"}
+{"id": "seed0058", "statement": "theorem seed0058 (q a : Nat) (h : q ∣ a) : q ∣ a + q * 7", "proof": "by apply Nat.dvd_add h; apply Nat.dvd_mul_right", "label": "apply"}
+{"id": "seed0059", "statement": "theorem seed0059 : (-16 : Int) % 4 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0060", "statement": "theorem seed0060 (b t : Nat) (h : b + t < 8) : t < 8", "proof": "by omega", "label": "omega"}
+{"id": "seed0061", "statement": "theorem seed0061 : Nat.gcd 100 40 = 20", "proof": "by decide", "label": "decide"}
+{"id": "seed0062", "statement": "theorem seed0062 : (8 : Nat) ∣ 160", "proof": "by decide", "label": "decide"}
+{"id": "seed0063", "statement": "theorem seed0063 (v : Int) (h : v + 4 ≤ 8) : v ≤ 4", "proof": "by omega", "label": "omega"}
+{"id": "seed0064", "statement": "theorem seed0064 (w a : Int) (h : w + 7 = a) : w + 7 = a", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0065", "statement": "theorem seed0065 (r v : Nat) : Nat.gcd (r + 10) v * Nat.lcm (r + 10) v = (r + 10) * v", "proof": "by rw [Nat.gcd_mul_lcm]", "label": "rewrite"}
+{"id": "seed0066", "statement": "theorem seed0066 : ¬ (8 : Nat) ∣ 161", "proof": "by decide", "label": "decide"}
+{"id": "seed0067", "statement": "theorem seed0067 (v q : Nat) (h : v ∣ q) : v ∣ q + v * 10", "proof": "by apply Nat.dvd_add h; apply Nat.dvd_mul_right", "label": "apply"}
+{"id": "seed0068", "statement": "theorem seed0068 : (-16 : Int) * 4 + 5 = -59", "proof": "by decide", "label": "decide"}
+{"id": "seed0069", "statement": "theorem seed0069 (n : Nat) : n ^ 7 = n ^ 6 * n", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0070", "statement": "theorem seed0070 (w b : Int) (h : w + 11 ≤ b) : w + 1 < b", "proof": "by omega", "label": "omega"}
+{"id": "seed0071", "statement": "theorem seed0071 (u : Nat) : 6 ∣ 7 ^ u - 1", "proof": "by induction u with\n  | zero => decide\n  | succ u ih => rw [Nat.pow_succ]; have hp : 0 < 7 ^ u := Nat.pow_pos (by decide); omega", "label": "induction"}
+{"id": "seed0072", "statement": "theorem seed0072 (c : Nat) : ∃ x : Nat, x > c + 4", "proof": "by exact ⟨c + 5, by omega⟩", "label": "witness"}
+{"id": "seed0073", "statement": "theorem seed0073 : (16 : Nat) - 20 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0074", "statement": "theorem seed0074 (z x : Int) : (z - 5 * x) * (z + 5 * x) = z^2 - 25 * x^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0075", "statement": "theorem seed0075 (s : Nat) : 4 ^ s % 3 = 1", "proof": "by induction s with\n  | zero => decide\n  | succ s ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0076", "statement": "theorem seed0076 : (47 : Nat) ^ 5 % 5 = 2", "proof": "by decide", "label": "decide"}
+{"id": "seed0077", "statement": "theorem seed0077 (m z : Nat) (h : m ∣ z) : m ∣ z + m * 4", "proof": "by apply Nat.dvd_add h; apply Nat.dvd_mul_right", "label": "apply"}
+{"id": "seed0078", "statement": "theorem seed0078 (u c : Int) (h : u = c + 15) : u^2 - c^2 = 15 * (u + c)", "proof": "by grind", "label": "grind"}
+{"id": "seed0079", "statement": "theorem seed0079 (t : Nat) : (t * 7) % 7 = 0", "proof": "by simp", "label": "simp"}
+{"id": "seed0080", "statement": "theorem seed0080 : (7 : Nat) ∣ 147", "proof": "by decide", "label": "decide"}
+{"id": "seed0081", "statement": "theorem seed0081 (r : Nat) : Nat.gcd (r + 10) (r + 10) = r + 10", "proof": "by simp", "label": "simp"}
+{"id": "seed0082", "statement": "theorem seed0082 (z p : Int) (h : z = p + 13) : z^2 - p^2 = 13 * (z + p)", "proof": "by grind", "label": "grind"}
+{"id": "seed0083", "statement": "theorem seed0083 (t a : Int) : (t - 13 * a) * (t + 13 * a) = t^2 - 169 * a^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0084", "statement": "theorem seed0084 (r : Nat) : 9 ∣ 10 ^ r - 1", "proof": "by induction r with\n  | zero => decide\n  | succ r ih => rw [Nat.pow_succ]; have hp : 0 < 10 ^ r := Nat.pow_pos (by decide); omega", "label": "induction"}
+{"id": "seed0085", "statement": "theorem seed0085 (n : Nat) : n * 4 = n * 3 + n", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0086", "statement": "theorem seed0086 (v t : Int) : (v - 15 * t) * (v + 15 * t) = v^2 - 225 * t^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0087", "statement": "theorem seed0087 (w : Int) (h : w + 9 ≤ 18) : w ≤ 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0088", "statement": "theorem seed0088 (c : Nat) : Nat.lcm (c * 10) (c * 10) = c * 10", "proof": "by simp", "label": "simp"}
+{"id": "seed0089", "statement": "theorem seed0089 (x : Nat) : (21 * x + 16) / 21 = x", "proof": "by omega", "label": "omega"}
+{"id": "seed0090", "statement": "theorem seed0090 (w y : Nat) : Nat.lcm w (y * 7) = Nat.lcm (y * 7) w", "proof": "by rw [Nat.lcm_comm]", "label": "rewrite"}
+{"id": "seed0091", "statement": "theorem seed0091 (y : Nat) (h : 18 * y = 162) : y = 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0092", "statement": "theorem seed0092 (v c : Nat) : v ∣ Nat.lcm v (c + 10)", "proof": "by apply Nat.dvd_lcm_left", "label": "apply"}
+{"id": "seed0093", "statement": "theorem seed0093 (p s : Nat) (h : p = s + 18) : p - s = 18", "proof": "by omega", "label": "omega"}
+{"id": "seed0094", "statement": "theorem seed0094 (y b n : Nat) : y + (10 + (b + n)) = n + y + (b + 10)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0095", "statement": "theorem seed0095 (t b : Int) : t + b + 4 + t = t + 4 + t + b", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0096", "statement": "theorem seed0096 : (46 : Nat) / 3 = 15", "proof": "by decide", "label": "decide"}
+{"id": "seed0097", "statement": "theorem seed0097 (z : Nat) (h : 11 * z = 11) : z = 1", "proof": "by omega", "label": "omega"}
+{"id": "seed0098", "statement": "theorem seed0098 (c w : Nat) (h : c = w + 10) : c - w = 10", "proof": "by omega", "label": "omega"}
+{"id": "seed0099", "statement": "theorem seed0099 : (47 : Nat) - 52 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0100", "statement": "theorem seed0100 (b n : Int) : (b - 14 * n) * (b + 14 * n) = b^2 - 196 * n^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0101", "statement": "theorem seed0101 (a c : Nat) : (14 * a)^2 * c = 196 * c * a * a", "proof": "by grind", "label": "grind"}
+{"id": "seed0102", "statement": "theorem seed0102 : (38 : Nat) ^ 4 % 10 = 6", "proof": "by decide", "label": "decide"}
+{"id": "seed0103", "statement": "theorem seed0103 (a : Int) : (a - 5)^2 = a^2 - 10 * a + 25", "proof": "by grind", "label": "grind"}
+{"id": "seed0104", "statement": "theorem seed0104 (y : Nat) : y + 7 ≤ 7 ↔ y = 0", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0105", "statement": "theorem seed0105 (p : Int) : (p - 5) * (p + 5) = p^2 - 25", "proof": "by grind", "label": "grind"}
+{"id": "seed0106", "statement": "theorem seed0106 (w r : Nat) (h : w + 7 = r) : ∃ m : Nat, r = w + m", "proof": "by exact ⟨7, h.symm⟩", "label": "witness"}
+{"id": "seed0107", "statement": "theorem seed0107 (m y : Nat) : m * (y + 11) = m * y + 11 * m", "proof": "by grind", "label": "grind"}
+{"id": "seed0108", "statement": "theorem seed0108 : (-21 : Int) % 7 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0109", "statement": "theorem seed0109 (p : Nat) (h : 6 * p = 12) : p = 2", "proof": "by omega", "label": "omega"}
+{"id": "seed0110", "statement": "theorem seed0110 (x p : Nat) : Nat.gcd (x + 4) p * Nat.lcm (x + 4) p = (x + 4) * p", "proof": "by rw [Nat.gcd_mul_lcm]", "label": "rewrite"}
+{"id": "seed0111", "statement": "theorem seed0111 (s : Int) : 8 ∣ s * 8 + 24", "proof": "by omega", "label": "omega"}
+{"id": "seed0112", "statement": "theorem seed0112 : (7 : Int) ∣ -147", "proof": "by decide", "label": "decide"}
+{"id": "seed0113", "statement": "theorem seed0113 (z : Int) : 10 ∣ z * 10 + 70", "proof": "by omega", "label": "omega"}
+{"id": "seed0114", "statement": "theorem seed0114 (p : Int) : (p - 13) * (p + 13) = p^2 - 169", "proof": "by grind", "label": "grind"}
+{"id": "seed0115", "statement": "theorem seed0115 : (20 : Nat) - 28 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0116", "statement": "theorem seed0116 (u a : Int) (h : u ≤ a) : 4 * u ≤ 4 * a", "proof": "by apply Int.mul_le_mul_of_nonneg_left h; decide", "label": "apply"}
+{"id": "seed0117", "statement": "theorem seed0117 : (38 : Int) - 48 = -10", "proof": "by decide", "label": "decide"}
+{"id": "seed0118", "statement": "theorem seed0118 (s : Int) : s - 4 = s + -4", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0119", "statement": "theorem seed0119 : (-46 : Int) * 3 + 5 = -133", "proof": "by decide", "label": "decide"}
+{"id": "seed0120", "statement": "theorem seed0120 : (38 : Nat) - 48 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0121", "statement": "theorem seed0121 (m : Nat) : (m + 10) - 1 = m + 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0122", "statement": "theorem seed0122 (b w : Int) : (b - w) * 13 = 13 * b - w * 13", "proof": "by grind", "label": "grind"}
+{"id": "seed0123", "statement": "theorem seed0123 (r : Int) : (10 * r - 1) % 10 = 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0124", "statement": "theorem seed0124 (c q : Int) (h : c + 6 ≤ q) : c + 2 < q", "proof": "by omega", "label": "omega"}
+{"id": "seed0125", "statement": "theorem seed0125 (u : Nat) : (u + 18) - 9 = u + 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0126", "statement": "theorem seed0126 : (46 : Nat) ^ 5 % 3 = 1", "proof": "by decide", "label": "decide"}
+{"id": "seed0127", "statement": "theorem seed0127 (c s : Int) : c * (s * 4) = 4 * c * s", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0128", "statement": "theorem seed0128 : Nat.lcm 20 8 = 40", "proof": "by decide", "label": "decide"}
+{"id": "seed0129", "statement": "theorem seed0129 (m : Int) : (m - 11)^2 = m^2 - 22 * m + 121", "proof": "by grind", "label": "grind"}
+{"id": "seed0130", "statement": "theorem seed0130 (t x : Nat) (h : t ≤ x) : 6 * t + 2 ≤ 6 * x + 6", "proof": "by omega", "label": "omega"}
+{"id": "seed0131", "statement": "theorem seed0131 (n r : Nat) : n^2 * r + 5 * n * r = n * (n + 5) * r", "proof": "by grind", "label": "grind"}
+{"id": "seed0132", "statement": "theorem seed0132 (p : Int) : p ≤ 4 ∨ p ≥ 5", "proof": "by by_cases h : p ≤ 4; exact .inl h; exact .inr (by omega)", "label": "split"}
+{"id": "seed0133", "statement": "theorem seed0133 (c t : Nat) (h : c + 4 = t) : ∃ y : Nat, t = c + y", "proof": "by exact ⟨4, h.symm⟩", "label": "witness"}
+{"id": "seed0134", "statement": "theorem seed0134 (s x : Nat) : (11 * s)^2 * x = 121 * x * s * s", "proof": "by grind", "label": "grind"}
+{"id": "seed0135", "statement": "theorem seed0135 (m b : Nat) (h : m = b + 8) : m - b = 8", "proof": "by omega", "label": "omega"}
+{"id": "seed0136", "statement": "theorem seed0136 (u : Int) (h : u + 1 ≤ 11) : u ≤ 10", "proof": "by omega", "label": "omega"}
+{"id": "seed0137", "statement": "theorem seed0137 (q x : Nat) : Nat.gcd (q + 7) x ∣ q + 7", "proof": "by apply Nat.gcd_dvd_left", "label": "apply"}
+{"id": "seed0138", "statement": "theorem seed0138 (p q : Int) : (p - q) * 14 = 14 * p - q * 14", "proof": "by grind", "label": "grind"}
+{"id": "seed0139", "statement": "theorem seed0139 : (21 : Nat) ^ 3 % 7 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0140", "statement": "theorem seed0140 (z u : Nat) : z^2 + 10 + u^2 = u^2 + (10 + z^2)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0141", "statement": "theorem seed0141 (z : Nat) : ∃ b : Nat, z = 7 * b + z % 7", "proof": "by exact ⟨z / 7, by omega⟩", "label": "witness"}
+{"id": "seed0142", "statement": "theorem seed0142 (c : Nat) : c + 3 ≤ 4 ^ (c + 1)", "proof": "by induction c with\n  | zero => decide\n  | succ c ih => rw [Nat.pow_succ 4 (c + 1)]; omega", "label": "induction"}
+{"id": "seed0143", "statement": "theorem seed0143 (x : Nat) : (x + 11)^2 = x^2 + 22 * x + 121", "proof": "by grind", "label": "grind"}
+{"id": "seed0144", "statement": "theorem seed0144 : (-21 : Int) * 7 + 3 = -144", "proof": "by decide", "label": "decide"}
+{"id": "seed0145", "statement": "theorem seed0145 : (47 : Nat) + 5 * 5 = 72", "proof": "by decide", "label": "decide"}
+{"id": "seed0146", "statement": "theorem seed0146 (m t : Nat) : m * (t + 15) = m * t + 15 * m", "proof": "by grind", "label": "grind"}
+{"id": "seed0147", "statement": "theorem seed0147 (t z : Int) (h : t = z + 11) : t^2 - z^2 = 11 * (t + z)", "proof": "by grind", "label": "grind"}
+{"id": "seed0148", "statement": "theorem seed0148 (w : Int) : (21 * w - 16) % 21 = 5", "proof": "by omega", "label": "omega"}
+{"id": "seed0149", "statement": "theorem seed0149 (n : Nat) : ∃ t : Nat, t + n = 2 * n + 7", "proof": "by exact ⟨n + 7, by omega⟩", "label": "witness"}
+{"id": "seed0150", "statement": "theorem seed0150 (b : Nat) : ∃ r : Nat, r = b + 10", "proof": "by exact ⟨b + 10, rfl⟩", "label": "witness"}
+{"id": "seed0151", "statement": "theorem seed0151 (p m : Nat) : p^2 * m + 15 * p * m = p * (p + 15) * m", "proof": "by grind", "label": "grind"}
+{"id": "seed0152", "statement": "theorem seed0152 : Nat.gcd 235 25 = 5", "proof": "by decide", "label": "decide"}
+{"id": "seed0153", "statement": "theorem seed0153 (z : Int) : 11 ∣ z * 11 + 55", "proof": "by omega", "label": "omega"}
+{"id": "seed0154", "statement": "theorem seed0154 (s t : Int) (h : s + 8 ≤ t) : s + 4 < t", "proof": "by omega", "label": "omega"}
+{"id": "seed0155", "statement": "theorem seed0155 (y : Int) : ∃ z : Int, z + 10 = y", "proof": "by exact ⟨y - 10, by omega⟩", "label": "witness"}
+{"id": "seed0156", "statement": "theorem seed0156 (t : Int) : 8 * t + 4 ≤ 28 → t ≤ 3", "proof": "by omega", "label": "omega"}
+{"id": "seed0157", "statement": "theorem seed0157 (a : Int) : (if a ≤ 0 then -a else a) + 7 ≥ 7", "proof": "by split <;> omega", "label": "split"}
+{"id": "seed0158", "statement": "theorem seed0158 (c : Int) : (18 * c - 9) % 18 = 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0159", "statement": "theorem seed0159 : (-16 : Int) ^ 5 = -1048576", "proof": "by decide", "label": "decide"}
+{"id": "seed0160", "statement": "theorem seed0160 (v w : Nat) : v * (w + 14) = v * w + 14 * v", "proof": "by grind", "label": "grind"}
+{"id": "seed0161", "statement": "theorem seed0161 (m t : Int) : (m - 4 * t) * (m + 4 * t) = m^2 - 16 * t^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0162", "statement": "theorem seed0162 (p s : Int) : p ∣ s * p + 7 * p", "proof": "by exact ⟨s + 7, by grind⟩", "label": "witness"}
+{"id": "seed0163", "statement": "theorem seed0163 : (21 : Nat) + 7 * 3 = 42", "proof": "by decide", "label": "decide"}
+{"id": "seed0164", "statement": "theorem seed0164 : ¬ (5 : Nat) ∣ 236", "proof": "by decide", "label": "decide"}
+{"id": "seed0165", "statement": "theorem seed0165 (q r : Nat) : Nat.gcd (q + 7) r * Nat.lcm (q + 7) r = (q + 7) * r", "proof": "by rw [Nat.gcd_mul_lcm]", "label": "rewrite"}
+{"id": "seed0166", "statement": "theorem seed0166 : (46 : Nat) + 3 * 5 = 61", "proof": "by decide", "label": "decide"}
+{"id": "seed0167", "statement": "theorem seed0167 (s : Nat) : s < 10 ^ s", "proof": "by induction s with\n  | zero => decide\n  | succ s ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0168", "statement": "theorem seed0168 (c q : Int) : (c - 11 * q) * (c + 11 * q) = c^2 - 121 * q^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0169", "statement": "theorem seed0169 (m : Nat) : (m + 14)^3 = m^3 + 42 * m^2 + 588 * m + 2744", "proof": "by grind", "label": "grind"}
+{"id": "seed0170", "statement": "theorem seed0170 (w : Int) : w ≤ 7 ∨ w ≥ 8", "proof": "by by_cases h : w ≤ 7; exact .inl h; exact .inr (by omega)", "label": "split"}
+{"id": "seed0171", "statement": "theorem seed0171 (y : Int) : (y / 18) * 18 + y % 18 = y", "proof": "by omega", "label": "omega"}
+{"id": "seed0172", "statement": "theorem seed0172 (w : Nat) : w + 9 ≤ 10 ^ (w + 1)", "proof": "by induction w with\n  | zero => decide\n  | succ w ih => rw [Nat.pow_succ 10 (w + 1)]; omega", "label": "induction"}
+{"id": "seed0173", "statement": "theorem seed0173 (t r : Nat) : t ∣ Nat.lcm t (r + 4)", "proof": "by apply Nat.dvd_lcm_left", "label": "apply"}
+{"id": "seed0174", "statement": "theorem seed0174 (u : Int) (h : u % 7 = 1) : u % 7 = 1", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0175", "statement": "theorem seed0175 (v : Nat) : v < 7 ^ v", "proof": "by induction v with\n  | zero => decide\n  | succ v ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0176", "statement": "theorem seed0176 (c z : Nat) (h : Nat.gcd c z = 4) : Nat.gcd c z = 4", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0177", "statement": "theorem seed0177 (a s : Nat) : a ∣ Nat.lcm a (s + 7)", "proof": "by apply Nat.dvd_lcm_left", "label": "apply"}
+{"id": "seed0178", "statement": "theorem seed0178 (t r : Nat) : Nat.lcm t (r * 4) = Nat.lcm (r * 4) t", "proof": "by rw [Nat.lcm_comm]", "label": "rewrite"}
+{"id": "seed0179", "statement": "theorem seed0179 (n y : Nat) : n * (y + 4) = n * y + 4 * n", "proof": "by grind", "label": "grind"}
+{"id": "seed0180", "statement": "theorem seed0180 : (16 : Int) - 20 = -4", "proof": "by decide", "label": "decide"}
+{"id": "seed0181", "statement": "theorem seed0181 (v b : Nat) (h : v = b + 21) : v - b = 21", "proof": "by omega", "label": "omega"}
+{"id": "seed0182", "statement": "theorem seed0182 (q : Nat) : ∃ a : Nat, a > q + 7", "proof": "by exact ⟨q + 8, by omega⟩", "label": "witness"}
+{"id": "seed0183", "statement": "theorem seed0183 : (-47 : Int) % 5 = 3", "proof": "by decide", "label": "decide"}
+{"id": "seed0184", "statement": "theorem seed0184 (a s : Nat) (h : a = s + 10) : a^2 = (s + 10)^2", "proof": "by rw [h]", "label": "rewrite"}
+{"id": "seed0185", "statement": "theorem seed0185 (u : Nat) (h : u ∣ 4) : u ≤ 4", "proof": "by apply Nat.le_of_dvd (by decide) h", "label": "apply"}
+{"id": "seed0186", "statement": "theorem seed0186 (b u : Nat) : (b + 14 * u)^2 = b^2 + 28 * b * u + 196 * u^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0187", "statement": "theorem seed0187 (w n : Int) : w * (n - 10) = w * n - w * 10", "proof": "by rw [Int.mul_sub]", "label": "rewrite"}
+{"id": "seed0188", "statement": "theorem seed0188 (t w : Nat) : (t + 11 * w)^2 = t^2 + 22 * t * w + 121 * w^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0189", "statement": "theorem seed0189 (a : Int) : a * 10 + 0 = a * 10", "proof": "by simp", "label": "simp"}
+{"id": "seed0190", "statement": "theorem seed0190 : (46 : Nat) % 3 < 3 ∧ 46 / 3 ≤ 46", "proof": "by decide", "label": "decide"}
+{"id": "seed0191", "statement": "theorem seed0191 : (16 : Nat) / 4 = 4", "proof": "by decide", "label": "decide"}
+{"id": "seed0192", "statement": "theorem seed0192 : Nat.lcm 38 10 = 190", "proof": "by decide", "label": "decide"}
+{"id": "seed0193", "statement": "theorem seed0193 (x a : Nat) : x * 4 * a = a * (4 * x)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0194", "statement": "theorem seed0194 (v : Nat) : ∃ u : Nat, u = v + 7", "proof": "by exact ⟨v + 7, rfl⟩", "label": "witness"}
+{"id": "seed0195", "statement": "theorem seed0195 (n : Nat) (h : 0 < n) : 0 < n ^ 10", "proof": "by apply Nat.pow_pos h", "label": "apply"}
+{"id": "seed0196", "statement": "theorem seed0196 (u w : Nat) (h : u + w < 10) : w < 10", "proof": "by omega", "label": "omega"}
+{"id": "seed0197", "statement": "theorem seed0197 (r w : Int) (h : r + w = 21) (g : r - w = -11) : w = 16", "proof": "by omega", "label": "omega"}
+{"id": "seed0198", "statement": "theorem seed0198 : (38 : Nat) / 10 = 3", "proof": "by decide", "label": "decide"}
+{"id": "seed0199", "statement": "theorem seed0199 (t z : Nat) (h : t = z + 4) : t^2 = (z + 4)^2", "proof": "by rw [h]", "label": "rewrite"}
+{"id": "seed0200", "statement": "theorem seed0200 (r : Nat) : r * 3 + 1 ≤ 4 ^ r", "proof": "by induction r with\n  | zero => decide\n  | succ r ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0201", "statement": "theorem seed0201 : (-46 : Int) ^ 5 = -205962976", "proof": "by decide", "label": "decide"}
+{"id": "seed0202", "statement": "theorem seed0202 (s : Nat) (h : 0 < s) : 0 < s ^ 4", "proof": "by apply Nat.pow_pos h", "label": "apply"}
+{"id": "seed0203", "statement": "theorem seed0203 : (3 : Nat) ∣ 138", "proof": "by decide", "label": "decide"}
+{"id": "seed0204", "statement": "theorem seed0204 (x : Int) : 10 * x + 1 ≤ 71 → x ≤ 7", "proof": "by omega", "label": "omega"}
+{"id": "seed0205", "statement": "theorem seed0205 (q : Nat) : q ∣ (q + 10) * q", "proof": "by exact ⟨q + 10, by ac_rfl⟩", "label": "witness"}
+{"id": "seed0206", "statement": "theorem seed0206 (w : Int) : 11 * w + 1 ≤ 56 → w ≤ 5", "proof": "by omega", "label": "omega"}
+{"id": "seed0207", "statement": "theorem seed0207 (z : Nat) : (z + 4).pred = z + 3", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0208", "statement": "theorem seed0208 : (20 : Nat) ^ 5 % 8 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0209", "statement": "theorem seed0209 : (5 : Int) ∣ -235", "proof": "by decide", "label": "decide"}
+{"id": "seed0210", "statement": "theorem seed0210 (w : Nat) : w ∣ (w + 7) * w", "proof": "by exact ⟨w + 7, by ac_rfl⟩", "label": "witness"}
+{"id": "seed0211", "statement": "theorem seed0211 (v b : Nat) : v * (b + 5) = v * b + 5 * v", "proof": "by grind", "label": "grind"}
+{"id": "seed0212", "statement": "theorem seed0212 : (10 : Int) ∣ -380", "proof": "by decide", "label": "decide"}
+{"id": "seed0213", "statement": "theorem seed0213 (v : Int) : (if v ≤ 0 then -v else v) + 10 ≥ 10", "proof": "by split <;> omega", "label": "split"}
+{"id": "seed0214", "statement": "theorem seed0214 (x p : Int) : (x + p)^2 - (x - p)^2 + 5 = 4 * x * p + 5", "proof": "by grind", "label": "grind"}
+{"id": "seed0215", "statement": "theorem seed0215 (v : Int) : 6 ∣ v * 6 + 30", "proof": "by omega", "label": "omega"}
+{"id": "seed0216", "statement": "theorem seed0216 (s y : Int) (h : s + 21 ≤ y) : s + 16 < y", "proof": "by omega", "label": "omega"}
+{"id": "seed0217", "statement": "theorem seed0217 (z : Int) : 6 * z + 2 ≤ 32 → z ≤ 5", "proof": "by omega", "label": "omega"}
+{"id": "seed0218", "statement": "theorem seed0218 (n m : Nat) : n * 7 * m = m * (7 * n)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0219", "statement": "theorem seed0219 (a : Nat) : (a + 7).succ = a + 8", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0220", "statement": "theorem seed0220 (y : Int) : (y + 4) ^ 0 = 1", "proof": "by simp", "label": "simp"}
+{"id": "seed0221", "statement": "theorem seed0221 : (21 : Nat) / 7 = 3", "proof": "by decide", "label": "decide"}
+{"id": "seed0222", "statement": "theorem seed0222 : (16 : Nat) % 4 < 4 ∧ 16 / 4 ≤ 16", "proof": "by decide", "label": "decide"}
+{"id": "seed0223", "statement": "theorem seed0223 (b : Int) : (b % 4) % 4 = b % 4", "proof": "by rw [Int.emod_emod]", "label": "rewrite"}
+{"id": "seed0224", "statement": "theorem seed0224 : (16 : Nat) + 4 * 5 = 36", "proof": "by decide", "label": "decide"}
+{"id": "seed0225", "statement": "theorem seed0225 (x r : Nat) (h : x < r) : 10 ^ x < 10 ^ r", "proof": "by apply Nat.pow_lt_pow_right (by decide) h", "label": "apply"}
+{"id": "seed0226", "statement": "theorem seed0226 (a : Nat) (h : 21 * a = 336) : a = 16", "proof": "by omega", "label": "omega"}
+{"id": "seed0227", "statement": "theorem seed0227 : (38 : Nat) % 10 < 10 ∧ 38 / 10 ≤ 38", "proof": "by decide", "label": "decide"}
+{"id": "seed0228", "statement": "theorem seed0228 : (47 : Nat) / 5 = 9", "proof": "by decide", "label": "decide"}
+{"id": "seed0229", "statement": "theorem seed0229 (c : Nat) : ∃ v : Nat, v + c = 2 * c + 4", "proof": "by exact ⟨c + 4, by omega⟩", "label": "witness"}
+{"id": "seed0230", "statement": "theorem seed0230 (m r u : Int) : m * (r - u) + 13 * u = m * r + (13 - m) * u", "proof": "by grind", "label": "grind"}
+{"id": "seed0231", "statement": "theorem seed0231 (p : Nat) : (if p ≤ 10 then 10 - p else 0) = 10 - p", "proof": "by split <;> omega", "label": "split"}
+{"id": "seed0232", "statement": "theorem seed0232 (m q s : Int) : m * q * (s * 7) = (q * 7) * (m * s)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0233", "statement": "theorem seed0233 (p : Nat) : p % 11 = 0 ↔ 11 ∣ p", "proof": "by omega", "label": "omega"}
+{"id": "seed0234", "statement": "theorem seed0234 (w p m : Int) : w * (p - m) + 4 * m = w * p + (4 - w) * m", "proof": "by grind", "label": "grind"}
+{"id": "seed0235", "statement": "theorem seed0235 (y : Int) : (y - 4) * (y + 4) = y^2 - 16", "proof": "by grind", "label": "grind"}
+{"id": "seed0236", "statement": "theorem seed0236 (q u m : Int) : q * (u - m) + 14 * m = q * u + (14 - q) * m", "proof": "by grind", "label": "grind"}
+{"id": "seed0237", "statement": "theorem seed0237 (w : Int) : (11 * w - 1) % 11 = 10", "proof": "by omega", "label": "omega"}
+{"id": "seed0238", "statement": "theorem seed0238 : (38 : Nat) + 10 * 4 = 78", "proof": "by decide", "label": "decide"}
+{"id": "seed0239", "statement": "theorem seed0239 (r p : Nat) : (r + 15 * p)^2 = r^2 + 30 * r * p + 225 * p^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0240", "statement": "theorem seed0240 (r b : Nat) : r^2 * b + 14 * r * b = r * (r + 14) * b", "proof": "by grind", "label": "grind"}
+{"id": "seed0241", "statement": "theorem seed0241 (u c : Int) : (u + c)^2 - (u - c)^2 + 13 = 4 * u * c + 13", "proof": "by grind", "label": "grind"}
+{"id": "seed0242", "statement": "theorem seed0242 (c s n : Int) : c * (s - n) + 5 * n = c * s + (5 - c) * n", "proof": "by grind", "label": "grind"}
+{"id": "seed0243", "statement": "theorem seed0243 (r z : Nat) (h : r < z) : 7 ^ r < 7 ^ z", "proof": "by apply Nat.pow_lt_pow_right (by decide) h", "label": "apply"}
+{"id": "seed0244", "statement": "theorem seed0244 : (20 : Nat) / 8 = 2", "proof": "by decide", "label": "decide"}
+{"id": "seed0245", "statement": "theorem seed0245 (p : Nat) : 4 ∣ p * 4 + 16", "proof": "by exact ⟨p + 4, by omega⟩", "label": "witness"}
+{"id": "seed0246", "statement": "theorem seed0246 (b : Int) : 21 ∣ b * 21 + 252", "proof": "by omega", "label": "omega"}
+{"id": "seed0247", "statement": "theorem seed0247 (b r : Nat) : (b + r * 7) % 7 = b % 7", "proof": "by rw [Nat.add_mul_mod_self_right]", "label": "rewrite"}
+{"id": "seed0248", "statement": "theorem seed0248 (r : Int) : (r / 11) * 11 + r % 11 = r", "proof": "by omega", "label": "omega"}
+{"id": "seed0249", "statement": "theorem seed0249 (s c q : Int) : s * c * (q * 4) = (c * 4) * (s * q)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0250", "statement": "theorem seed0250 : Nat.lcm 16 4 = 16", "proof": "by decide", "label": "decide"}
+{"id": "seed0251", "statement": "theorem seed0251 (z u : Int) : (z + 4) * (u - 4) = (u - 4) * (z + 4)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0252", "statement": "theorem seed0252 (u x : Int) : (u - x) * 15 = 15 * u - x * 15", "proof": "by grind", "label": "grind"}
+{"id": "seed0253", "statement": "theorem seed0253 (z v : Nat) : z^2 * v + 13 * z * v = z * (z + 13) * v", "proof": "by grind", "label": "grind"}
+{"id": "seed0254", "statement": "theorem seed0254 (m u b : Nat) : (m + u) * (b + 13) = m * b + u * b + 13 * (m + u)", "proof": "by grind", "label": "grind"}
+{"id": "seed0255", "statement": "theorem seed0255 (x : Int) (h : x % 10 = 1) : x % 10 = 1", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0256", "statement": "theorem seed0256 (n : Nat) : (if n ≤ 4 then 4 - n else 0) = 4 - n", "proof": "by split <;> omega", "label": "split"}
+{"id": "seed0257", "statement": "theorem seed0257 (t n : Nat) (h : t = n + 6) : t - n = 6", "proof": "by omega", "label": "omega"}
+{"id": "seed0258", "statement": "theorem seed0258 : Nat.Coprime 16 17", "proof": "by decide", "label": "decide"}
+{"id": "seed0259", "statement": "theorem seed0259 (t : Nat) : 10 ^ t % 9 = 1", "proof": "by induction t with\n  | zero => decide\n  | succ t ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0260", "statement": "theorem seed0260 (x t : Int) (h : x = t + 14) : x^2 - t^2 = 14 * (x + t)", "proof": "by grind", "label": "grind"}
+{"id": "seed0261", "statement": "theorem seed0261 (z : Nat) : ∃ s : Nat, s > z + 10", "proof": "by exact ⟨z + 11, by omega⟩", "label": "witness"}
+{"id": "seed0262", "statement": "theorem seed0262 (a : Nat) : 4 ^ (a + 1) = 4 ^ a * 4", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0263", "statement": "theorem seed0263 (p : Nat) : (p + 21) - 16 = p + 5", "proof": "by omega", "label": "omega"}
+{"id": "seed0264", "statement": "theorem seed0264 (s a : Int) : s + a + 10 + s = s + 10 + s + a", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0265", "statement": "theorem seed0265 (t w : Nat) : (t + 4) + w = w + t + 4", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0266", "statement": "theorem seed0266 (a : Nat) : (a + 13)^3 = a^3 + 39 * a^2 + 507 * a + 2197", "proof": "by grind", "label": "grind"}
+{"id": "seed0267", "statement": "theorem seed0267 (c : Nat) : (c + 15)^2 = c^2 + 30 * c + 225", "proof": "by grind", "label": "grind"}
+{"id": "seed0268", "statement": "theorem seed0268 (a p : Nat) : (4 * a)^2 * p = 16 * p * a * a", "proof": "by grind", "label": "grind"}
+{"id": "seed0269", "statement": "theorem seed0269 (s v : Nat) (h : s + v ≤ 10) : s ≤ 10 ∧ v ≤ 10", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0270", "statement": "theorem seed0270 (u p : Nat) (h : u * p = 14) : u * (p + 1) = u + 14", "proof": "by grind", "label": "grind"}
+{"id": "seed0271", "statement": "theorem seed0271 (q w : Nat) : (5 * q)^2 * w = 25 * w * q * q", "proof": "by grind", "label": "grind"}
+{"id": "seed0272", "statement": "theorem seed0272 (p : Nat) : (p + 1) % 10 ≤ 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0273", "statement": "theorem seed0273 (r n : Nat) : r^2 + 7 + n^2 = n^2 + (7 + r^2)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0274", "statement": "theorem seed0274 (q z : Nat) : q^2 + 4 + z^2 = z^2 + (4 + q^2)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0275", "statement": "theorem seed0275 : (21 : Nat) % 7 < 7 ∧ 21 / 7 ≤ 21", "proof": "by decide", "label": "decide"}
+{"id": "seed0276", "statement": "theorem seed0276 (c : Nat) : (c + 10).pred = c + 9", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0277", "statement": "theorem seed0277 (p n : Nat) : p^2 * n + 11 * p * n = p * (p + 11) * n", "proof": "by grind", "label": "grind"}
+{"id": "seed0278", "statement": "theorem seed0278 : Nat.lcm 47 5 = 235", "proof": "by decide", "label": "decide"}
+{"id": "seed0279", "statement": "theorem seed0279 (v z t : Nat) : (v + z) * (t + 14) = v * t + z * t + 14 * (v + z)", "proof": "by grind", "label": "grind"}
+{"id": "seed0280", "statement": "theorem seed0280 (r t : Nat) (h : r ^ 7 ≤ t) : r ^ 7 ≤ t", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0281", "statement": "theorem seed0281 : (46 : Int) - 49 = -3", "proof": "by decide", "label": "decide"}
+{"id": "seed0282", "statement": "theorem seed0282 (c : Nat) : c < 7 ∨ 7 ≤ c", "proof": "by by_cases h : c < 7; exact .inl h; exact .inr (by omega)", "label": "split"}
+{"id": "seed0283", "statement": "theorem seed0283 (m : Nat) : m % 10 = 0 ↔ 10 ∣ m", "proof": "by omega", "label": "omega"}
+{"id": "seed0284", "statement": "theorem seed0284 (t u : Nat) (h : t = u + 11) : t - u = 11", "proof": "by omega", "label": "omega"}
+{"id": "seed0285", "statement": "theorem seed0285 (y : Nat) : (y + 4) - 4 = y", "proof": "by simp", "label": "simp"}
+{"id": "seed0286", "statement": "theorem seed0286 (y : Nat) : y % 8 = 0 ↔ 8 ∣ y", "proof": "by omega", "label": "omega"}
+{"id": "seed0287", "statement": "theorem seed0287 (z : Nat) : 3 ∣ 4 ^ z - 1", "proof": "by induction z with\n  | zero => decide\n  | succ z ih => rw [Nat.pow_succ]; have hp : 0 < 4 ^ z := Nat.pow_pos (by decide); omega", "label": "induction"}
+{"id": "seed0288", "statement": "theorem seed0288 (x s : Nat) (h : x + 10 = s) : ∃ z : Nat, s = x + z", "proof": "by exact ⟨10, h.symm⟩", "label": "witness"}
+{"id": "seed0289", "statement": "theorem seed0289 (c : Nat) : ∃ x : Nat, c = 10 * x + c % 10", "proof": "by exact ⟨c / 10, by omega⟩", "label": "witness"}
+{"id": "seed0290", "statement": "theorem seed0290 (v : Int) : (v - 4)^2 = v^2 - 8 * v + 16", "proof": "by grind", "label": "grind"}
+{"id": "seed0291", "statement": "theorem seed0291 : (-20 : Int) * 8 + 5 = -155", "proof": "by decide", "label": "decide"}
+{"id": "seed0292", "statement": "theorem seed0292 (v p : Int) : v ∣ p * v + 10 * v", "proof": "by exact ⟨p + 10, by grind⟩", "label": "witness"}
+{"id": "seed0293", "statement": "theorem seed0293 (v : Int) : (v - 13)^2 = v^2 - 26 * v + 169", "proof": "by grind", "label": "grind"}
+{"id": "seed0294", "statement": "theorem seed0294 (c q : Int) : (c + q)^2 - (c - q)^2 + 4 = 4 * c * q + 4", "proof": "by grind", "label": "grind"}
+{"id": "seed0295", "statement": "theorem seed0295 (x : Nat) : Nat.lcm (x * 7) (x * 7) = x * 7", "proof": "by simp", "label": "simp"}
+{"id": "seed0296", "statement": "theorem seed0296 (p : Nat) (h : 10 ∣ p) : 10 ∣ p", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0297", "statement": "theorem seed0297 (p t : Int) : p * (t - 4) = p * t - p * 4", "proof": "by rw [Int.mul_sub]", "label": "rewrite"}
+{"id": "seed0298", "statement": "theorem seed0298 (w y : Int) : (w + y)^2 - (w - y)^2 + 15 = 4 * w * y + 15", "proof": "by grind", "label": "grind"}
+{"id": "seed0299", "statement": "theorem seed0299 (t : Int) : ∃ b : Int, b + 4 = t", "proof": "by exact ⟨t - 4, by omega⟩", "label": "witness"}
+{"id": "seed0300", "statement": "theorem seed0300 (a : Nat) : ∃ u : Nat, a = 4 * u + a % 4", "proof": "by exact ⟨a / 4, by omega⟩", "label": "witness"}
+{"id": "seed0301", "statement": "theorem seed0301 (a : Int) : a - 4 = 0 ↔ a = 4", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0302", "statement": "theorem seed0302 (n : Nat) : (n + 7) - 7 = n", "proof": "by simp", "label": "simp"}
+{"id": "seed0303", "statement": "theorem seed0303 (u : Nat) (h : u ∣ 10) : u ≤ 10", "proof": "by apply Nat.le_of_dvd (by decide) h", "label": "apply"}
+{"id": "seed0304", "statement": "theorem seed0304 (s : Nat) : s * 6 + 1 ≤ 7 ^ s", "proof": "by induction s with\n  | zero => decide\n  | succ s ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0305", "statement": "theorem seed0305 : (4 : Nat) ∣ 64", "proof": "by decide", "label": "decide"}
+{"id": "seed0306", "statement": "theorem seed0306 : Nat.gcd 80 20 = 20", "proof": "by decide", "label": "decide"}
+{"id": "seed0307", "statement": "theorem seed0307 (r : Nat) : r < 4 ^ r", "proof": "by induction r with\n  | zero => decide\n  | succ r ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0308", "statement": "theorem seed0308 (x r q : Nat) (h : x + 16 ≤ r) (g : r + 21 ≤ q) : x + 37 ≤ q", "proof": "by omega", "label": "omega"}
+{"id": "seed0309", "statement": "theorem seed0309 (z : Nat) : z < 10 ∨ 10 ≤ z", "proof": "by by_cases h : z < 10; exact .inl h; exact .inr (by omega)", "label": "split"}
+{"id": "seed0310", "statement": "theorem seed0310 (y : Nat) : (y + 10) - 10 = y", "proof": "by simp", "label": "simp"}
+{"id": "seed0311", "statement": "theorem seed0311 : (20 : Nat) + 8 * 5 = 60", "proof": "by decide", "label": "decide"}
+{"id": "seed0312", "statement": "theorem seed0312 (z : Nat) : 7 ^ (z + 1) = 7 ^ z * 7", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0313", "statement": "theorem seed0313 : Nat.Coprime 46 47", "proof": "by decide", "label": "decide"}
+{"id": "seed0314", "statement": "theorem seed0314 (q n m : Nat) : (q + n) * (m + 4) = q * m + n * m + 4 * (q + n)", "proof": "by grind", "label": "grind"}
+{"id": "seed0315", "statement": "theorem seed0315 (y : Int) : (if y ≤ 0 then -y else y) + 4 ≥ 4", "proof": "by split <;> omega", "label": "split"}
+{"id": "seed0316", "statement": "theorem seed0316 (z x q : Nat) (h : z + 1 ≤ x) (g : x + 10 ≤ q) : z + 11 ≤ q", "proof": "by omega", "label": "omega"}
+{"id": "seed0317", "statement": "theorem seed0317 (x : Int) : (x / 10) * 10 + x % 10 = x", "proof": "by omega", "label": "omega"}
+{"id": "seed0318", "statement": "theorem seed0318 (x m : Nat) (h : x ≤ m) : 10 * x + 1 ≤ 10 * m + 10", "proof": "by omega", "label": "omega"}
+{"id": "seed0319", "statement": "theorem seed0319 (v : Nat) : (v + 14)^2 = v^2 + 28 * v + 196", "proof": "by grind", "label": "grind"}
+{"id": "seed0320", "statement": "theorem seed0320 (z v : Int) : z * (v - 7) = z * v - z * 7", "proof": "by rw [Int.mul_sub]", "label": "rewrite"}
+{"id": "seed0321", "statement": "theorem seed0321 : Nat.lcm 21 7 = 21", "proof": "by decide", "label": "decide"}
+{"id": "seed0322", "statement": "theorem seed0322 (s q : Nat) (h : s + q ≤ 4) : s ≤ 4 ∧ q ≤ 4", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0323", "statement": "theorem seed0323 (x : Nat) : (x + 13)^2 = x^2 + 26 * x + 169", "proof": "by grind", "label": "grind"}
+{"id": "seed0324", "statement": "theorem seed0324 (u n : Int) (h : u ∣ n) (g : n ∣ 7) : u ∣ 7", "proof": "by apply Int.dvd_trans h g", "label": "apply"}
+{"id": "seed0325", "statement": "theorem seed0325 (p y : Nat) (h : p + y < 21) : y < 21", "proof": "by omega", "label": "omega"}
+{"id": "seed0326", "statement": "theorem seed0326 (r : Int) : (r + 7) ^ 0 = 1", "proof": "by simp", "label": "simp"}
+{"id": "seed0327", "statement": "theorem seed0327 (w r : Nat) : Nat.gcd (w + 4) r ∣ w + 4", "proof": "by apply Nat.gcd_dvd_left", "label": "apply"}
+{"id": "seed0328", "statement": "theorem seed0328 (y : Int) (h : y % 4 = 1) : y % 4 = 1", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0329", "statement": "theorem seed0329 (r x : Nat) : r^2 * x + 4 * r * x = r * (r + 4) * x", "proof": "by grind", "label": "grind"}
+{"id": "seed0330", "statement": "theorem seed0330 (b x : Nat) : Nat.gcd (b + 10) x = Nat.gcd x (b + 10)", "proof": "by rw [Nat.gcd_comm]", "label": "rewrite"}
+{"id": "seed0331", "statement": "theorem seed0331 (b m : Int) : (b + m)^2 - (b - m)^2 + 14 = 4 * b * m + 14", "proof": "by grind", "label": "grind"}
+{"id": "seed0332", "statement": "theorem seed0332 (a w : Nat) : a ^ (w + 4) = a ^ w * a ^ 4", "proof": "by rw [Nat.pow_add]", "label": "rewrite"}
+{"id": "seed0333", "statement": "theorem seed0333 (u x : Nat) : x + 4 ∣ Nat.lcm u (x + 4)", "proof": "by apply Nat.dvd_lcm_right", "label": "apply"}
+{"id": "seed0334", "statement": "theorem seed0334 (u a : Nat) (h : u * a = 5) : u * (a + 1) = u + 5", "proof": "by grind", "label": "grind"}
+{"id": "seed0335", "statement": "theorem seed0335 (p z : Nat) (h : p ≤ z) : 18 * p + 9 ≤ 18 * z + 18", "proof": "by omega", "label": "omega"}
+{"id": "seed0336", "statement": "theorem seed0336 (t m : Nat) : (t + 5 * m)^2 = t^2 + 10 * t * m + 25 * m^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0337", "statement": "theorem seed0337 : (5 : Nat) ∣ 235", "proof": "by decide", "label": "decide"}
+{"id": "seed0338", "statement": "theorem seed0338 (u : Nat) : (u + 5)^3 = u^3 + 15 * u^2 + 75 * u + 125", "proof": "by grind", "label": "grind"}
+{"id": "seed0339", "statement": "theorem seed0339 (q : Nat) : 10 ∣ q * 10 + 100", "proof": "by exact ⟨q + 10, by omega⟩", "label": "witness"}
+{"id": "seed0340", "statement": "theorem seed0340 (p s : Nat) (h : p * s = 11) : p * (s + 1) = p + 11", "proof": "by grind", "label": "grind"}
+{"id": "seed0341", "statement": "theorem seed0341 (u : Int) : u - 7 = 0 ↔ u = 7", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0342", "statement": "theorem seed0342 (u : Nat) : (u + 15)^3 = u^3 + 45 * u^2 + 675 * u + 3375", "proof": "by grind", "label": "grind"}
+{"id": "seed0343", "statement": "theorem seed0343 (b : Nat) : Nat.gcd (b ^ 4) 0 = b ^ 4", "proof": "by simp", "label": "simp"}
+{"id": "seed0344", "statement": "theorem seed0344 (w y : Nat) : w ^ (y + 7) = w ^ y * w ^ 7", "proof": "by rw [Nat.pow_add]", "label": "rewrite"}
+{"id": "seed0345", "statement": "theorem seed0345 (r : Nat) : (r * 10) % 10 = 0", "proof": "by simp", "label": "simp"}
+{"id": "seed0346", "statement": "theorem seed0346 (s u p : Nat) : (s + u) * (p + 11) = s * p + u * p + 11 * (s + u)", "proof": "by grind", "label": "grind"}
+{"id": "seed0347", "statement": "theorem seed0347 (u : Nat) : u ∣ (u + 4) * u", "proof": "by exact ⟨u + 4, by ac_rfl⟩", "label": "witness"}
+{"id": "seed0348", "statement": "theorem seed0348 (u : Nat) : u + 4 ≤ 4 ↔ u = 0", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0349", "statement": "theorem seed0349 (p a : Nat) : Nat.gcd (p + 4) a = Nat.gcd a (p + 4)", "proof": "by rw [Nat.gcd_comm]", "label": "rewrite"}
+{"id": "seed0350", "statement": "theorem seed0350 : (-47 : Int) ^ 5 = -229345007", "proof": "by decide", "label": "decide"}
+{"id": "seed0351", "statement": "theorem seed0351 (c w : Int) (h : c + 4 = w) : c + 4 = w", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0352", "statement": "theorem seed0352 (a c : Nat) (h : a ^ 10 ≤ c) : a ^ 10 ≤ c", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0353", "statement": "theorem seed0353 (x m : Nat) : (x + m * 10) % 10 = x % 10", "proof": "by rw [Nat.add_mul_mod_self_right]", "label": "rewrite"}
+{"id": "seed0354", "statement": "theorem seed0354 : (46 : Nat) ^ 2 < 2119", "proof": "by decide", "label": "decide"}
+{"id": "seed0355", "statement": "theorem seed0355 (q s : Int) (h : q + s = 18) (g : q - s = 0) : s = 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0356", "statement": "theorem seed0356 (w p : Nat) (h : w + p < 11) : p < 11", "proof": "by omega", "label": "omega"}
+{"id": "seed0357", "statement": "theorem seed0357 (u : Nat) : u * 9 + 1 ≤ 10 ^ u", "proof": "by induction u with\n  | zero => decide\n  | succ u ih => rw [Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0358", "statement": "theorem seed0358 (s v : Nat) : (s + 4 * v)^2 = s^2 + 8 * s * v + 16 * v^2", "proof": "by grind", "label": "grind"}
+{"id": "seed0359", "statement": "theorem seed0359 : (47 : Nat) ^ 2 < 2214", "proof": "by decide", "label": "decide"}
+{"id": "seed0360", "statement": "theorem seed0360 (p c : Nat) (h : p ≤ c) : 11 * p + 1 ≤ 11 * c + 11", "proof": "by omega", "label": "omega"}
+{"id": "seed0361", "statement": "theorem seed0361 : Nat.lcm 46 3 = 138", "proof": "by decide", "label": "decide"}
+{"id": "seed0362", "statement": "theorem seed0362 (y : Int) : y - 7 = y + -7", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0363", "statement": "theorem seed0363 (b : Int) : (b / 6) * 6 + b % 6 = b", "proof": "by omega", "label": "omega"}
+{"id": "seed0364", "statement": "theorem seed0364 (u x w : Nat) : (u + x) * (w + 5) = u * w + x * w + 5 * (u + x)", "proof": "by grind", "label": "grind"}
+{"id": "seed0365", "statement": "theorem seed0365 (z y : Nat) (h : z = y + 7) : z^2 = (y + 7)^2", "proof": "by rw [h]", "label": "rewrite"}
+{"id": "seed0366", "statement": "theorem seed0366 (t : Nat) (h : 7 ∣ t) : 7 ∣ t", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0367", "statement": "theorem seed0367 (w : Int) : ∃ t : Int, t^2 = w^2 + 8 * w + 16", "proof": "by exact ⟨w + 4, by grind⟩", "label": "witness"}
+{"id": "seed0368", "statement": "theorem seed0368 (v : Int) (h : v + 2 ≤ 6) : v ≤ 4", "proof": "by omega", "label": "omega"}
+{"id": "seed0369", "statement": "theorem seed0369 (a : Nat) : a + 10 ≤ 10 ↔ a = 0", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0370", "statement": "theorem seed0370 (m : Int) : 21 * m + 16 ≤ 268 → m ≤ 12", "proof": "by omega", "label": "omega"}
+{"id": "seed0371", "statement": "theorem seed0371 (w : Int) : (w - 14)^2 = w^2 - 28 * w + 196", "proof": "by grind", "label": "grind"}
+{"id": "seed0372", "statement": "theorem seed0372 (y : Nat) : (y + 11)^3 = y^3 + 33 * y^2 + 363 * y + 1331", "proof": "by grind", "label": "grind"}
+{"id": "seed0373", "statement": "theorem seed0373 : (-38 : Int) % 10 = 2", "proof": "by decide", "label": "decide"}
+{"id": "seed0374", "statement": "theorem seed0374 : (21 : Int) - 28 = -7", "proof": "by decide", "label": "decide"}
+{"id": "seed0375", "statement": "theorem seed0375 : (21 : Nat) - 28 = 0", "proof": "by decide", "label": "decide"}
+{"id": "seed0376", "statement": "theorem seed0376 (m b y : Nat) : (m + b) * (y + 15) = m * y + b * y + 15 * (m + b)", "proof": "by grind", "label": "grind"}
+{"id": "seed0377", "statement": "theorem seed0377 : Nat.gcd 152 40 = 8", "proof": "by decide", "label": "decide"}
+{"id": "seed0378", "statement": "theorem seed0378 (m : Int) (h : m + 16 ≤ 21) : m ≤ 5", "proof": "by omega", "label": "omega"}
+{"id": "seed0379", "statement": "theorem seed0379 (w : Nat) : w ^ 4 = w ^ 3 * w", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0380", "statement": "theorem seed0380 : (20 : Int) - 28 = -8", "proof": "by decide", "label": "decide"}
+{"id": "seed0381", "statement": "theorem seed0381 : (8 : Int) ∣ -160", "proof": "by decide", "label": "decide"}
+{"id": "seed0382", "statement": "theorem seed0382 (t : Nat) : (t + 4).succ = t + 5", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0383", "statement": "theorem seed0383 (n : Nat) : n % 21 = 0 ↔ 21 ∣ n", "proof": "by omega", "label": "omega"}
+{"id": "seed0384", "statement": "theorem seed0384 (p : Nat) : p * 10 = p * 9 + p", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0385", "statement": "theorem seed0385 : ¬ (4 : Nat) ∣ 65", "proof": "by decide", "label": "decide"}
+{"id": "seed0386", "statement": "theorem seed0386 : Nat.Coprime 38 39", "proof": "by decide", "label": "decide"}
+{"id": "seed0387", "statement": "theorem seed0387 (a : Int) : (a - 14) * (a + 14) = a^2 - 196", "proof": "by grind", "label": "grind"}
+{"id": "seed0388", "statement": "theorem seed0388 (a x : Nat) : Nat.lcm a (x * 10) = Nat.lcm (x * 10) a", "proof": "by rw [Nat.lcm_comm]", "label": "rewrite"}
+{"id": "seed0389", "statement": "theorem seed0389 (y z : Int) : (y + z)^2 - (y - z)^2 + 11 = 4 * y * z + 11", "proof": "by grind", "label": "grind"}
+{"id": "seed0390", "statement": "theorem seed0390 (s : Int) : s - 10 = s + -10", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0391", "statement": "theorem seed0391 (u : Int) : 18 ∣ u * 18 + 18", "proof": "by omega", "label": "omega"}
+{"id": "seed0392", "statement": "theorem seed0392 (b a : Int) (h : b + a = 6) (g : b - a = 2) : a = 2", "proof": "by omega", "label": "omega"}
+{"id": "seed0393", "statement": "theorem seed0393 (z p : Nat) (h : z ≤ p) : 21 * z + 16 ≤ 21 * p + 21", "proof": "by omega", "label": "omega"}
+{"id": "seed0394", "statement": "theorem seed0394 (r x : Nat) : Nat.gcd (r + 7) x = Nat.gcd x (r + 7)", "proof": "by rw [Nat.gcd_comm]", "label": "rewrite"}
+{"id": "seed0395", "statement": "theorem seed0395 (z q r : Nat) (h : z + 1 ≤ q) (g : q + 11 ≤ r) : z + 12 ≤ r", "proof": "by omega", "label": "omega"}
+{"id": "seed0396", "statement": "theorem seed0396 (q : Int) (h : q + 1 ≤ 10) : q ≤ 9", "proof": "by omega", "label": "omega"}
+{"id": "seed0397", "statement": "theorem seed0397 (w : Nat) : (w + 4)^2 = w^2 + 8 * w + 16", "proof": "by grind", "label": "grind"}
+{"id": "seed0398", "statement": "theorem seed0398 (q : Int) (h : q = 4) : 0 < q ∧ q ≤ 4", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0399", "statement": "theorem seed0399 (c : Int) (h : c = 7) : 0 < c ∧ c ≤ 7", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0400", "statement": "theorem seed0400 : (-46 : Int) % 3 = 2", "proof": "by decide", "label": "decide"}
+{"id": "seed0401", "statement": "theorem seed0401 (n b : Int) : n ∣ b * n + 4 * n", "proof": "by exact ⟨b + 4, by grind⟩", "label": "witness"}
+{"id": "seed0402", "statement": "theorem seed0402 (p : Nat) : Nat.gcd (p ^ 10) 0 = p ^ 10", "proof": "by simp", "label": "simp"}
+{"id": "seed0403", "statement": "theorem seed0403 (n : Int) : ∃ t : Int, t^2 = n^2 + 20 * n + 100", "proof": "by exact ⟨n + 10, by grind⟩", "label": "witness"}
+{"id": "seed0404", "statement": "theorem seed0404 (b : Nat) : ∃ s : Nat, s = b + 4", "proof": "by exact ⟨b + 4, rfl⟩", "label": "witness"}
+{"id": "seed0405", "statement": "theorem seed0405 : (47 : Int) - 52 = -5", "proof": "by decide", "label": "decide"}
+{"id": "seed0406", "statement": "theorem seed0406 : Nat.Coprime 20 21", "proof": "by decide", "label": "decide"}
+{"id": "seed0407", "statement": "theorem seed0407 : ¬ (7 : Nat) ∣ 148", "proof": "by decide", "label": "decide"}
+{"id": "seed0408", "statement": "theorem seed0408 : (16 : Nat) ^ 2 < 260", "proof": "by decide", "label": "decide"}
+{"id": "seed0409", "statement": "theorem seed0409 : (38 : Nat) ^ 2 < 1454", "proof": "by decide", "label": "decide"}
+{"id": "seed0410", "statement": "theorem seed0410 : (21 : Nat) ^ 2 < 448", "proof": "by decide", "label": "decide"}
+{"id": "seed0411", "statement": "theorem seed0411 (p : Nat) : Nat.gcd (p + 7) (p + 7) = p + 7", "proof": "by simp", "label": "simp"}
+{"id": "seed0412", "statement": "theorem seed0412 (b : Nat) : b < 4 ∨ 4 ≤ b", "proof": "by by_cases h : b < 4; exact .inl h; exact .inr (by omega)", "label": "split"}
+{"id": "seed0413", "statement": "theorem seed0413 (b t : Int) : (b - t) * 4 = 4 * b - t * 4", "proof": "by grind", "label": "grind"}
+{"id": "seed0414", "statement": "theorem seed0414 (u p : Nat) (h : u * p = 4) : u * (p + 1) = u + 4", "proof": "by grind", "label": "grind"}
+{"id": "seed0415", "statement": "theorem seed0415 (r x : Nat) : (15 * r)^2 * x = 225 * x * r * r", "proof": "by grind", "label": "grind"}
+{"id": "seed0416", "statement": "theorem seed0416 (n : Nat) (h : n < 4) : n < 4", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0417", "statement": "theorem seed0417 (z : Int) : z * 7 + 0 = z * 7", "proof": "by simp", "label": "simp"}
+{"id": "seed0418", "statement": "theorem seed0418 (s y : Nat) : (s + y * 4) % 4 = s % 4", "proof": "by rw [Nat.add_mul_mod_self_right]", "label": "rewrite"}
+{"id": "seed0419", "statement": "theorem seed0419 (z : Int) : -(-(4 * z)) = 4 * z", "proof": "by simp", "label": "simp"}
+{"id": "seed0420", "statement": "theorem seed0420 (n c t : Nat) : n + (4 + (c + t)) = t + n + (c + 4)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0421", "statement": "theorem seed0421 (m x : Nat) : m ^ (x + 10) = m ^ x * m ^ 10", "proof": "by rw [Nat.pow_add]", "label": "rewrite"}
+{"id": "seed0422", "statement": "theorem seed0422 (p : Nat) : p * 7 = p * 6 + p", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0423", "statement": "theorem seed0423 (p : Nat) : (p + 10).succ = p + 11", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0424", "statement": "theorem seed0424 (x a : Nat) : (x + 7) + a = a + x + 7", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0425", "statement": "theorem seed0425 (p n : Int) (h : p + n = 11) (g : p - n = 9) : n = 1", "proof": "by omega", "label": "omega"}
+{"id": "seed0426", "statement": "theorem seed0426 (x z s : Nat) (h : x + 4 ≤ z) (g : z + 8 ≤ s) : x + 12 ≤ s", "proof": "by omega", "label": "omega"}
+{"id": "seed0427", "statement": "theorem seed0427 (p r : Nat) (h : p * r = 13) : p * (r + 1) = p + 13", "proof": "by grind", "label": "grind"}
+{"id": "seed0428", "statement": "theorem seed0428 (c : Int) : c ≤ 10 ∨ c ≥ 11", "proof": "by by_cases h : c ≤ 10; exact .inl h; exact .inr (by omega)", "label": "split"}
+{"id": "seed0429", "statement": "theorem seed0429 (p : Int) : (p % 7) % 7 = p % 7", "proof": "by rw [Int.emod_emod]", "label": "rewrite"}
+{"id": "seed0430", "statement": "theorem seed0430 (a : Nat) (h : a < 10) : a < 10", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0431", "statement": "theorem seed0431 (u z : Int) (h : u + 18 ≤ z) : u + 9 < z", "proof": "by omega", "label": "omega"}
+{"id": "seed0432", "statement": "theorem seed0432 (w : Nat) : (10 * w + 1) / 10 = w", "proof": "by omega", "label": "omega"}
+{"id": "seed0433", "statement": "theorem seed0433 (t : Nat) : (t + 4)^3 = t^3 + 12 * t^2 + 48 * t + 64", "proof": "by grind", "label": "grind"}
+{"id": "seed0434", "statement": "theorem seed0434 (a y : Int) (h : a + y = 8) (g : a - y = 0) : y = 4", "proof": "by omega", "label": "omega"}
+{"id": "seed0435", "statement": "theorem seed0435 (w m u : Int) : w * (m - u) + 11 * u = w * m + (11 - w) * u", "proof": "by grind", "label": "grind"}
+{"id": "seed0436", "statement": "theorem seed0436 (s : Int) : (s - 11) * (s + 11) = s^2 - 121", "proof": "by grind", "label": "grind"}
+{"id": "seed0437", "statement": "theorem seed0437 (n : Nat) : Nat.lcm (n * 4) (n * 4) = n * 4", "proof": "by simp", "label": "simp"}
+{"id": "seed0438", "statement": "theorem seed0438 (b m : Nat) : Nat.gcd b (m * 10) ∣ m * 10", "proof": "by apply Nat.gcd_dvd_right", "label": "apply"}
+{"id": "seed0439", "statement": "theorem seed0439 (x c z : Int) : x * c * (z * 10) = (c * 10) * (x * z)", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0440", "statement": "theorem seed0440 : (-38 : Int) * 10 + 4 = -376", "proof": "by decide", "label": "decide"}
+{"id": "seed0441", "statement": "theorem seed0441 (q z : Int) (h : q = z + 5) : q^2 - z^2 = 5 * (q + z)", "proof": "by grind", "label": "grind"}
+{"id": "seed0442", "statement": "theorem seed0442 : Nat.Coprime 47 48", "proof": "by decide", "label": "decide"}
+{"id": "seed0443", "statement": "theorem seed0443 (u w : Nat) (h : Nat.gcd u w = 10) : Nat.gcd u w = 10", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0444", "statement": "theorem seed0444 (w s : Nat) : s + 10 ∣ Nat.lcm w (s + 10)", "proof": "by apply Nat.dvd_lcm_right", "label": "apply"}
+{"id": "seed0445", "statement": "theorem seed0445 (z : Nat) : z % 18 = 0 ↔ 18 ∣ z", "proof": "by omega", "label": "omega"}
+{"id": "seed0446", "statement": "theorem seed0446 (q m : Int) (h : q ∣ m) (g : m ∣ 10) : q ∣ 10", "proof": "by apply Int.dvd_trans h g", "label": "apply"}
+{"id": "seed0447", "statement": "theorem seed0447 (x : Nat) : 7 ^ x ≤ 8 ^ x", "proof": "by induction x with\n  | zero => decide\n  | succ x ih => rw [Nat.pow_succ, Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0448", "statement": "theorem seed0448 (n : Nat) : (11 * n + 1) / 11 = n", "proof": "by omega", "label": "omega"}
+{"id": "seed0449", "statement": "theorem seed0449 : (-20 : Int) % 8 = 4", "proof": "by decide", "label": "decide"}
+{"id": "seed0450", "statement": "theorem seed0450 (v : Nat) : v ^ 10 = v ^ 9 * v", "proof": "by rfl", "label": "rfl"}
+{"id": "seed0451", "statement": "theorem seed0451 (z : Nat) : (8 * z + 4) / 8 = z", "proof": "by omega", "label": "omega"}
+{"id": "seed0452", "statement": "theorem seed0452 (c : Nat) (h : 10 * c = 10) : c = 1", "proof": "by omega", "label": "omega"}
+{"id": "seed0453", "statement": "theorem seed0453 (p : Nat) : p + 6 ≤ 7 ^ (p + 1)", "proof": "by induction p with\n  | zero => decide\n  | succ p ih => rw [Nat.pow_succ 7 (p + 1)]; omega", "label": "induction"}
+{"id": "seed0454", "statement": "theorem seed0454 (y w : Int) (h : y = w + 4) : y^2 - w^2 = 4 * (y + w)", "proof": "by grind", "label": "grind"}
+{"id": "seed0455", "statement": "theorem seed0455 (v : Nat) : ∃ c : Nat, c + v = 2 * v + 10", "proof": "by exact ⟨v + 10, by omega⟩", "label": "witness"}
+{"id": "seed0456", "statement": "theorem seed0456 (p v : Int) : p * (v * 10) = 10 * p * v", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0457", "statement": "theorem seed0457 (y : Int) : ∃ v : Int, v^2 = y^2 + 14 * y + 49", "proof": "by exact ⟨y + 7, by grind⟩", "label": "witness"}
+{"id": "seed0458", "statement": "theorem seed0458 (p : Nat) : (6 * p + 2) / 6 = p", "proof": "by omega", "label": "omega"}
+{"id": "seed0459", "statement": "theorem seed0459 (s : Nat) (h : 0 < s) : 0 < s ^ 7", "proof": "by apply Nat.pow_pos h", "label": "apply"}
+{"id": "seed0460", "statement": "theorem seed0460 (t n : Nat) (h : t + n ≤ 7) : t ≤ 7 ∧ n ≤ 7", "proof": "by constructor <;> omega", "label": "split"}
+{"id": "seed0461", "statement": "theorem seed0461 (b a : Int) : b * (a * 7) = 7 * b * a", "proof": "by ac_rfl", "label": "ac_rfl"}
+{"id": "seed0462", "statement": "theorem seed0462 (q : Int) : (q - 15)^2 = q^2 - 30 * q + 225", "proof": "by grind", "label": "grind"}
+{"id": "seed0463", "statement": "theorem seed0463 (b c x : Int) : b * (c - x) + 15 * x = b * c + (15 - b) * x", "proof": "by grind", "label": "grind"}
+{"id": "seed0464", "statement": "theorem seed0464 (t v : Nat) (h : t ^ 4 ≤ v) : t ^ 4 ≤ v", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0465", "statement": "theorem seed0465 (c m n : Nat) (h : c + 2 ≤ m) (g : m + 6 ≤ n) : c + 8 ≤ n", "proof": "by omega", "label": "omega"}
+{"id": "seed0466", "statement": "theorem seed0466 (b : Nat) : Nat.gcd (b + 4) (b + 4) = b + 4", "proof": "by simp", "label": "simp"}
+{"id": "seed0467", "statement": "theorem seed0467 : Nat.gcd 63 21 = 21", "proof": "by decide", "label": "decide"}
+{"id": "seed0468", "statement": "theorem seed0468 : (4 : Int) ∣ -64", "proof": "by decide", "label": "decide"}
+{"id": "seed0469", "statement": "theorem seed0469 : (47 : Nat) % 5 < 5 ∧ 47 / 5 ≤ 47", "proof": "by decide", "label": "decide"}
+{"id": "seed0470", "statement": "theorem seed0470 : (-47 : Int) * 5 + 5 = -230", "proof": "by decide", "label": "decide"}
+{"id": "seed0471", "statement": "theorem seed0471 (m n : Nat) : n + 7 ∣ Nat.lcm m (n + 7)", "proof": "by apply Nat.dvd_lcm_right", "label": "apply"}
+{"id": "seed0472", "statement": "theorem seed0472 (a : Int) : (a / 8) * 8 + a % 8 = a", "proof": "by omega", "label": "omega"}
+{"id": "seed0473", "statement": "theorem seed0473 (m : Nat) : (m + 16) % 21 ≤ 20", "proof": "by omega", "label": "omega"}
+{"id": "seed0474", "statement": "theorem seed0474 (y : Int) : (y % 10) % 10 = y % 10", "proof": "by rw [Int.emod_emod]", "label": "rewrite"}
+{"id": "seed0475", "statement": "theorem seed0475 (r : Nat) : Nat.gcd (r ^ 7) 0 = r ^ 7", "proof": "by simp", "label": "simp"}
+{"id": "seed0476", "statement": "theorem seed0476 (y : Int) : y * 4 + 0 = y * 4", "proof": "by simp", "label": "simp"}
+{"id": "seed0477", "statement": "theorem seed0477 (c p : Nat) (h : Nat.gcd c p = 7) : Nat.gcd c p = 7", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0478", "statement": "theorem seed0478 : (20 : Nat) ^ 2 < 408", "proof": "by decide", "label": "decide"}
+{"id": "seed0479", "statement": "theorem seed0479 (b : Nat) (h : b ∣ 7) : b ≤ 7", "proof": "by apply Nat.le_of_dvd (by decide) h", "label": "apply"}
+{"id": "seed0480", "statement": "theorem seed0480 (x m : Int) : (x - m) * 5 = 5 * x - m * 5", "proof": "by grind", "label": "grind"}
+{"id": "seed0481", "statement": "theorem seed0481 (t : Nat) (h : t < 7) : t < 7", "proof": "by assumption", "label": "assumption"}
+{"id": "seed0482", "statement": "theorem seed0482 (x v : Nat) : (13 * x)^2 * v = 169 * v * x * x", "proof": "by grind", "label": "grind"}
+{"id": "seed0483", "statement": "theorem seed0483 (x : Int) : -(-(10 * x)) = 10 * x", "proof": "by simp", "label": "simp"}
+{"id": "seed0484", "statement": "theorem seed0484 (r : Nat) : 10 ^ r ≤ 11 ^ r", "proof": "by induction r with\n  | zero => decide\n  | succ r ih => rw [Nat.pow_succ, Nat.pow_succ]; omega", "label": "induction"}
+{"id": "seed0485", "statement": "theorem seed0485 (b : Int) : (b - 15) * (b + 15) = b^2 - 225", "proof": "by grind", "label": "grind"}
+{"id": "seed0486", "statement": "theorem seed0486 (q v : Int) (h : q + 10 ≤ v) : q + 1 < v", "proof": "by omega", "label": "omega"}
+{"id": "seed0487", "statement": "theorem seed0487 (t q : Int) (h : t ≤ q) : 7 * t ≤ 7 * q", "proof": "by apply Int.mul_le_mul_of_nonneg_left h; decide", "label": "apply"}
+{"id": "seed0488", "statement": "theorem seed0488 (p : Int) : ∃ q : Int, q + 7 = p", "proof": "by exact ⟨p - 7, by omega⟩", "label": "witness"}
+{"id": "seed0489", "statement": "theorem seed0489 : (-38 : Int) ^ 4 = 2085136", "proof": "by decide", "label": "decide"}
+{"id": "seed0490", "statement": "theorem seed0490 (m : Nat) : (m + 2) % 6 ≤ 5", "proof": "by omega", "label": "omega"}
+{"id": "seed0491", "statement": "theorem seed0491 : Nat.gcd 230 15 = 5", "proof": "by decide", "label": "decide"}
+{"id": "seed0492", "statement": "theorem seed0492 (q x : Nat) : (q + 13 * x)^2 = q^2 + 26 * q * x + 169 * x^2", "proof": "by grind", "label": "grind"}
